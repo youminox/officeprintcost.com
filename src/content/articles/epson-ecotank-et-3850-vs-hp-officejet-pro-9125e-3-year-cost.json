@@ -1,0 +1,243 @@
+{
+  "slug": "epson-ecotank-et-3850-vs-hp-officejet-pro-9125e-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/epson-ecotank-et-3850-vs-hp-officejet-pro-9125e-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-3850 vs hp officejet pro 9125e cost per page",
+  "title": "Epson EcoTank ET-3850 vs. HP OfficeJet Pro 9125e: 3-Year Cost & Break-Even",
+  "seoTitle": "Epson EcoTank ET-3850 vs. HP 9125e: 3-Yr Cost ($768 vs $2,043 OEM)",
+  "metaDescription": "Epson EcoTank ET-3850 vs. HP OfficeJet Pro 9125e 3-yr cost: 1.28¢ vs 5.69¢ all-in CPP saves $1,275 over 36 mo and breaks even in 2,946 pages. Run the solver.",
+  "excerpt": "Comparing the $379 Epson EcoTank ET-3850 bottle supertank against the $249 HP OfficeJet Pro 9125e cartridge inkjet exposes the true cost of low-yield starter cartridges. While HP delivers faster 22/18 ppm speeds and all-pigment ink, Epson breaks even in under 3,000 pages and saves over $1,275 across 36 months at 1,000 pages/month.",
+  "quickAnswer": "At 1,000 pages/month (70% B&W, 30% color) on 20 lb duplex US Letter paper, the Epson EcoTank ET-3850 runs 0.57¢ blended OEM supply-plus-maintenance CPP (1.28¢ all-in) vs. 4.98¢ (5.69¢ all-in) on the HP OfficeJet Pro 9125e. Epson recoups its $130 hardware premium in just 2,946 pages (Month 2 stepped at 1,000/mo) and slashes 3-year OEM TCO by $1,275.47 ($767.95 vs. $2,043.42)—though HP still wins below ~120 pages/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic studio-lit office comparison photograph showing a white refillable ink tank printer beside four ink bottles on the left and a charcoal business cartridge inkjet printer beside compact ink cartridges on the right on a walnut desk, US Letter business invoices stacked cleanly, natural daylight, zero text, zero words, zero brand logos, zero watermarks",
+    "alt": "Refillable ink tank printer with bottles compared next to a cartridge business inkjet printer on a walnut US office desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The $130 Hardware Illusion: Bottle Supertank vs. HP 936e Cartridges"
+    },
+    {
+      "type": "p",
+      "text": "Small-office buyers comparing the **Epson EcoTank ET-3850** (**$379** modeled retail) and **HP OfficeJet Pro 9125e** (**$249** modeled retail) often gravitate toward HP's **$130 lower upfront price** and brisk **22 ppm mono / 18 ppm color** throughput (compared with **15/8 ppm** on the ET-3850). However, analyzing the consumable architecture shows why the 9125e's hardware discount disappears inside the first quarter."
+    },
+    {
+      "type": "p",
+      "text": "Epson ships the ET-3850 with full-yield **Epson 502 bottles** rated for **7,500 black and 6,000 color** ISO/IEC 24711 pages, plus a user-replaceable **T04D1 maintenance box** ($12.99 / 25,000 pages). By contrast, HP bundles the OfficeJet Pro 9125e with shallow **500-page black / 400-page color starter cartridges** before moving teams onto **HP 936e** high-yield cartridges (**$69.99** for 2,500 black; **$119.99** for a 1,650-page CMY set OEM)—generating **2.80¢ mono and 10.07¢ color raw OEM CPP** versus Epson's **0.31¢ and 1.06¢**."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-3850 vs. HP OfficeJet Pro 9125e: Verified Specs & Supply Economics",
+      "headers": [
+        "Benchmark Attribute",
+        "Epson EcoTank ET-3850",
+        "HP OfficeJet Pro 9125e",
+        "Procurement Impact"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Price",
+          "$379.00",
+          "$249.00",
+          "HP starts $130 cheaper"
+        ],
+        [
+          "Print Speed & Duty Max",
+          "15/8 ppm · 1,200/mo max",
+          "22/18 ppm · 1,500/mo max",
+          "HP prints color 2.25x faster"
+        ],
+        [
+          "Inbox Starter Yield (BK / CMY)",
+          "7,500 / 6,000 pages",
+          "500 / 400 pages",
+          "HP triggers Month 1 refill at 1k/mo"
+        ],
+        [
+          "Primary Refill SKU (OEM Cost)",
+          "Epson 502 ($18.99 BK / $44.99 CMY)",
+          "HP 936e ($69.99 BK / $119.99 CMY)",
+          "HP CMY refill costs 2.67x more for 72% less yield"
+        ],
+        [
+          "Compatible Supply Cost",
+          "$9.99 BK / $19.99 CMY",
+          "$39.99 BK / $69.99 CMY",
+          "HP firmware chips add friction"
+        ],
+        [
+          "Raw Mono / Color CPP (OEM)",
+          "0.31¢ / 1.06¢",
+          "2.80¢ / 10.07¢",
+          "Epson ~9.5x cheaper on OEM color"
+        ],
+        [
+          "Blended 70/30 CPP (OEM / Compat)",
+          "0.57¢ / 0.32¢ (1.28¢ / 1.03¢ All-In)",
+          "4.98¢ / 2.87¢ (5.69¢ / 3.58¢ All-In)",
+          "4.41¢/pg OEM spread"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month TCO and Break-Even Volume: 100 to 1,500 Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "Across a **70% B&W / 30% color mix** at **5% ISO coverage** with **20 lb bulk duplex paper** (**0.707¢/page**), the ET-3850's **4.41¢/page OEM savings** erases HP's $130 price gap at **2,946 cumulative pages**—or **Month 2** in stepped cash flow at 1,000 pages/month (**Month 3** at 500 pages/month). Even if your office adopts third-party compatible 936e cartridges, Epson still reaches break-even at **5,101 pages** (**5.1 months** at 1,000/mo) and saves **$677.47** over 36 months."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO & Break-Even Matrix: ET-3850 vs. HP OfficeJet Pro 9125e (70/30 Mix, 5% ISO)",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "Supply Tier",
+        "Epson ET-3850 3-Yr TCO",
+        "HP 9125e 3-Yr TCO (Refills)",
+        "3-Yr Net Savings & Break-Even"
+      ],
+      "rows": [
+        [
+          "100 / mo (70 / 30) — Idle",
+          "OEM",
+          "$494.10 (0 BK / 0 CMY)",
+          "$464.44 (1 BK / 1 CMY)",
+          "HP wins (-$29.66) · 6,458-pg BE"
+        ],
+        [
+          "500 / mo (350 / 150)",
+          "OEM",
+          "$541.49 (1 BK / 0 CMY)",
+          "$1,206.21 (5 BK / 4 CMY)",
+          "Epson saves $664.72 (BE Mo 3)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (All-In)",
+          "$767.95 (3 BK / 1 CMY)",
+          "$2,043.42 (10 BK / 7 CMY)",
+          "Epson saves $1,275.47 (2,946 pgs)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (Ex-Paper)",
+          "$513.36 ($101.96 ink)",
+          "$1,788.83 ($1,539.83 ink)",
+          "Epson saves $1,275.47"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "Compatible",
+          "$715.95 ($49.96 ink)",
+          "$1,393.42 ($889.83 ink)",
+          "Epson saves $677.47 (5,101 pgs)"
+        ],
+        [
+          "1,500 / mo (1,050 / 450)",
+          "OEM",
+          "$994.42 (5 BK / 2 CMY)",
+          "$2,880.64 (15 BK / 10 CMY)",
+          "Epson saves $1,886.22 (BE Mo 1)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month**, an HP OfficeJet Pro 9125e burns through **10 black and 7 CMY sets** of OEM 936e cartridges—totaling **$1,539.83 in ink alone** (plus $249 hardware and $254.59 paper = **$2,043.42**). Over the same 36,000 pages, the ET-3850 requires just **3 black bottles and 1 CMY pack ($101.96)** plus **$32.40** in normalized maintenance, delivering **$1,275.47 in net savings**—money you can confirm in our [Break-Even Volume Solver](/printer-break-even-volume-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Starter Cartridge Trap and HP Dynamic Security Firmware Risks"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why HP's 500/400 Starter Yield and Firmware Updates Matter",
+      "text": "At 700 B&W / 300 color pages monthly, the HP 9125e exhausts its **500/400 starter cartridges inside Month 2**, forcing an immediate **$189.98 OEM refill** that pushes Year-1 HP spending to **$853.80** vs. **$493.65** on the ET-3850. Worse, HP `e`-series firmware updates enforce Dynamic Security chip checks that can reject third-party 936e cartridges mid-year, whereas Epson 502 tanks accept unchipped bottled ink under Magnuson-Moss protections."
+    },
+    {
+      "type": "p",
+      "text": "There is only one workload where HP wins on cash: ultra-low-volume desks under **120 pages/month**. At **100 pages/month** (3,600 pages over 36 months), Epson's **$2.40/month ($86.40) idle purge penalty** combines with its $130 upfront premium to leave the 9125e **$29.66 cheaper** (**$464.44 vs. $494.10**)—though as our [cartridge inkjet replacement guide](/laser-vs-ink-tank-comparisons/replacing-cartridge-inkjets-with-laser-or-supertank/) notes, sub-120-page offices are usually better served by a monochrome laser than either inkjet."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers and Pigment vs. Dye Ink Tradeoffs"
+    },
+    {
+      "type": "p",
+      "text": "One genuine technical advantage for the HP 9125e is **all-pigment ink** across all four channels, giving color charts better resistance to wet hands and highlighters on 20 lb bond than Epson 502's dye CMY inks. However, heavy-coverage graphics turn that perk into a severe budget drain:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1,000/mo at 10% Dense Text + 24 lb Duplex Laser Paper:** ET-3850 totals **$1,090.87** (2.17¢ all-in) vs. HP 9125e at **$3,449.25** (10.41¢ all-in, 19 BK / 12 CMY cartridges)—Epson saves **$2,358.38** and breaks even at **1,578 pages**.",
+        "**1,000/mo at 20% Heavy Graphics + 28 lb Presentation Paper (Simplex):** ET-3850 costs **$2,186.23** vs. HP 9125e at **$6,754.42** (35 BK / 23 CMY sets = **$5,209.42** ink alone)—Epson saves **$4,568.19** and crosses over in **855 pages**.",
+        "**600/mo Flyer Runs (200 B&W / 400 Color, 20% Coverage, 28 lb Simplex):** ET-3850 lands at **$1,592.93** (6.25¢ all-in) vs. HP 9125e at **$5,326.20** (29.60¢ all-in)—a **$3,733.27** spread."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Decision Matrix for Small Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Default to Epson ET-3850 Above 250 Pages/Month",
+          "text": "Any office printing 250 to 1,200 pages monthly recoups the $130 price gap within 3 to 12 months and avoids buying dozens of expensive 936e plastic cartridges."
+        },
+        {
+          "name": "Step Up to All-Pigment Tanks If Highlighter Smear Is a Dealbreaker",
+          "text": "If you want HP 9125e pigment durability without 10.07¢/page color costs, compare the ET-3850 against commercial pigment tanks in our [HP Smart Tank vs. Brother mono laser guide](/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-hp-smart-tank-7301-3-year-cost/)."
+        },
+        {
+          "name": "Skip Both Inkjets Below 120 Pages/Month",
+          "text": "Intermittent desks printing <120 pages/month should avoid tank purge waste ($86.40/3 yr) and expensive cartridge ink by deploying a duplex monochrome laser."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact monthly B&W and color page counts in our 3-Year TCO Calculator to see the exact month the Epson EcoTank ET-3850 pays back over the HP OfficeJet Pro 9125e."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does it take for the Epson ET-3850 to beat the HP OfficeJet Pro 9125e?",
+      "a": "At a 70% B&W / 30% color mix (5% ISO coverage) on OEM supplies, the ET-3850 breaks even against the HP 9125e's $130 lower price in just 2,946 pages—Month 2 stepped at 1,000 pages/month and Month 3 at 500 pages/month. Even with compatible 936e cartridges, Epson pays back in 5,101 pages."
+    },
+    {
+      "q": "Why is the HP OfficeJet Pro 9125e Year-1 cost so high despite its $249 price?",
+      "a": "HP includes tiny 500-page black and 400-page color starter cartridges that run out in weeks at 1,000 pages/month, forcing immediate $69.99 black and $119.99 CMY HP 936e replacements that push Year-1 spend to $853.80 OEM versus $493.65 on the ET-3850."
+    },
+    {
+      "q": "Is third-party HP 936e ink safe from firmware lockouts?",
+      "a": "While the Magnuson-Moss Warranty Act prevents HP from voiding warranties simply for third-party ink use, HP Dynamic Security firmware updates on e-series printers can disable non-HP chipped cartridges. Epson 502 tank refills have no cartridge microchips to block."
+    },
+    {
+      "q": "When should a small office still pick the HP 9125e over the ET-3850?",
+      "a": "Only at ultra-low volumes under ~120 pages/month where the EcoTank loses $2.40/month to idle head-cleaning waste, or when fast 18 ppm all-pigment color bursts take absolute priority over saving $677 to $1,275 over three years."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-3850",
+    "epson-502-oem-bottles",
+    "epson-ecotank-et-4850",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/color-laser-vs-11x17-inkvestment-tank-tco/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-epson-ecotank-et-m1170-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-hp-smart-tank-7301-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

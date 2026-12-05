@@ -1,0 +1,225 @@
+{
+  "slug": "20lb-vs-24lb-paper-cost-per-page-impact",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/20lb-vs-24lb-paper-cost-per-page-impact/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "20lb vs 24lb copy paper cost per page",
+  "title": "20 lb vs. 24 lb Paper: True Per-Page Cost in Duplex Runs",
+  "seoTitle": "20 lb vs. 24 lb Paper CPP: Half-Cent Duplex Cost Impact",
+  "metaDescription": "24 lb duplex laser paper adds only 0.49¢/page (+$105.58 over 3 years at 600/mo) over 20 lb bulk stock while stopping bleed-through. Run our TCO calculator.",
+  "excerpt": "Most offices reflexively buy 20 lb copy paper to cut costs, unaware that auto-duplexing shrinks the price gap to 24 lb 98-bright laser paper to less than half a cent per printed side. See how paper weight alters 3-year TCO on mono lasers, color lasers, and Epson 542 ink tanks.",
+  "quickAnswer": "Stepping up from 20 lb bulk copy paper ($6.80/ream, 1.36¢/sheet) to 24 lb 98-bright duplex laser paper ($11.50/ream, 2.30¢/sheet) adds 0.94¢ per single-sided sheet—but only 0.49¢ per printed side in automatic duplex mode (0.71¢ vs. 1.20¢/impression). At 600 duplex pages/month over 3 years, 24 lb stock adds just $105.58 total ($2.93/month), yet eliminates bleed-through and reprint waste on dense color packets.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Side-by-side macro comparison photograph of a ream of heavyweight 24 lb bright white laser paper next to thinner 20 lb standard copy paper with a clean printed double-sided financial sheet showing zero bleed-through, sitting beside a laser printer output tray, crisp office lighting, photorealistic, zero text, no words, no brand logos, no watermarks.",
+    "alt": "Comparison of heavyweight 24 lb laser paper and standard 20 lb copy paper beside an office printer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Per-Impression Paper Math: 20 lb vs. 24 lb vs. 28 lb"
+    },
+    {
+      "type": "p",
+      "text": "In US office supply procurement, paper thickness is sold by basis weight—most commonly **20 lb Bond (`75 gsm`)**, **24 lb Laser (`90 gsm`)**, and **28 lb Presentation (`105 gsm`)**. At standard commercial case pricing from `src/data/pricing.json`, 20 lb bulk copy paper runs **`$6.80/ream` (`$0.0136/sheet`)**, 24 lb 98-bright duplex laser paper runs **`$11.50/ream` (`$0.0230/sheet`)**, and 28 lb presentation stock runs **`$18.00/ream` (`$0.0360/sheet`)**."
+    },
+    {
+      "type": "p",
+      "text": "When printing single-sided (simplex), upgrading from 20 lb to 24 lb adds **`0.94¢ per page`** (`$9.40` per 1,000 pages). However, turning on **automatic two-sided (duplex) printing** applies our benchmark **`0.52` sheet multiplier** (accounting for odd-page client packets that leave one back side blank). That drops paper cost per printed impression to **`0.71¢/page` for 20 lb** versus **`1.20¢/page` for 24 lb**—a net gap of just **`0.49¢ per side` (`$4.89` per 1,000 impressions)**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Cheap 20 lb Paper Often Costs More Than 24 lb on Color Runs",
+      "text": "On an OEM **Brother MFC-L3780CDW** printing 10% dense color packets (`16.76¢/page` toner + drum), a **3% jam, curl, or show-through reprint rate** on thin 20 lb sheets wastes **`0.50¢/page`** in lost toner and drum life—more than the entire **`0.49¢/page`** price difference to upgrade to jam-resistant **24 lb 98-bright stock**."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Impact Across Laser and Ink Tank Fleets"
+    },
+    {
+      "type": "p",
+      "text": "Paper weight does not affect every printer equally. Because **Epson EcoTank Pro (`542`)** ink costs less than a penny per page, paper becomes the single largest recurring expense on an ink tank—whereas on an OEM color laser, paper is barely a rounding error next to **TN229XL** toner. The table below models exact 36-month duplex costs at **600 pages/month (`10%` dense contracts, `400 B&W / 200 Color`)** and **1,500 pages/month (`5%` ISO memos, `1,000 B&W / 500 Color`)**."
+    },
+    {
+      "type": "table",
+      "caption": "20 lb vs. 24 lb Duplex Paper Impact on 3-Year TCO (Modeled Retail & Supply Benchmarks)",
+      "headers": [
+        "Printer & Monthly Workload",
+        "Paper Grade (Duplex CPP)",
+        "Supplies + Maint CPP",
+        "All-In CPP",
+        "3-Year Paper Spend",
+        "3-Year All-In TCO"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L2460DW** (`600/mo`, `10%` Dense)",
+          "20 lb (`0.71¢`)",
+          "6.32¢",
+          "7.03¢",
+          "$152.76",
+          "**$1,737.60**"
+        ],
+        [
+          "**Brother HL-L2460DW** (`600/mo`, `10%` Dense)",
+          "24 lb (`1.20¢`)",
+          "6.32¢",
+          "7.52¢",
+          "$258.34",
+          "**$1,843.18**"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`400/200/mo`, `10%` Dense)",
+          "20 lb (`0.71¢`)",
+          "16.76¢",
+          "17.47¢",
+          "$152.76",
+          "**$3,893.40**"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`400/200/mo`, `10%` Dense)",
+          "24 lb (`1.20¢`)",
+          "16.76¢",
+          "17.96¢",
+          "$258.34",
+          "**$3,998.98**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`400/200/mo`, `10%` Dense)",
+          "20 lb (`0.71¢`)",
+          "1.60¢",
+          "2.31¢",
+          "$152.76",
+          "**$961.15**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`400/200/mo`, `10%` Dense)",
+          "24 lb (`1.20¢`)",
+          "1.60¢",
+          "2.80¢",
+          "$258.34",
+          "**$1,066.73**"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`1,000/500/mo`, `5%` ISO)",
+          "20 lb (`0.71¢`)",
+          "9.35¢",
+          "10.06¢",
+          "$381.89",
+          "**$5,362.67**"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`1,000/500/mo`, `5%` ISO)",
+          "24 lb (`1.20¢`)",
+          "9.35¢",
+          "10.55¢",
+          "$645.84",
+          "**$5,626.62**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`1,000/500/mo`, `5%` ISO)",
+          "20 lb (`0.71¢`)",
+          "0.91¢",
+          "1.61¢",
+          "$381.89",
+          "**$1,354.41**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`1,000/500/mo`, `5%` ISO)",
+          "24 lb (`1.20¢`)",
+          "0.91¢",
+          "2.10¢",
+          "$645.84",
+          "**$1,618.36**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the paradox: at **1,500 pages/month** on the **Epson EcoTank Pro ET-5150**, upgrading from 20 lb to 24 lb duplex stock adds `$263.95` over 3 years—raising all-in CPP by **30.4%** (`1.61¢` to `2.10¢`) because paper makes up **57% of total per-page cost** (`1.20¢ / 2.10¢`). On the **Brother MFC-L3780CDW**, the exact same `$263.95` paper upgrade raises 3-year TCO by only **4.9%** (`$5,362.67` to `$5,626.62`) because **TN229XL** toner dominates the bill."
+    },
+    {
+      "type": "h2",
+      "text": "Opacity, Duplex Curl & Ink Absorption: Where 24 lb Earns Its Premium"
+    },
+    {
+      "type": "p",
+      "text": "Weight alone is not why 24 lb paper outperforms 20 lb stock in small-office printers—**opacity, stiffness, and surface sizing** solve three mechanical issues:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Duplex Ink Bleed & Ghosting:** Standard 20 lb 92-bright paper averages ~88%–90% opacity. When an EcoTank (`Epson 542`) lays down dark charts on side 1, wet pigment penetrates cellulose pores and ghosts visibly onto side 2. Moving to **24 lb 98-bright laser paper** (such as Hammermill Laser Print, 90 gsm) raises opacity and prevents wet-sheet curl during the duplex flip cycle.",
+        "**High-Heat Laser Curl Reduction:** Monochrome lasers (`HL-L2460DW`, `MFC-L2900DW`) flash-bake toner at 350–400°F. Thin 20 lb sheets lose moisture rapidly on pass 1 and curl before pass 2 enters the duplex inverter, causing dog-ears and paper jams inside the fuser exit.",
+        "**28 lb Presentation Stock Restraint:** Stepping all the way up to **28 lb (`105 gsm`, `$18.00/ream`, `1.87¢` duplex)** adds `+$144.62` per 600/mo over 24 lb (`+$361.55` at 1,500/mo) and drops effective cassette capacity by ~25% (`250`-sheet tray holds ~185 sheets). Reserve 28 lb strictly for tri-fold brochures and heavy cover sheets."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Paper Cost Swings Break-Even Volume Between Laser and Ink Tank"
+    },
+    {
+      "type": "p",
+      "text": "Because paper choice affects both machines equally (`$0.0071` vs `$0.0120` per duplex side), upgrading from 20 lb to 24 lb stock **does not change the pure hardware break-even page count** between a **Brother MFC-L3780CDW** (`$499`) and an **Epson EcoTank Pro ET-5150** (`$549`). However, higher-opacity 24 lb sheets eliminate the damp duplex smear and show-through complaints that historically pushed small offices back toward costlier color lasers."
+    },
+    {
+      "type": "h2",
+      "text": "Split-Tray Procurement Strategy: Never Overpay for Internal Drafts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Buy 10-Ream Cases of 20 lb Stock for Internal Print Queues",
+          "text": "Use `$6.80/ream` 20 lb duplex (`0.71¢/impression`) for tax preparation check-prints, medical intake sheets, packing slips, and draft contract redlines where opacity does not matter."
+        },
+        {
+          "name": "Stock 5-Ream Cases of 24 lb 98-Bright Laser Paper for Client Output",
+          "text": "At just `$2.93/month` extra per 600 duplex pages, reserving 24 lb stock (`1.20¢/impression`) for executed contracts, CPA financial statements, and color proposals maximizes visual authority."
+        },
+        {
+          "name": "Verify Printer Tray Weights & Separate Drum Math",
+          "text": "Remember that duplexing cuts paper sheets by 48% regardless of weight, while **DR830 (`15k`)** and **DR229CL (`30k`)** drums still count every side printed. Run both paper tiers in our [Cost Per Page Calculator](/printer-cost-per-page-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Toggle between 20 lb Bulk, 24 lb Duplex Laser, and 28 lb Presentation paper in our Printer Cost Per Page & 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much more does 24 lb paper cost per page than 20 lb paper in duplex mode?",
+      "a": "At $11.50/ream versus $6.80/ream, 24 lb paper costs $0.0230 per physical sheet versus $0.0136 for 20 lb (+$0.0094 simplex). With automatic duplexing (0.52 sheet multiplier), 24 lb drops to $0.0120 per printed side versus $0.0071 for 20 lb—an extra $0.0049 (under half a cent) per impression."
+    },
+    {
+      "q": "Does 24 lb paper use less toner or ink than 20 lb paper?",
+      "a": "Smooth calendered 24 lb laser paper does not change the digital coverage file, but it improves electrostatic toner transfer efficiency and stops liquid ink feathering, preventing the 10%–20% quality-mode ink bump or jam reprints common on rough economy 20 lb recycled stock."
+    },
+    {
+      "q": "Is 24 lb paper worth it on an Epson EcoTank Pro ET-5150 or ET-5850?",
+      "a": "Yes for double-sided color reports and client packets. Even though 24 lb duplex paper (1.20¢/side) costs more than Epson 542 pigment ink itself (0.49¢–1.60¢/side), it eliminates wet-duplex curl and ink show-through—keeping total all-in cost near 2.1¢–2.8¢/page."
+    },
+    {
+      "q": "What happens if we run compatible TN830XL toner on 24 lb paper—does it void our Brother warranty?",
+      "a": "No. Both Brother printers handle 24 lb (90 gsm) paper natively in the standard cassette, and the US Magnuson-Moss Warranty Act protects your right to use third-party compatible toner unless a specific cartridge directly causes physical printer damage."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/toner-save-and-draft-mode-real-savings/",
+    "/page-yield-iso-standards-and-coverage-math/font-choice-century-gothic-ecofont-toner-savings/",
+    "/page-yield-iso-standards-and-coverage-math/barcodes-and-shipping-labels-toner-coverage/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

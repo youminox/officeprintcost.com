@@ -1,0 +1,221 @@
+{
+  "slug": "tabloid-11x17-ink-toner-yield-halving",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/tabloid-11x17-ink-toner-yield-halving/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "11x17 ledger toner ink consumption",
+  "title": "11x17 Ledger Printing: Why Every Tabloid Sheet Counts as 2",
+  "seoTitle": "11x17 Ledger Printing: Why Every Tabloid Sheet Counts as 2",
+  "metaDescription": "11x17 ledger sheets double print area to 187 sq in, halving ISO yield to 50% (15% on heavy graphics). Compare ET-16600 vs ET-15000 CPP in our calculator.",
+  "excerpt": "US Tabloid 11 x 17 sheets contain exactly double the printable area of US Letter, slicing rated ISO/IEC 24711 and 19798 page yields in half before dense CAD lines or color charts even start. Compare true 3-year wide-format TCO across Epson 502, Epson 542 pigment, and Brother LC406XL.",
+  "quickAnswer": "A single 11 x 17 ledger sheet covers 187.0 sq in—exactly 2.00x the 93.5 sq in of US Letter—so every 11 x 17 side consumes 2.00 ISO Letter-equivalents at 5% coverage and cuts rated bottle yield by 50% (Epson 542 drops from 7,500 BK / 6,000 CMY to 3,750 / 3,000 sheets). On 20% heavy color site plans (6.80x combined factor) at 500 tabloid sheets/month, an Epson EcoTank Pro ET-16600 runs $2,491.02 over 3 years versus $2,792.78 on a Brother MFC-J6555DW.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Wide-angle studio shot of a large 11x17 tabloid wide-format ink tank office printer outputting full-color architectural floorplan sheets beside four sealed pigment ink bottles and a replaceable waste maintenance box on an engineering firm worktable, crisp natural daylight, photorealistic, zero text, no readable words, no brand logos, no watermarks.",
+    "alt": "Wide-format 11x17 ink tank printer with architectural floorplans, four ink bottles, and maintenance box"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact 2.00x Surface-Area Geometry of 11x17 Ledger Printing"
+    },
+    {
+      "type": "p",
+      "text": "When general contractors, architectural studios, CPA firms printing 18-column audit ledgers, or real estate marketing teams buy an **11 x 17 (Tabloid / Ledger)** printer, bottle and cartridge boxes still advertise **US Letter ISO/IEC 24711** yields—such as **7,500 black / 6,000 color pages** for **Epson 502** and **Epson 542** bottles. Those yields are measured on 8.5 x 11 sheets (`93.5 sq in`)."
+    },
+    {
+      "type": "p",
+      "text": "Place two 8.5 x 11 sheets side by side in portrait orientation and you get **17 x 11 inches = 187.0 square inches**. Every printed side of an 11 x 17 ledger sheet is literally **two Letter pages fused together (`2.00x` area multiplier)**. At standard 5% ISO density, one 11 x 17 sheet consumes the exact same ink or toner mass as two Letter sheets—immediately halving rated ISO bottle yield (`50%`) and cutting **T04D1** or **C9345** maintenance-pad sheet counts on borderless jobs."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Heavy 11x17 Color Plans Drop Yield to 14.7% of the Box Rating",
+      "text": "Real 11 x 17 documents are rarely sparse 5% memos. Full-sheet CAD markups and 18-column trial balances hit **10% dense coverage (`1.85x`)**, pushing the 11 x 17 multiplier to **`3.70x` (`2.00 x 1.85`)**. Full-color retail site plans, elevation renderings, and open-house brochures hit **20% heavy coverage (`3.40x`)**, driving the multiplier to **`6.80x` (`2.00 x 3.40`)**—cutting a `6,000`-page Letter color set down to just **`882` 11 x 17 color sheets**."
+    },
+    {
+      "type": "h2",
+      "text": "Effective 11x17 Yield & 3-Year TCO at 500 Ledger Sheets/Month"
+    },
+    {
+      "type": "p",
+      "text": "To model realistic small-office wide-format spending, consider a 6-person architecture, engineering, or accounting team printing **500 single-sided 11 x 17 sheets per month** (**300 B&W + 200 Color**, 18,000 ledger sheets over 36 months) on `$0.032/sheet` 20 lb tabloid paper (`$576.00` total 3-year paper spend). Below is the exact math from `src/lib/pricing.ts` across the **Epson EcoTank ET-15000** (`Epson 502`), **Epson EcoTank Pro ET-16600** (`Epson 542` all-pigment), and **Brother MFC-J6555DW** (`LC406XL` cartridge INKvestment)."
+    },
+    {
+      "type": "table",
+      "caption": "11x17 Ledger 3-Year TCO at 500 Sheets/Month (300 B&W / 200 Color, Simplex Tabloid Stock)",
+      "headers": [
+        "11x17 Printer & Supply Mode (Modeled Retail)",
+        "Coverage Tier (Combined Factor)",
+        "Effective 11x17 Yield (BK / CMY)",
+        "Ink + Maint CPP",
+        "All-In CPP (incl. Paper)",
+        "3-Year All-In TCO"
+      ],
+      "rows": [
+        [
+          "**Epson EcoTank ET-15000** (`$599`, `502` Bottles)",
+          "5% ISO Tabloid (`2.00x`)",
+          "3,750 / 3,000",
+          "1.20¢",
+          "4.40¢",
+          "**$1,319.16**"
+        ],
+        [
+          "**Epson EcoTank ET-15000** (`$599`, `502` Bottles)",
+          "10% Dense CAD (`3.70x`)",
+          "2,027 / 1,622",
+          "2.14¢",
+          "5.34¢",
+          "**$1,466.11**"
+        ],
+        [
+          "**Epson EcoTank ET-15000** (`$599`, `502` Bottles)",
+          "20% Heavy Plans (`6.80x`)",
+          "1,103 / 882",
+          "3.85¢",
+          "7.05¢",
+          "**$1,722.03**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-16600** (`$999`, `542` Pigment)",
+          "5% ISO Tabloid (`2.00x`)",
+          "3,750 / 3,000",
+          "1.89¢",
+          "5.09¢",
+          "**$1,831.15**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-16600** (`$999`, `542` Pigment)",
+          "10% Dense CAD (`3.70x`)",
+          "2,027 / 1,622",
+          "3.42¢",
+          "6.62¢",
+          "**$2,041.11**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-16600** (`$999`, `542` Pigment)",
+          "20% Heavy Plans (`6.80x`)",
+          "1,103 / 882",
+          "6.21¢",
+          "9.41¢",
+          "**$2,491.02**"
+        ],
+        [
+          "**Brother MFC-J6555DW** (`$329`, `LC406XL` OEM)",
+          "5% ISO Tabloid (`2.00x`)",
+          "3,000 / 2,500",
+          "3.71¢",
+          "6.91¢",
+          "**$1,490.93**"
+        ],
+        [
+          "**Brother MFC-J6555DW** (`$329`, `LC406XL` OEM)",
+          "10% Dense CAD (`3.70x`)",
+          "1,622 / 1,351",
+          "6.87¢",
+          "10.07¢",
+          "**$2,027.87**"
+        ],
+        [
+          "**Brother MFC-J6555DW** (`$329`, `LC406XL` OEM)",
+          "20% Heavy Plans (`6.80x`)",
+          "882 / 735",
+          "12.62¢",
+          "15.82¢",
+          "**$2,792.78**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **break-even crossover** between the `$329` **Brother MFC-J6555DW** (`LC406XL` `$48.99` BK / `$129.99` CMY) and the `$999` **Epson EcoTank Pro ET-16600** (`Epson 542` `$29.99` BK / `$74.99` CMY). On light 5% spreadsheets, the Brother's `$670` lower upfront price wins over 36 months (`$1,490.93` vs `$1,831.15`). At 10% dense CAD (`$2,027.87` vs `$2,041.11`), they hit a dead heat right at 18,000 sheets. Once coverage reaches **20% heavy color site plans**, the ET-16600 saves **6.41¢ per 11 x 17 sheet**, crossing break-even at **10,453 sheets (Month 21)** and netting **`$301.76` in 3-year savings**—while adding auto-duplex 11 x 17 printing and scanning that the ET-15000 lacks."
+    },
+    {
+      "type": "h2",
+      "text": "Epson 502 vs. Epson 542 Pigment & Maintenance Box Drain on 11x17"
+    },
+    {
+      "type": "p",
+      "text": "Why does the **ET-15000** (`$1,722.03` at 20% 11 x 17) under-price the **ET-16600** (`$2,491.02`) by `$768.99` over 3 years? Two engineering trade-offs explain the spread:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Dye CMY vs. Waterproof All-Pigment:** **Epson 502** (`$18.99` BK / `$44.99` CMY) uses pigment black paired with **dye cyan, magenta, and yellow**. Dye CMY drops color ink cost by ~40%, making it ideal for indoor real estate flyers and CPA ledgers, but wet rain or coffee on a construction trailer table smears color callouts immediately. **Epson 542 (T542)** (`$29.99` BK / `$74.99` CMY) uses all-pigment waterproof ink across all 4 channels—mandatory for outdoor job-site blueprints and highlighter markups.",
+        "**Tray & Speed Architecture:** The ET-15000 feeds 11 x 17 through a rear slot (`17 ppm` B&W / `9 ppm` color Letter, manual 11 x 17 duplexing), whereas the ET-16600 houses dual 250-sheet drawers plus a 50-sheet rear feed and delivers **25 ppm B&W and color** with true **11 x 17 auto-duplex**.",
+        "**T04D1 / C9345 Maintenance Box Saturation:** Wide-format piezo printheads contain more active nozzles and purge more ink per maintenance cycle—plus **borderless 11 x 17 printing** fires overspray mist directly into the platen sponges, filling the **Epson T04D1** (`~25,000–30,000` Letter pages) noticeably faster than plain Letter jobs. Keeping a spare chipped maintenance box in the supply closet prevents mid-bid print lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wide-Format Ink Tank vs. Leased 11x17 Color Copier Click Math"
+    },
+    {
+      "type": "p",
+      "text": "Many US engineering and real estate offices default to leasing a floor-standing 11 x 17 color copier strictly to access tabloid paper trays. Under standard managed print contracts, a single 11 x 17 color sheet counts as **two color clicks** (`$0.16–$0.30` per sheet before lease fees). At 500 ledger sheets/month (`200` color), even a `20%` heavy color run on an **Epson EcoTank Pro ET-16600** (`9.41¢` all-in including paper) saves thousands of dollars in hardware leases and click surcharges over 36 months."
+    },
+    {
+      "type": "h2",
+      "text": "4 Procurement Rules for 11x17 Small-Office Print Fleets"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Keep Letter Jobs Out of the 11x17 Printer Unless Needed",
+          "text": "If you run an ET-16600 alongside a Letter mono laser, route pure B&W Letter forms to the fast 36 ppm laser so wide-format trays stay dedicated to ledger and blueprint jobs."
+        },
+        {
+          "name": "Default CAD & Ledger Previews to Scaled 8.5x11 Drafts",
+          "text": "Printing internal review check-sets at 50% scale onto US Letter cuts ink, paper, and maintenance-pad wear by **50% per sheet** before issuing final 11 x 17 client sign-off sets."
+        },
+        {
+          "name": "Stock Spare T04D1 or C9345 Maintenance Boxes Alongside Bottles",
+          "text": "Wide-format Epson EcoTanks lock printing completely when the waste ink pad counter hits 100%. A `$12.99–$19.99` user-swappable box restores printing in two minutes."
+        },
+        {
+          "name": "Verify Break-Even Volume Before Paying for Commercial Ledger Hardware",
+          "text": "Below 250 11 x 17 sheets/month, lower-upfront units (`ET-15000` or `MFC-J6555DW`) beat `$999` Pro tanks unless you need waterproof 542 pigment or auto-duplex 11 x 17 scanning."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Convert your monthly 11 x 17 sheets to Letter-equivalents (2x) and test your exact break-even volume in our 3-Year TCO & Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does printing 11x17 cut my Epson 502 or 542 ink yield in half?",
+      "a": "ISO/IEC 24711 yields (7,500 black / 6,000 color for Epson 502 and 542) are tested on 8.5 x 11 US Letter sheets (93.5 sq in). An 11 x 17 sheet covers 187.0 sq in—exactly double the area—so 5% coverage on 11 x 17 deposits 2.00x the ink per side, halving sheet yield to 3,750 black and 3,000 color pages."
+    },
+    {
+      "q": "Should we buy the Epson ET-15000 (502 bottles) or ET-16600 (542 pigment) for blueprints?",
+      "a": "Choose the ET-16600 if prints go to construction sites, face rain or highlighters, or require auto-duplex 11 x 17 printing and 25 ppm speed—its Epson 542 ink is 100% waterproof pigment. Choose the ET-15000 if 11 x 17 volume is occasional (under 300/month), stays indoors, and you want the lowest 3-year ink cost ($1,722.03 at 20% heavy color)."
+    },
+    {
+      "q": "How long does an Epson T04D1 maintenance box last when printing 11x17?",
+      "a": "The Epson T04D1 maintenance box is rated for roughly 25,000 to 30,000 standard Letter pages (~$0.0009/page), which drops toward 12,500–15,000 sheets on heavy 11 x 17 workloads or frequent borderless printing because edge overspray and idle head cleanings fill the absorber pads faster."
+    },
+    {
+      "q": "Can an 11x17 ink tank handle low monthly volume without clogging?",
+      "a": "If your office prints fewer than 120 Letter-equivalents (~60 11x17 sheets) per month, automatic capping cleanings burn roughly $2.40/month in idle purge ink. Schedule a weekly 1-page color nozzle pattern and leave the printer plugged into standby power rather than a switched power strip."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/starter-inbox-cartridge-yield-trap-math/",
+    "/page-yield-iso-standards-and-coverage-math/ink-tank-economy-mode-vs-standard-yield/",
+    "/page-yield-iso-standards-and-coverage-math/pdf-dark-background-printing-toner-drain/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

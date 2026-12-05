@@ -1,0 +1,233 @@
+{
+  "slug": "brother-tn850-vs-tn880-workgroup-cpp",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/brother-tn850-vs-tn880-workgroup-cpp/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother tn850 vs tn880 cost per page",
+  "title": "Brother TN850 (8,000) vs. TN880 (12,000): Workgroup Cost-Per-Page Math",
+  "seoTitle": "Brother TN850 vs. TN880: 8k vs. 12k Workgroup CPP & TCO",
+  "metaDescription": "Brother TN850 (2.00¢/pg) vs. TN880 (1.67¢/pg OEM, 0.77¢ compat) with DR820 drum math and 19,001-page break-even. Test your volume in our TCO Calculator.",
+  "excerpt": "Compare the 8,000-page Brother TN850 and 12,000-page TN880 using verified ISO/IEC 19752 coverage curves, DR820 drum amortization, and 36-month workgroup TCO. Learn the exact page threshold where super-high-yield TN880 stops stranding toner and saves hundreds.",
+  "quickAnswer": "With DR820 drum wear included ($149.99 / 30,000 pages = 0.50¢/page), genuine Brother TN880 (12,000 pages at a $139.99 modeled street benchmark) delivers 1.67¢ per page versus 2.00¢ per page on TN850 (8,000 pages at $119.99)—cutting toner-only cost by 22.2%. However, TN880 only beats TN850 permanently past 19,001 cumulative pages (528 pages/month over 36 months); at 1,500 pages/month, TN880 saves $139.98 OEM or cuts 3-year TCO to $1,245.82 on pre-chipped compatibles (0.77¢/page).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Three-quarter front-angle studio photograph of a rugged matte-gray workgroup monochrome laser printer on a light oak US office credenza beside two sealed high-capacity black toner boxes, a 500-sheet US Letter paper ream, and printed financial ledger pages, crisp natural window daylight, shallow depth of field, photorealistic, zero text, no words, no brand logos, no watermarks.",
+    "alt": "Workgroup monochrome laser printer beside high-yield black toner boxes and US Letter ledger pages"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "TN850 vs. TN880 Yield, DR820 Drum Math & Chassis Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "For US small offices running legacy Brother workgroup lasers—such as the 48 ppm **Brother HL-L6300DW** ($429 hardware, 3,000-page inbox toner), HL-L6200DW, or MFC-L6700DW—choosing between the 8,000-page **TN850** high-yield cartridge and the 12,000-page **TN880** super-high-yield cartridge looks straightforward on paper. Yet procurement managers routinely miss two mechanical and accounting realities: **physical hopper compatibility** across the L5000 vs. L6000 series and **DR820 separate drum amortization**."
+    },
+    {
+      "type": "p",
+      "text": "First, verify chassis fitment before bulk ordering. Heavy-duty **HL-L6200DW, HL-L6300DW, and MFC-L6700DW** units natively accept the deep-hopper 12,000-page TN880 alongside TN850 (8,000 pages) and TN820 (3,000 pages). Mid-tier models like the HL-L5200DW natively spec TN820 and TN850—though many aftermarket fleets confirm TN880 operation depending on plastic side-rail keying. Second, unlike all-in-one Canon or HP cartridges that include a fresh photoreceptor on every swap, Brother separates toner from the **DR820 imaging drum unit**, modeled at **$149.99 over 30,000 ISO pages (`$0.00500` or `0.50¢/page`)**. That fixed half-cent drum load applies equally whether you install TN850 or TN880."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Compare Toner-Only CPP Without Adding DR820 Drum Wear",
+      "text": "Dividing a $139.99 TN880 by 12,000 pages gives a misleading **1.17¢/page** headline figure. Adding the mandatory **0.50¢/page** DR820 drum amortization and **0.71¢/page** for 20 lb duplex copy paper (`$6.80/ream × 0.52`) brings real OEM all-in print cost to **2.37¢/page**—and **1.48¢/page** even on $32.99 compatible TN880 cartridges."
+    },
+    {
+      "type": "h2",
+      "text": "ISO/IEC 19752 Coverage Drop: 5% vs. 10% vs. 20% Effective Yield"
+    },
+    {
+      "type": "p",
+      "text": "Both TN850 and TN880 are rated under **ISO/IEC 19752** at 5% monochrome coverage on US Letter 8.5 x 11 plain paper. Real small-office workloads rarely stay at 5%. Using our standardized [coverage multipliers](/page-yield-iso-standards-and-coverage-math/5-percent-vs-10-percent-page-coverage-cost/), **10% dense legal contracts or tax schedules (`1.85x` draw)** slash effective yield by 45.9%, while **20% heavy shaded spreadsheets or bold manifests (`3.40x` draw)** slash yield by 70.6%. Because DR820 drum rotation tracks physical impressions rather than toner density, the 0.50¢/page drum component stays flat across coverage tiers while toner cost multiplies."
+    },
+    {
+      "type": "table",
+      "caption": "Brother TN850 vs. TN880 Pure Supply CPP & Effective Yield by Coverage (DR820 Drum Included)",
+      "headers": [
+        "Cartridge & Sourcing Tier",
+        "Modeled Benchmark Cost",
+        "5% ISO Yield",
+        "10% Dense Yield (1.85x)",
+        "20% Heavy Yield (3.40x)",
+        "5% Supply CPP (Toner + Drum)",
+        "10% Supply CPP (Toner + Drum)"
+      ],
+      "rows": [
+        [
+          "**TN850 OEM** (8,000 ISO)",
+          "$119.99",
+          "8,000 pgs",
+          "4,324 pgs",
+          "2,353 pgs",
+          "**2.00¢/pg** (1.50¢ + 0.50¢)",
+          "**3.27¢/pg** (2.77¢ + 0.50¢)"
+        ],
+        [
+          "**TN880 OEM** (12,000 ISO)",
+          "$139.99",
+          "12,000 pgs",
+          "6,486 pgs",
+          "3,529 pgs",
+          "**1.67¢/pg** (1.17¢ + 0.50¢)",
+          "**2.66¢/pg** (2.16¢ + 0.50¢)"
+        ],
+        [
+          "**TN880 Compat** (12,000 ISO)",
+          "$32.99",
+          "12,000 pgs",
+          "6,486 pgs",
+          "3,529 pgs",
+          "**0.77¢/pg** (0.27¢ + 0.50¢)",
+          "**1.01¢/pg** (0.51¢ + 0.50¢)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At 20% heavy graphics coverage (`3.40x`), TN850 collapses to just **2,353 pages** (**5.60¢/page** supply CPP with DR820), whereas TN880 OEM holds **3,529 pages** (**4.47¢/page**) and compatible TN880 holds **1.43¢/page**. On dense legal or medical billing forms, upgrading from TN850 to TN880 eliminates every third cartridge swap."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership & Step-Function Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Because offices buy whole cartridges rather than fractional grams of toner powder, **step-function break-even** creates a surprising twist at low monthly volume. On a $429 **Brother HL-L6300DW** with a 3,000-page inbox starter and 20 lb duplex paper (`$0.00707/page`), an office printing **500 pages/month** (18,000 total pages over 36 months) needs 15,000 post-inbox pages. Two TN850 cartridges (`$239.98`) deliver 16,000 pages—leaving only 1,000 unused pages in the hopper at Month 36—whereas two TN880 cartridges (`$279.98`) cost **$40.00 more** and leave 9,000 unprinted pages stranded at Year 3."
+    },
+    {
+      "type": "p",
+      "text": "TN880 first beats TN850 at **11,001 cumulative pages** (`306 pages/month`, where one TN880 at $139.99 avoids buying a second TN850 at $239.98) and **permanently crosses over at 19,001 cumulative pages (`528 pages/month`)**, where two TN880 cartridges ($279.98) permanently undercut three TN850 cartridges ($359.97) by $79.99."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month All-In TCO on Brother HL-L6300DW ($429 Hardware, 3k Inbox, DR820 Drum, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Coverage Tier",
+        "TN850 OEM ($119.99/8k)",
+        "TN880 OEM ($139.99/12k)",
+        "TN880 Compat ($32.99/12k)",
+        "TN880 OEM vs. TN850 Delta"
+      ],
+      "rows": [
+        [
+          "**500/mo** (18,000 pgs)",
+          "5% ISO (1.00x)",
+          "**$886.27** (2 carts)",
+          "$926.27 (2 carts)",
+          "**$712.27** (2 carts)",
+          "+$40.00 (9k toner stranded)"
+        ],
+        [
+          "**1,500/mo** (54,000 pgs)",
+          "5% ISO (1.00x)",
+          "$1,920.80 (7 carts)",
+          "**$1,780.82** (5 carts)",
+          "**$1,245.82** (5 carts)",
+          "**-$139.98 saved**"
+        ],
+        [
+          "**3,000/mo** (108,000 pgs)",
+          "5% ISO (1.00x)",
+          "$3,412.60 (14 carts)",
+          "**$2,992.65** (9 carts)",
+          "**$2,029.65** (9 carts)",
+          "**-$419.95 saved**"
+        ],
+        [
+          "**1,500/mo** (54,000 pgs)",
+          "10% Dense (1.85x)",
+          "$2,640.74 (13 carts)",
+          "**$2,340.78** (9 carts)",
+          "**$1,377.78** (9 carts)",
+          "**-$299.96 saved**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Compatible TN880, Ink Tank Purge Math & Paper Weight Choices"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating TN880 against third-party cartridges and monochrome ink tanks reveals clear procurement lanes for US offices:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Pre-Chipped Compatible TN880 ($32.99/12k):** Drops toner-only cost to **0.27¢/page** (`0.77¢/page` with DR820 drum), cutting 36-month all-in TCO at 1,500 pages/month from **$1,780.82 down to $1,245.82** ($535.00 saved) and saving **$963.00** at 3,000 pages/month.",
+        "**Supertank Comparison & Low-Volume Purges:** An all-pigment monochrome ink tank like the **Epson EcoTank ET-M2170** ($349 hardware, 11,000-page inbox, `0.43¢/page` OEM) beats TN880 OEM (`1.67¢/page`) on continuous text runs, yet drops behind if print volume falls below **120 pages/month** where automatic head-cleaning purges add **$2.40/month**—or if a 20-person office needs 48 ppm duplex output instead of 20 ppm.",
+        "**20 lb vs. 24 lb Paper Economics:** Running 20 lb bulk copy cases (`$6.80/ream`, `$0.00707/page` duplex) keeps paper at $381.89 over 54,000 impressions. Upgrading to 24 lb 98-bright duplex laser stock (`$11.50/ream`, `$0.01196/page` duplex) adds **$0.00489/page** ($264.06 over 54,000 pages) to prevent show-through on double-sided contracts."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Act & Firmware Best Practices",
+      "text": "Under the **US Magnuson-Moss Warranty Act (15 U.S.C. § 2302)**, Brother cannot void your HL-L6300DW or HL-L5200DW hardware warranty simply for running compatible TN880 or TN850 cartridges; the manufacturer must prove a specific aftermarket defect damaged the fuser or drum. Keep one sealed OEM TN880 on hand for diagnostic testing and verify DR820 drum counters separately."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Workgroup Procurement Audit for TN850/TN880 Fleets"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit lifetime page counts on every Brother workgroup unit",
+          "text": "Print the machine settings report as outlined in our [page-count audit guide](/page-yield-iso-standards-and-coverage-math/measuring-exact-annual-office-page-count/) to confirm whether each station exceeds 528 pages/month (`19,001` 3-year pages)."
+        },
+        {
+          "name": "Standardize TN880 on all L6200/L6300/L6700 stations above 530 pages/month",
+          "text": "Eliminate mixed TN850 inventory on high-volume printers so staff replace cartridges every 8 months instead of every 5 months at 1,500 pages/month."
+        },
+        {
+          "name": "Inspect actual toner coverage before locking annual budgets",
+          "text": "If your team prints 10% dense legal filings or tax returns, budget 9 TN880 units over 36 months at 1,500 pages/month rather than the 5 units projected by 5% ISO math."
+        },
+        {
+          "name": "Benchmark compatible TN880 vs. migrating to EcoTank Pro or TN920XXL",
+          "text": "Run your exact monthly monochrome and color split in the [Cost Per Page Calculator](/printer-cost-per-page-calculator/) before renewing hardware leases."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact monthly page volume and 5%–20% coverage mix into our 3-Year TCO Calculator to compare Brother TN850, TN880, and ink tank break-even."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a Brother TN880 cartridge in a printer that came with TN850?",
+      "a": "Only if the printer model explicitly supports the larger TN880 hopper, such as the Brother HL-L6200DW, HL-L6300DW, HL-L6400DW, MFC-L6700DW, and MFC-L6900DW. Entry workgroup models like the HL-L5000D, HL-L5100DN, and HL-L5200DW natively specify TN820 (3,000 pages) and TN850 (8,000 pages), so verify chassis compatibility before ordering TN880."
+    },
+    {
+      "q": "At how many pages per month does TN880 beat TN850?",
+      "a": "Because a single TN880 ($139.99 / 12,000 pages) replaces 1.5 TN850 cartridges ($119.99 / 8,000 pages), TN880 first pulls ahead at 11,001 cumulative pages (306/month) and permanently stays cheaper past 19,001 cumulative pages (528 pages/month over 36 months) without stranding excess toner at Year 3."
+    },
+    {
+      "q": "Does switching from TN850 to TN880 reduce DR820 drum replacement costs?",
+      "a": "No. The separate Brother DR820 drum unit ($149.99 for 30,000 ISO pages) wears based on physical page impressions, adding exactly 0.50 cents per page regardless of whether you install TN850, TN880, OEM, or compatible toner—and duplexing does not cut drum wear per printed side."
+    },
+    {
+      "q": "When should an office switch from a TN880 laser to a monochrome ink tank?",
+      "a": "If you print 800+ B&W pages every single week at steady cadence and do not require 48 ppm workgroup speeds, a pigment tank like the Epson EcoTank Pro ET-5150 or ET-M2170 lowers OEM supply cost to ~0.43¢–0.44¢/page. Below 120 pages/month, idle ink head-cleaning purges ($2.40/month) plus maintenance box wear make a Brother TN880 laser more reliable."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/ink-evaporation-rate-unused-tanks/",
+    "/page-yield-iso-standards-and-coverage-math/measuring-exact-annual-office-page-count/",
+    "/page-yield-iso-standards-and-coverage-math/5-percent-vs-10-percent-page-coverage-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

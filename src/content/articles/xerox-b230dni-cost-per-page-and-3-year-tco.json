@@ -1,0 +1,264 @@
+{
+  "slug": "xerox-b230dni-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/xerox-b230dni-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "xerox b230/dni cost per page 3 year tco",
+  "title": "Xerox B230/DNI Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Xerox B230/DNI Cost Per Page & 3-Year TCO Audit (5.00¢ OEM)",
+  "metaDescription": "Xerox B230/DNI 36-month TCO breakdown: 5.00¢ OEM vs 2.10¢ compatible CPP on 006R04400 toner, $2,233 3-yr total at 1k/mo, plus peer laser break-even math.",
+  "excerpt": "A transparent 36-month cost audit of the Xerox B230/DNI compact monochrome laser across 250, 1,000, and 2,500 monthly US Letter pages. Discover why its $179 hardware sticker masks a steep 5.00¢ OEM supply CPP and when compatible 006R04400 cartridges or rival Brother lasers win.",
+  "quickAnswer": "The Xerox B230/DNI looks cheap at $179 upfront, but genuine 006R04400 toner ($129.99 / 3,000 pages) and a 12,000-page 013R00691 drum ($79.99) push OEM supply cost to 5.00¢ per page (5.71¢ all-in with duplex 20 lb paper), totaling $2,233.44 over 3 years at 1,000 pages/month. Compatible 006R04400 toner cuts supply CPP to 2.10¢ (2.81¢ all-in) and drops 36-month TCO to $1,189.44.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Eye-level studio-lit photograph of a small white and dark navy compact monochrome laser printer on a modern white desk in a US startup office, Chromebook laptop and US Letter printed invoices next to it, soft daylight from side window, crisp shadows, zero text, zero brand logos, zero watermarks.",
+    "alt": "Compact monochrome laser printer beside a Chromebook and US Letter invoices on a bright office desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the $179 Xerox B230/DNI Sticker Price Hides High Supply Costs"
+    },
+    {
+      "type": "p",
+      "text": "Small US offices buying for Chromebook fleets or native AirPrint desks frequently grab the **Xerox B230 Compact Mono Laser** (B230/DNI) for its **$179 upfront price**, **36 ppm** print engine, and automatic duplexing. On paper, a sub-$180 duplex laser rated up to **2,500 pages per month** sounds like an easy procurement win."
+    },
+    {
+      "type": "p",
+      "text": "The catch sits inside the supply schedule. Xerox's **006R04400 high-yield black cartridge** yields just **3,000 ISO pages** at **$129.99 OEM** (**4.33¢/page** for toner alone), and the separate **013R00691 imaging drum** expires every **12,000 pages** at **$79.99** (**0.67¢/page**). Combined, genuine OEM consumables cost **5.00¢ per page** before paper—nearly triple the supply cost of a $299 workgroup mono laser."
+    },
+    {
+      "type": "table",
+      "caption": "Xerox B230/DNI Verified Benchmark Specs & Per-Page Cost Breakdown (ISO/IEC 19752)",
+      "headers": [
+        "Cost Component",
+        "Genuine OEM Spec",
+        "Compatible Spec",
+        "Per-Page Impact (USD)"
+      ],
+      "rows": [
+        [
+          "Hardware Upfront (36 ppm, Auto-Duplex)",
+          "$179.00",
+          "$179.00",
+          "Low Day-1 capex"
+        ],
+        [
+          "Inbox Starter Cartridge Yield",
+          "1,200 pages",
+          "1,200 pages",
+          "~5 weeks at 1,000 pgs/mo"
+        ],
+        [
+          "006R04400 Black Toner (3,000 pages)",
+          "$129.99 (4.33¢/pg)",
+          "$42.99 (1.43¢/pg)",
+          "Saves 2.90¢/pg compatible"
+        ],
+        [
+          "013R00691 Drum Unit (12,000 pages)",
+          "$79.99 (0.67¢/pg)",
+          "$79.99 (0.67¢/pg)",
+          "Replaced every 4 toners"
+        ],
+        [
+          "Total Supply CPP (Toner + Drum)",
+          "**5.00¢ / page**",
+          "**2.10¢ / page**",
+          "-58.0% supply cost"
+        ],
+        [
+          "All-In CPP (Incl. 20 lb Duplex Paper)",
+          "**5.71¢ / page**",
+          "**2.81¢ / page**",
+          "+0.71¢/pg paper baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership at 250, 1,000, and 2,500 Monthly Pages"
+    },
+    {
+      "type": "p",
+      "text": "Applying the exact 36-month TCO methodology—deducting the **1,200-page inbox starter**, counting discrete **3,000-page 006R04400** cartridge purchases, amortizing the **12,000-page 013R00691 drum** continuously, and adding **20 lb bulk copy paper** ($0.0136/sheet x **0.52 duplex factor** = $0.007072/page)—shows how sharply the Xerox B230/DNI scales with volume."
+    },
+    {
+      "type": "table",
+      "caption": "Xerox B230/DNI 3-Year (36-Month) TCO Matrix: OEM vs. Compatible",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Toner Replacements",
+        "OEM 3-Yr TCO (Incl. Paper)",
+        "OEM 3-Yr (Excl. Paper)",
+        "Compat 3-Yr TCO (Incl. Paper)",
+        "Compat 3-Yr (Excl. Paper)"
+      ],
+      "rows": [
+        [
+          "250 / mo (9,000 pages)",
+          "3 x 006R04400",
+          "$692.61",
+          "$628.96",
+          "$431.61",
+          "$367.96"
+        ],
+        [
+          "1,000 / mo (36,000 pages)",
+          "12 x 006R04400",
+          "**$2,233.44**",
+          "$1,978.85",
+          "**$1,189.44**",
+          "$934.85"
+        ],
+        [
+          "2,500 / mo (90,000 pages)",
+          "30 x 006R04400",
+          "$5,315.10",
+          "$4,678.62",
+          "$2,705.10",
+          "$2,068.62"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages per month**, genuine OEM ownership escalates from **$863.81 in Year 1** to **$1,548.63 in Year 2** and **$2,233.44 by Month 36** ($179 hardware + $1,559.88 across twelve 006R04400 cartridges + $239.97 in amortized 013R00691 drums + $254.59 paper). Running compatible 006R04400 toner lowers cumulative spend to **$515.81 (Year 1)**, **$852.63 (Year 2)**, and **$1,189.44 (Year 3)**, saving **$1,044.00** over three years."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hidden Cost Alert: 12,000-Page Drum & 3,000-Page Toner Ceiling",
+      "text": "At the B230/DNI's rated 2,500-page/month ceiling, an office burns through **30 toner cartridges** and **7.5 imaging drum cycles** over 36 months—paying **$4,499.62 in OEM consumables alone** on top of a $179 printer. Never deploy this model for high-volume billing or shipping desks unless compatible toner is approved."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multiplier Analysis: Dense Legal Text vs. Standard Invoices"
+    },
+    {
+      "type": "p",
+      "text": "Because the Xerox B230/DNI starts with a modest 3,000-page ceiling at 5% ISO/IEC 19752 coverage, moving to **10% dense contract coverage (1.85x)** or **20% heavy forms/barcodes (3.4x)** triggers frequent cartridge swaps. At 1,000 pages/month under 20% coverage, effective cartridge life shrinks to **882 pages**, demanding **41 replacement cartridges** in 36 months."
+    },
+    {
+      "type": "table",
+      "caption": "Xerox B230/DNI OEM Coverage Sensitivity at 1,000 Pages/Month",
+      "headers": [
+        "Page Coverage Tier",
+        "Effective 006R04400 Yield",
+        "Cartridges Bought (36 Mo)",
+        "Blended Supply CPP",
+        "OEM 3-Yr TCO (Incl. Paper)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard (1.0x)",
+          "3,000 pages",
+          "12 cartridges",
+          "5.00¢ / page",
+          "$2,233.44"
+        ],
+        [
+          "10% Dense Text (1.85x)",
+          "1,622 pages",
+          "22 cartridges",
+          "8.68¢ / page",
+          "$3,533.34"
+        ],
+        [
+          "20% Heavy Graphics (3.4x)",
+          "882 pages",
+          "41 cartridges",
+          "15.40¢ / page",
+          "$6,003.15"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Peer Comparison: Brother HL-L2460DW and Canon LBP122dw Win From Month 1"
+    },
+    {
+      "type": "p",
+      "text": "Unlike higher-priced workgroup lasers that earn back their capex over time, the Xerox B230/DNI loses on **both** upfront price and per-page operating cost against comparable 30–36 ppm compact duplex competitors in our [cost-per-page benchmark hub](/cost-per-page-and-tco-benchmarks/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Brother HL-L2460DW ($159 upfront, 4.51¢ all-in OEM):** Costs **$20 less upfront** and **1.20¢ less per page** than the B230/DNI, delivering a **$1,781.45** 3-year OEM TCO at 1,000 pages/month—a **$451.99 savings** starting from Month 1 (no break-even delay).",
+        "**Canon imageCLASS LBP122dw ($149 upfront, 4.31¢ all-in OEM):** Costs **$30 less upfront** with an integrated 071H cartridge (zero separate drum replacement), finishing 36 months at **$1,753.44** (**$480.00 cheaper** than the Xerox B230/DNI).",
+        "**When the Xerox B230/DNI Still Makes Sense:** Only at **under 200 pages per month** where native Chromebook/AirPrint driverless setup or existing Xerox fleet standardization matters more than a $40–$50 annual supply spread, or when paired with **compatible 006R04400 toner** (2.81¢ all-in CPP)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Existing Xerox B230/DNI Owners Cut 3-Year Spend by $1,044"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch to Chipped Compatible 006R04400 Cartridges",
+          "text": "Once the 1,200-page inbox toner runs empty, moving from $129.99 OEM to $42.99 third-party chipped cartridges cuts 3-year spend at 1,000 pages/month from **$2,233.44 to $1,189.44**."
+        },
+        {
+          "name": "Track the 12,000-Page 013R00691 Drum Counter",
+          "text": "Reset or replace the separate **013R00691 drum unit** only when print density fades or streaks appear, rather than blindly replacing it early on low-coverage text."
+        },
+        {
+          "name": "Enforce Duplex & 20 lb Bulk Paper for Internal Runs",
+          "text": "Keeping default auto-duplex enabled on 20 lb bulk copy paper ($0.007072/page duplexed vs. $0.01196/page on 24 lb laser stock) saves **$175.97** over 36,000 pages."
+        },
+        {
+          "name": "Compare Upgrade Payback Before Replacing a Dead Drum",
+          "text": "Before spending $209.98 on an OEM toner + drum bundle at Month 12, test a switch to a lower-CPP laser inside our [3-year TCO calculator](/printer-cost-per-page-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bottom-Line Verdict for US Small Offices"
+    },
+    {
+      "type": "p",
+      "text": "The **Xerox B230/DNI** is a classic low-capex, high-consumable trap if fed genuine OEM cartridges past 400 pages per month. Existing owners can rescue its economics by running compatible **006R04400** supplies (**2.10¢** supply CPP), while net-new buyers seeking a 36 ppm duplex mono desk printer should compare the Brother HL-L2460DW (**$451.99 cheaper** over 36 months OEM) before checking out."
+    },
+    {
+      "type": "cta",
+      "text": "Compare the Xerox B230/DNI against Brother, Canon, and HP monochrome lasers using your exact monthly page volume."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is the Xerox B230/DNI OEM cost per page 5.00 cents when the printer only costs $179?",
+      "a": "Xerox prices the 3,000-page 006R04400 OEM toner at $129.99 (4.33 cents per page) and pairs it with a separate 12,000-page 013R00691 drum unit at $79.99 (0.67 cents per page), bringing total OEM consumables to 5.00 cents per page before paper."
+    },
+    {
+      "q": "How many pages does the Xerox B230/DNI starter toner print out of the box?",
+      "a": "The included inbox starter cartridge yields 1,200 pages at 5% ISO/IEC 19752 coverage—enough for roughly five weeks at 1,000 pages/month or nearly five months at 250 pages/month."
+    },
+    {
+      "q": "Does using compatible 006R04400 toner void my Xerox hardware warranty?",
+      "a": "No. Under the US Magnuson-Moss Warranty Act, a manufacturer cannot void your hardware warranty solely because you used third-party supplies, unless the third-party cartridge directly causes physical damage."
+    },
+    {
+      "q": "Is an EcoTank monochrome printer cheaper than the Xerox B230/DNI at 250 pages/month?",
+      "a": "Even at 250 pages/month (9,000 pages over 3 years), a $279 EcoTank monochrome unit avoids repeated $129.99 toner buys, though if your office prints under 120 pages/month intermittently, a dry-toner laser avoids idle head-cleaning ink waste ($2.40/month)."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-tn830xl-compatible-2pk",
+    "brother-dr830-drum-unit",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/hp-color-laserjet-m454dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-mf656cdw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/xerox-c235dni-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

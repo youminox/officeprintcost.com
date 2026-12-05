@@ -1,0 +1,247 @@
+{
+  "slug": "mortgage-broker-office-printing-costs-and-printer-tco",
+  "pillar": "small-office-printing-costs-by-industry",
+  "path": "/small-office-printing-costs-by-industry/mortgage-broker-office-printing-costs-and-printer-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mortgage lending & broker office printing costs printer tco",
+  "title": "Mortgage Lending & Broker Office Printing Costs: 3-Year TCO & Setup",
+  "seoTitle": "Mortgage Broker Office Print Costs: 3-Yr TCO & Setup",
+  "metaDescription": "Mortgage broker office printing costs: 2.19c–5.37c/pg B&W laser vs 2.28c/pg EcoTank Pro & 11.52c color laser TCO over 36 mo. Open TCO calculator.",
+  "excerpt": "A 36-month TCO and break-even guide for US mortgage brokerages and loan origination desks comparing monochrome workgroup MFPs, desk-side lasers, and pigment tanks. Optimize cost per funded loan across 10% dense underwriting packets, single-pass W-2 scanning, and 24 lb duplex stock.",
+  "quickAnswer": "A US mortgage brokerage printing 1,800 dense B&W pages monthly (10% coverage, 24 lb duplex paper) spends $3,983.89 over 36 months (5.37 cents/page all-in) on an OEM Canon imageCLASS MF465dw or $1,883.89 (2.19 cents/page) with compatible 070H toner—beating an OEM Brother HL-L2460DW ($5,033.56; 7.52 cents/page) by $1,049.67. Adding 200 monthly color comparison sheets favors an Epson EcoTank Pro ET-5850 ($2,252.17) over an OEM color laser ($7,623.97).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic eye-level photograph of a US mortgage brokerage processing suite with a high-speed monochrome laser multifunction printer scanning multi-page loan documents beside a compact desk-side laser printer, stacked 24 lb white US Letter paper cases, natural daylight through glass office partitions, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Mortgage broker office print setup with monochrome laser multifunction scanner and compact desk laser printer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mortgage Origination & Underwriting Print Profile"
+    },
+    {
+      "type": "p",
+      "text": "Even with e-sign portals, US mortgage brokerages and independent loan officers generate heavy paper bursts at pre-approval, underwriting, and TRID compliance milestones. Loan processors routinely print and digitize **1003 URLA applications**, **Loan Estimates (LE)**, **Closing Disclosures (CD)**, two-year **1040 tax return packets**, W-2s, bank statements, and wet-signed borrower authorizations on **US Letter (8.5 x 11)** and occasional **Legal (8.5 x 14)** pages."
+    },
+    {
+      "type": "p",
+      "text": "A typical 3-to-8 person mortgage branch prints roughly **1,800 pages per month** (**64,800 pages over 36 months**). Because financial tables, amortization schedules, and 1040 transcripts contain far more black toner per sheet than short memos, real-world density averages **10% coverage (1.85x ISO multiplier)** rather than 5%. That density cuts a 10,200-page **Canon 070H** toner to **5,514 effective pages** and reduces a 3,000-page **Brother TN830XL** cartridge to **1,622 effective pages**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Single-Pass DADF Speed Matters as Much as Toner CPP",
+      "text": "Loan processors spend as much time scanning borrower tax returns, appraisals, and wet-signed disclosures as printing them. A 50-sheet single-pass duplex ADF on the 42 ppm Canon imageCLASS MF465dw scans both sides of a 40-page tax transcript in one mechanical pass, saving payroll minutes on every file compared to print-only desk units."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month TCO: Pure Monochrome Fleet vs. Color Hybrid Setups"
+    },
+    {
+      "type": "p",
+      "text": "The table below models **1,800 pages/month** (`64,800` pages over 36 months) at **10% dense coverage (`1.85x`)** on **24 lb 98-bright duplex laser paper** (`$0.01196/page` duplexed, or **$775.01** in 3-year paper spend). It compares pure monochrome laser workflows against a hybrid **1,600 B&W + 200 color** scenario for brokerages printing color rate-comparison matrices and co-branded realtor flyers."
+    },
+    {
+      "type": "table",
+      "caption": "Mortgage Broker 36-Month TCO Benchmark (1,800 Pages/Mo, 10% Dense Text, 24 lb Duplex Paper)",
+      "headers": [
+        "Printer & Supply Mode",
+        "Monthly Mix",
+        "Modeled Hardware",
+        "3-Yr Supplies + Drum/Maint",
+        "All-In CPP",
+        "3-Yr Total TCO"
+      ],
+      "rows": [
+        [
+          "**Canon imageCLASS MF465dw (Compat 070H)**",
+          "1,800 B&W",
+          "$449.00",
+          "$659.88 ($0 drum)",
+          "**2.19¢/pg**",
+          "**$1,883.89**"
+        ],
+        [
+          "Epson EcoTank Pro ET-5850 (OEM 542)",
+          "1,600 B&W + 200 Col",
+          "$849.00",
+          "$628.16 ($58.32 maint)",
+          "2.28¢/pg",
+          "$2,252.17"
+        ],
+        [
+          "Brother HL-L2460DW (Compat TN830XL)",
+          "1,800 B&W",
+          "$159.00",
+          "$1,539.56 (incl. $539.96 DR830)",
+          "3.57¢/pg",
+          "$2,473.56"
+        ],
+        [
+          "**Canon imageCLASS MF465dw (OEM 070H)**",
+          "1,800 B&W",
+          "$449.00",
+          "$2,759.88 ($0 drum)",
+          "**5.37¢/pg**",
+          "**$3,983.89**"
+        ],
+        [
+          "Brother HL-L2460DW (OEM TN830XL)",
+          "1,800 B&W",
+          "$159.00",
+          "$4,099.56 (incl. $539.96 DR830)",
+          "7.52¢/pg",
+          "$5,033.56"
+        ],
+        [
+          "Brother MFC-L3780CDW (OEM TN229XL)",
+          "1,600 B&W + 200 Col",
+          "$499.00",
+          "$6,349.96 (incl. $410.38 DR229CL)",
+          "11.52¢/pg",
+          "$7,623.97"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two clear procurement rules emerge from these numbers. First, for monochrome loan packets, the **Canon imageCLASS MF465dw** easily justifies its **$290 higher modeled hardware cost** over the **$159 Brother HL-L2460DW**. On Genuine OEM toner, the MF465dw reaches break-even at **13,491 pages (7.5 months; Month 7 series crossover)** and saves **$1,049.67** (`$3,983.89` vs. `$5,033.56`), largely because Brother's separate **DR830 drum** adds `$539.96` in wear over 64,800 pages. On compatible toner, the MF465dw crosses over at **21,062 pages (11.7 months; Month 12)** and saves **$589.67**."
+    },
+    {
+      "type": "p",
+      "text": "Second, never route **200 monthly color rate comparisons** through a mid-tier OEM color laser. At 10% dense coverage, the **Brother MFC-L3780CDW** on OEM **TN229XL** cartridges burns **$5,939.58** in toner and **$410.38** in **DR229CL** drum wear—totaling **$7,623.97** (`11.52¢/pg` all-in). An all-pigment **Epson EcoTank Pro ET-5850** (`25/25 ppm`, dual 250-sheet trays) handles that exact `1,600 B&W + 200 color` split for **$2,252.17 (`2.28¢/pg` all-in)**, saving **$5,371.80** over three years."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Funded Loan, Paper Stock & GLBA Privacy Architecture"
+    },
+    {
+      "type": "p",
+      "text": "If a mortgage branch funds 20 loans per month (`90` printed pages per funded/in-process file), print overhead equals **$5.54 per loan** on an OEM Canon MF465dw (`$110.66/mo`), **$2.62 per loan** on compatible 070H (`$52.33/mo`), and drops to **$3.13 per loan** on an EcoTank Pro ET-5850 with color charts included. Even so, paper and privacy controls govern how you deploy hardware across loan officer desks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**24 lb 98-bright duplex laser bond (`1.20¢/pg`) vs. 20 lb bulk copy (`0.71¢/pg`):** Upgrading client-facing Loan Estimates and Closing Disclosures to 24 lb laser cases adds **$316.70** over 64,800 duplex pages while preventing double-sided show-through on dense rate tables.",
+        "**GLBA & borrower PII separation:** Under Gramm-Leach-Bliley Safeguards rules, placing a compact **$159 Brother HL-L2460DW** directly inside a senior loan officer's private office prevents uncollected 1040 tax returns and SSNs from sitting on a shared lobby tray.",
+        "**Inbox yield alert for desk-side Brothers:** Each HL-L2460DW ships with a **700-page starter cartridge** (`378` dense pages at 10% coverage), so pair new desk units with a **TN830XL compatible 2-pack** (`6,000` combined ISO pages) at initial setup.",
+        "**Low-volume branch warning:** Satellite LO desks printing under **120 pages/month** should always use a monochrome laser rather than an ink tank, avoiding the **$2.40/month ($86.40 over 3 years)** nozzle-cleaning purge penalty."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Third-Party Toner & Magnuson-Moss Compliance",
+      "text": "Mortgage offices cutting B&W toner spend with chipped compatible TN830XL or Canon 070H cartridges remain protected by the US Magnuson-Moss Warranty Act—OEMs cannot void hardware coverage solely for third-party consumables. Keep one sealed OEM cartridge on the shelf if your branch ships high-sensitivity regulatory exam packets."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Sensitivity & 5-Step Broker Fleet Plan"
+    },
+    {
+      "type": "p",
+      "text": "Watch how quickly mortgage broker print budgets shift if borrower packets move from 5% light disclosures to 10% dense tax transcripts or 20% heavy graphics:"
+    },
+    {
+      "type": "table",
+      "caption": "Coverage Sensitivity at 1,800 B&W Pages/Month (64,800 Pages, 24 lb Duplex Paper)",
+      "headers": [
+        "Document Coverage Tier",
+        "Effective Canon 070H Yield",
+        "MF465dw OEM 3-Yr TCO",
+        "MF465dw Compat 3-Yr TCO",
+        "HL-L2460DW Compat 3-Yr TCO"
+      ],
+      "rows": [
+        [
+          "5% ISO Light Memos (1.00x)",
+          "10,200 pages",
+          "$2,604.01 (4.02¢/pg)",
+          "$1,499.01 (2.31¢/pg)",
+          "$1,933.99 (2.98¢/pg)"
+        ],
+        [
+          "10% Dense 1003/Tax Forms (1.85x)",
+          "5,514 pages",
+          "$3,983.89 (5.37¢/pg)",
+          "$1,883.89 (2.19¢/pg)",
+          "$2,473.56 (3.57¢/pg)"
+        ],
+        [
+          "20% Heavy Scan Reprints (3.40x)",
+          "3,000 pages",
+          "$6,053.79 (9.34¢/pg)",
+          "$2,378.89 (3.67¢/pg)",
+          "$3,348.20 (5.17¢/pg)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Mortgage Branch Fleet & Break-Even Action Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Anchor loan processing on a 42 ppm single-pass DADF",
+          "text": "Deploy the Canon imageCLASS MF465dw at the processor station so 1040s, paystubs, and signed CDs scan duplex in one pass while printing at 2.19¢–5.37¢/page."
+        },
+        {
+          "name": "Deploy HL-L2460DW desk printers for private LO offices",
+          "text": "Give originators who handle sensitive PII and print under 600 pages/month a compact 36 ppm HL-L2460DW paired with TN830XL compatible 2-packs."
+        },
+        {
+          "name": "Lock duplex defaults across loan origination software",
+          "text": "Configure PDF and LOS print queues to automatic duplex on 24 lb 98-bright Letter bond, saving $715+ in paper versus simplex."
+        },
+        {
+          "name": "Split color rate sheets off laser hardware",
+          "text": "If your team prints 150+ color mortgage-vs-rent flyers monthly, add a pigment tank rather than burning TN229XL color toner."
+        },
+        {
+          "name": "Verify your exact branch break-even month",
+          "text": "Run your monthly B&W and color counts through our [Printer Break-Even Volume Calculator](/printer-break-even-volume-calculator/) before signing a copier lease."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your mortgage branch's exact 36-month TCO and break-even month against an office copier lease."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a mortgage broker lease a floor copier or buy a Canon MF465dw?",
+      "a": "At 1,800 pages per month, a purchased Canon imageCLASS MF465dw costs $52.33 to $110.66 per month all-in including 24 lb duplex paper over 36 months—often 40% to 70% cheaper than a 36-month commercial copier lease with base service minimums and mandatory click charges."
+    },
+    {
+      "q": "How many pages before the Canon MF465dw beats the cheaper Brother HL-L2460DW?",
+      "a": "Using OEM supplies at 10% dense loan-packet coverage, the Canon MF465dw recoups its $290 higher modeled hardware cost in 13,491 pages (7.5 months at 1,800 pages/month). On compatible cartridges, break-even occurs at 21,062 pages (11.7 months), saving $589.67 by Month 36."
+    },
+    {
+      "q": "Why does scanning borrower W-2s and 1040s influence printer choice?",
+      "a": "Scanning thick borrower verification packets on a slow flatbed or reversing ADF bottlenecks processors. The Canon MF465dw includes a 50-sheet single-pass duplex ADF that captures both sides simultaneously, whereas the print-only HL-L2460DW has no scanner."
+    },
+    {
+      "q": "Is 24 lb duplex paper worth the upgrade for Loan Estimates and Closing Disclosures?",
+      "a": "Yes—24 lb 98-bright duplex laser paper costs 1.20 cents per printed side ($0.0230 per sheet duplexed at 0.52), adding less than half a cent per page over 20 lb bulk copy stock while preventing double-sided ink show-through on dense TRID payment tables."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "canon-imageclass-mf465dw",
+    "hammermill-24lb-laser-case",
+    "brother-tn830xl-compatible-2pk"
+  ],
+  "related": [
+    "/small-office-printing-costs-by-industry/",
+    "/small-office-printing-costs-by-industry/event-planning-studio-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/coworking-space-front-desk-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/restaurant-back-office-printing-costs-and-printer-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

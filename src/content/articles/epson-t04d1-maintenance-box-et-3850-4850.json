@@ -1,0 +1,168 @@
+{
+  "slug": "epson-t04d1-maintenance-box-et-3850-4850",
+  "pillar": "drum-units-maintenance-boxes-and-parts",
+  "path": "/drum-units-maintenance-boxes-and-parts/epson-t04d1-maintenance-box-et-3850-4850/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "epson t04d1 ink maintenance box amazon",
+  "title": "Epson T04D1 Maintenance Box Guide (ET-3850 / 4850 / 5150)",
+  "seoTitle": "Epson T04D1 Maintenance Box Guide (ET-3850 / ET-4850 / ET-5150)",
+  "metaDescription": "Epson T04D1 ink maintenance box guide for ET-3850, ET-4850 & ET-5150: ~25,000-30,000 page yield, $0.0009/page CPP & 3-year TCO calculator.",
+  "excerpt": "Keep your Epson EcoTank ET-3850, ET-4850, or ET-5150 printing past 25,000 pages without a waste ink lockout. Learn how the T04D1 maintenance box works, its $0.0009/page TCO impact, and why idle purges fill it faster.",
+  "quickAnswer": "The Epson T04D1 (T04D100) ink maintenance box is a user-replaceable waste ink absorber with an integrated chip, rated for roughly 25,000 to 30,000 pages on EcoTank models like the ET-3850, ET-4850, ET-5150, and ET-15000. Under normal office volume, it adds only ~$0.0009 per page to 3-year TCO—far less than a laser drum unit—but frequent idle head-cleaning cycles can fill it earlier.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small office desk showing a white EcoTank multifunction printer next to four sealed ink refill bottles and a compact black rectangular ink maintenance box on a clean maple desk, natural window light, zero text or logos or watermarks",
+    "alt": "Office EcoTank printer beside ink refill bottles and black ink maintenance box"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the T04D1 Maintenance Box Matters for 3-Year EcoTank TCO"
+    },
+    {
+      "type": "p",
+      "text": "Older cartridge inkjets often died early when internal non-replaceable waste ink pads saturated, forcing expensive depot service. Business-ready EcoTank models—including the ET-3850, ET-4850, ET-5150, and ET-15000—solve that bottleneck with the user-replaceable Epson T04D1 ink maintenance box. Every time the printer runs a printhead cleaning cycle, primes new ink lines, or absorbs borderless overspray, excess ink drains into the T04D1 sponge."
+    },
+    {
+      "type": "p",
+      "text": "At normal small-office print volumes, the T04D1 lasts roughly 25,000 to 30,000 pages and amortizes to about $0.0009 per page. In a 1,000-page/month office (36,000 pages over 36 months), you will typically replace the T04D1 once around month 26 to 30. Keeping a spare T04D1 in your supply cabinet costs pennies per day in working capital and prevents a hard-stop lockout right before month-end billing."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Low-Volume Idle Purge Trap (<120 Pages/Month)",
+      "text": "If your office prints fewer than 120 pages per month, EcoTank printers still run automatic nozzle-check and head-cleaning purges to prevent dried pigment. Those idle purges waste roughly $2.40/month in ink and fill the T04D1 maintenance box without producing billable pages."
+    },
+    {
+      "type": "h2",
+      "text": "T04D1 vs. C9345 & Epson EcoTank Ink Bottle Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "Do not confuse the T04D1 with the larger C9345 maintenance box used in EcoTank Pro ET-5850 and ET-16600 models. Matching the exact maintenance box and ink bottle SKU ensures your office gets the intended page yield and pigment durability."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank Maintenance Box & Ink Bottle Reference (US Office Models)",
+      "headers": [
+        "Supply / Part SKU",
+        "Rated Yield",
+        "Ink / Part Type",
+        "Compatible EcoTank Models"
+      ],
+      "rows": [
+        [
+          "Epson T04D1 Maintenance Box",
+          "~25,000–30,000 pages",
+          "Chipped Waste Ink Box",
+          "ET-3850, ET-4850, ET-5150, ET-15000"
+        ],
+        [
+          "Epson C9345 Maintenance Box",
+          "~50,000 pages",
+          "Pro Waste Ink Box",
+          "ET-5850, ET-16600, ET-8550"
+        ],
+        [
+          "Epson 502 OEM Ink Bottle Set",
+          "7,500 BK / 6,000 CMY",
+          "Pigment BK / Dye CMY",
+          "ET-2850, ET-3850, ET-4850"
+        ],
+        [
+          "Epson 542 OEM Pigment 4-Pack",
+          "7,500 BK / 6,000 CMY",
+          "All-Pigment Refill",
+          "ET-5150, ET-5850, ET-16600"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers, Paper Choice, and Pigment vs. Dye"
+    },
+    {
+      "type": "p",
+      "text": "Epson's 7,500-page black and 6,000-page color bottle yields are measured at 5% ISO/IEC 24711 coverage. Dense 10% text contracts multiply ink draw by 1.85x, and 20% heavy color charts multiply consumption by 3.4x—though ink tank bottles remain dramatically cheaper per page than laser toner at high color coverage."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Note the ink chemistry split: ET-3850 and ET-4850 use Epson 502 bottles (pigment black for sharp text, dye CMY for vibrant color), whereas ET-5150 uses Epson 542 all-pigment ink for water- and highlighter-resistant color charts.",
+        "Pair EcoTank units with 24 lb duplex laser/inkjet paper ($0.023/sheet, $11.50/ream) for double-sided client packets—auto-duplexing cuts sheet spend by a 0.52 factor and prevents ink curl compared to 20 lb bulk copy paper ($0.0136/sheet, $6.80/ream).",
+        "Avoid running repeated 'Power Cleaning' cycles back-to-back; each power clean dumps a large volume of ink directly into the T04D1 sponge and locks out the printer if the chip hits 100%."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "OEM vs. Third-Party Chipped T04D1 Boxes & Warranty"
+    },
+    {
+      "type": "p",
+      "text": "On Amazon US, you will find both Epson Genuine T04D1 boxes and third-party chipped replacements (such as LCL). Under the US Magnuson-Moss Warranty Act, using an aftermarket maintenance box does not void your printer warranty. However, because a maintenance box holds liquid waste ink inside your printer chassis, check that any third-party box has a crisp, properly seated chip and dense absorber foam so ink cannot leak onto the desk."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Swapping the T04D1 Maintenance Box"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Power Off & Locate Rear Access Cover",
+          "text": "Turn off the EcoTank printer, wait for the printhead to park, and loosen the single Phillips screw holding the rear maintenance box cover."
+        },
+        {
+          "name": "Slide Out the Full T04D1",
+          "text": "Pull the saturated T04D1 straight out while keeping it level, then place it immediately into the resealable plastic disposal bag included with your new box."
+        },
+        {
+          "name": "Insert the New T04D1 & Reattach Cover",
+          "text": "Slide the new chipped T04D1 firmly into the slot until it seats flush, reinstall the rear cover screw, and power the printer back on."
+        },
+        {
+          "name": "Confirm Counter Reset",
+          "text": "Check the Maintenance Box capacity bar in Settings > Maintenance; the new chip automatically resets the level to 100%."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "See whether an EcoTank with T04D1 maintenance beats a color laser for your exact monthly B&W and color volume in our 3-Year TCO Calculator or Break-Even Solver."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we use a chip resetter on an old T04D1 instead of buying a new box?",
+      "a": "Resetting a saturated T04D1 chip without replacing the internal sponge is risky in an office setting. Once the foam reaches physical saturation, excess ink will overflow inside the printer chassis and stain desks or damage electronics."
+    },
+    {
+      "q": "Do EcoTank printers have a starter cartridge trap?",
+      "a": "No—unlike laser printers that ship with 1,000-page starter toners, EcoTank ET-3850/4850/5150 units include full-size or near-full ink bottles yielding thousands of pages out of the box, which is why their break-even math improves rapidly above 250–300 pages/month."
+    },
+    {
+      "q": "Does using a third-party T04D1 box void our Epson warranty?",
+      "a": "No. Under the US Magnuson-Moss Warranty Act, Epson cannot void your hardware warranty solely for using a compatible maintenance box. Only physical damage proven to result from a leaking or defective aftermarket part can be excluded."
+    },
+    {
+      "q": "When should a small office choose a color laser instead of an ET-3850/4850?",
+      "a": "Choose a color laser if you print under 120 pages/month (avoiding the ~$2.40/month ink-tank idle purge penalty), or if you need 25+ ppm duplex speed and crisp toner fusion on 24 lb or 28 lb presentation paper."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-t04d1-maintenance-box",
+    "epson-c9345-maintenance-box",
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment"
+  ],
+  "related": [
+    "/drum-units-maintenance-boxes-and-parts/",
+    "/drum-units-maintenance-boxes-and-parts/printhead-cleaning-kit-for-ecotank-megatank/",
+    "/drum-units-maintenance-boxes-and-parts/hp-laserjet-roller-maintenance-kit-4001/",
+    "/drum-units-maintenance-boxes-and-parts/brother-dr421cl-vs-dr431cl-drum-guide/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

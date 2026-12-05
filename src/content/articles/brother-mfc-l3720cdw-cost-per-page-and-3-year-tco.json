@@ -1,0 +1,267 @@
+{
+  "slug": "brother-mfc-l3720cdw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-mfc-l3720cdw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l3720cdw cost per page 3 year tco",
+  "title": "Brother MFC-L3720CDW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother MFC-L3720CDW Cost Per Page & 3-Yr TCO ($3,626 OEM)",
+  "metaDescription": "Brother MFC-L3720CDW 36-month TCO audit: 4.13¢ B&W and 19.78¢ color OEM CPP (TN229XL), $3,626 3-yr total vs $1,628 compatible at 1k/mo, plus MFP rivals.",
+  "excerpt": "A 36-month TCO audit of the $399 Brother MFC-L3720CDW color laser all-in-one across 250, 1,000, and 2,500 monthly US Letter pages. Evaluate TN229XL OEM versus compatible costs, DR229CL drum amortization, and whether stepping up to the MFC-L3780CDW or Canon MF656Cdw pays back.",
+  "quickAnswer": "Running TN229XL high-yield toner and a 30,000-page DR229CL drum, the Brother MFC-L3720CDW posts 4.13¢ per B&W page and 19.78¢ per color page OEM (8.83¢ blended supply CPP at 70/30, or 9.54¢ all-in with duplex 20 lb paper), totaling $3,626.44 over 36 months at 1,000 pages/month. Compatible TN229XL cartridges cut all-in CPP to 3.61¢ and drop 3-year TCO to $1,628.44.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Three-quarter angle photograph of a compact white and charcoal multifunction color laser printer with flatbed scanner and automatic document feeder on a reception counter in a US dental clinic, color intake forms beside US Letter paper ream, natural daylight, zero text, zero brand logos, zero watermarks.",
+    "alt": "Compact multifunction color laser printer with document feeder on a US clinic reception counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Where the Brother MFC-L3720CDW Fits in Small-Office Procurement"
+    },
+    {
+      "type": "p",
+      "text": "Priced at **$399 upfront**, the **Brother MFC-L3720CDW Color Laser MFP** bridges the gap between print-only desktop lasers and $500+ workgroup all-in-ones for boutique clinics, solo CPAs, and 2-to-6-person admin desks. You get **automatic duplex printing** (absent on the HL-L3220CDW), flatbed copy/scan, and a top-loading ADF, paired with **19 ppm** print speed and a **1,500-page/month duty ceiling**."
+    },
+    {
+      "type": "p",
+      "text": "Critically, the MFC-L3720CDW accepts **TN229XL high-yield cartridges** (**3,000 black at $104.99 OEM**; **2,300 CMY color set at $359.99 OEM**), delivering the exact same per-page running cost as the faster HL-L3280CDW and MFC-L3780CDW once its **1,000-page inbox starter toners** run dry. Factoring in the **$189.99 DR229CL 30,000-page drum** (**0.63¢/page**), OEM supply CPP stands at **4.13¢ monochrome** and **19.78¢ color**."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-L3720CDW Verified Supply & CPP Baseline (ISO/IEC 19798)",
+      "headers": [
+        "Cost Line Item",
+        "Genuine OEM (TN229XL)",
+        "Compatible + Chip (TN229XL)",
+        "Procurement Notes"
+      ],
+      "rows": [
+        [
+          "Hardware Upfront (19 ppm MFP, Duplex)",
+          "$399.00",
+          "$399.00",
+          "Single-pass ADF excluded"
+        ],
+        [
+          "Inbox Starter Yield (BK / CMY)",
+          "1,000 / 1,000 pages",
+          "1,000 / 1,000 pages",
+          "Exhausted in ~5 wks at 1k/mo"
+        ],
+        [
+          "TN229XL Black (3,000 pages)",
+          "$104.99 (3.50¢/pg)",
+          "$32.99 (1.10¢/pg)",
+          "Excludes drum wear"
+        ],
+        [
+          "TN229XL C/M/Y Set (2,300 pages)",
+          "$359.99 (15.65¢/pg)",
+          "$89.99 (3.91¢/pg)",
+          "Color page uses K + CMY"
+        ],
+        [
+          "DR229CL 4-Color Drum (30,000 pages)",
+          "$189.99 (0.63¢/pg)",
+          "$189.99 (0.63¢/pg)",
+          "Amortized continuously"
+        ],
+        [
+          "Mono / Color Supply CPP",
+          "**4.13¢ / 19.78¢**",
+          "**1.73¢ / 5.64¢**",
+          "-71.5% color CPP compat"
+        ],
+        [
+          "Blended All-In CPP (70/30 + 20 lb Duplex)",
+          "**9.54¢ / page**",
+          "**3.61¢ / page**",
+          "8.83¢ / 2.91¢ excl. paper"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across 250, 1,000, and 2,500 Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating a 70% B&W / 30% color split with **20 lb bulk duplex paper** ($0.007072/page using the 0.52 duplex savings factor) shows how hardware capex quickly becomes a minor line item compared with 36 months of color toner."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-L3720CDW 3-Year (36-Month) TCO Matrix (70% B&W / 30% Color)",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "TN229XL Reorders",
+        "OEM 3-Yr TCO (Incl. Paper)",
+        "OEM 3-Yr (Excl. Paper)",
+        "Compat 3-Yr TCO (Incl. Paper)",
+        "Compat 3-Yr (Excl. Paper)"
+      ],
+      "rows": [
+        [
+          "250 / mo (175 / 75)",
+          "2 BK / 1 CMY set",
+          "$1,089.62",
+          "$1,025.97",
+          "$675.62",
+          "$611.97"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "9 BK / 5 CMY sets",
+          "**$3,626.44**",
+          "$3,371.85",
+          "**$1,628.44**",
+          "$1,373.85"
+        ],
+        [
+          "2,500 / mo (Exceeds 1.5k Max)",
+          "21 BK / 12 CMY sets",
+          "$8,130.12",
+          "$7,493.64",
+          "$3,378.12",
+          "$2,741.64"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages per month** (36,000 pages), genuine OEM cumulative cash flow reaches **$1,594.81 at Month 12**, **$2,430.63 at Month 24**, and **$3,626.44 at Month 36** ($399 hardware + $2,744.86 toner + $227.99 drum + $254.59 paper). Deploying compatible TN229XL 4-packs lowers Year-1 outlay to **$838.81**, Year-2 to **$1,188.63**, and Year-3 to **$1,628.44**—a **$1,998.00 net 3-year savings**. Running 100% B&W (1,000/0) trims 36-month TCO to **$2,141.46** OEM (4.84¢ all-in) or **$1,277.46** compatible (2.44¢ all-in)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why the $499 MFC-L3780CDW Actually Costs $4.99 Less Than the $399 MFC-L3720CDW at 1,000 Pages/Mo",
+      "text": "Because the MFC-L3780CDW ships with a **1,500-page inbox black cartridge** instead of 1,000 pages, a 700 B&W / 300 color office needs **8 replacement OEM black cartridges** instead of **9** over 36 months—saving $104.99 in Year-3 toner and leaving its 3-year OEM TCO at **$3,621.45** versus **$3,626.44** on the MFC-L3720CDW, with 31 ppm speed and single-pass duplex ADF included."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers and Paper Weight Tradeoffs"
+    },
+    {
+      "type": "p",
+      "text": "For boutique medical clinics and admin offices printing color intake brochures or insurance cards at **10% dense coverage (1.85x)** or **20% heavy graphics (3.4x)**, OEM TN229XL replacement frequency rises steeply."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-L3720CDW OEM Coverage Sensitivity (700 B&W / 300 Color/Mo)",
+      "headers": [
+        "Coverage Tier",
+        "Effective Yield (BK / CMY)",
+        "Cartridges Bought (36 Mo)",
+        "Blended Supply CPP",
+        "OEM 3-Yr TCO (Incl. Paper)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard (1.0x)",
+          "3,000 / 2,300 pages",
+          "9 BK / 5 CMY",
+          "8.83¢ / page",
+          "$3,626.44"
+        ],
+        [
+          "10% Dense Text (1.85x)",
+          "1,622 / 1,243 pages",
+          "16 BK / 9 CMY",
+          "15.79¢ / page",
+          "$5,801.33"
+        ],
+        [
+          "20% Heavy Graphics (3.4x)",
+          "882 / 676 pages",
+          "29 BK / 16 CMY",
+          "28.50¢ / page",
+          "$9,686.13"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Upgrading duplex runs from 20 lb copy stock to **24 lb 98-bright laser paper** ($0.01196/page duplexed) adds **$175.97** over 36,000 pages ($430.56 vs. $254.59), keeping clinic patient packets crisp and opaque on both sides."
+    },
+    {
+      "type": "h2",
+      "text": "Competitor Break-Even: Canon MF656Cdw and Epson EcoTank ET-3850"
+    },
+    {
+      "type": "p",
+      "text": "Testing the MFC-L3720CDW against comparable color MFPs in our [benchmark directory](/cost-per-page-and-tco-benchmarks/) highlights two clear break-even thresholds:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Brother MFC-L3720CDW ($399, 9.54¢ all-in OEM) vs. Canon imageCLASS MF656Cdw ($429, 9.36¢ all-in OEM):** The Canon costs $30 more upfront, reaches linear break-even at **16,667 pages** (stepped **Month 6**), finishes 36 months **$72.98 cheaper** ($3,553.46 vs. $3,626.44), and adds single-pass duplex ADF scanning.",
+        "**Brother MFC-L3720CDW vs. Epson EcoTank ET-3850 ($379, 1.28¢ all-in OEM):** Because the ET-3850 costs **$20 less upfront** and **8.26¢ less per page**, it wins from Month 1 above 120 pages/month and ends Year 3 at **$767.95** (**$2,858.49 lower** than OEM TN229XL).",
+        "**Where the MFC-L3720CDW Still Earns Its Keep:** Clinics printing **under 120 pages/month** with long idle gaps (avoiding EcoTank's $2.40/month purge waste), or offices running **compatible TN229XL toner** (3.61¢ all-in) that demand smudge-proof laser toner on patient forms."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Steps Before Selecting the MFC-L3720CDW"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare Directly Against the MFC-L3780CDW",
+          "text": "If you print near 1,000 pages/month or scan double-sided patient charts, the $499 MFC-L3780CDW costs **$4.99 less** over 3 years OEM thanks to its 1,500-page inbox black cartridge."
+        },
+        {
+          "name": "Respect the 1,500-Page/Month Duty Ceiling",
+          "text": "Do not deploy the 19 ppm MFC-L3720CDW for 2,000+ page/month workgroups; upgrade to a 31–35 ppm chassis rated for 3,000–4,000 pages/month."
+        },
+        {
+          "name": "Default Staff Computers to B&W Only",
+          "text": "Keeping routine admin prints in monochrome cuts supply CPP from **19.78¢ color down to 4.13¢ OEM** (or 1.73¢ compatible)."
+        },
+        {
+          "name": "Model Custom Copy/Scan Ratios in the Calculator",
+          "text": "Check your office's exact monthly B&W and color split in our [3-year TCO calculator](/printer-cost-per-page-calculator/) before ordering."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your clinic or office's exact B&W and color page volume to compare the Brother MFC-L3720CDW against the MFC-L3780CDW and EcoTank MFPs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is the Brother MFC-L3720CDW 3-year OEM TCO almost identical to the $100-pricier MFC-L3780CDW?",
+      "a": "At 1,000 pages/month (700 B&W / 300 color), both MFPs share identical 8.83-cent TN229XL blended supply CPP, but the MFC-L3780CDW includes a 1,500-page inbox black cartridge instead of 1,000 pages—eliminating one $104.99 OEM black reorder over 36 months and bringing its 3-year OEM total to $3,621.45 vs. $3,626.44."
+    },
+    {
+      "q": "Does the Brother MFC-L3720CDW have single-pass duplex scanning?",
+      "a": "It includes automatic two-sided printing, but its 19 ppm base chassis uses a standard single-sided ADF rather than the single-pass duplex ADF found on the MFC-L3780CDW."
+    },
+    {
+      "q": "How much does compatible TN229XL toner save on the MFC-L3720CDW?",
+      "a": "At 1,000 pages/month (70% B&W / 30% color), switching from genuine TN229XL to chipped compatible TN229XL 4-packs lowers 36-month TCO from $3,626.44 to $1,628.44—a $1,998.00 net savings."
+    },
+    {
+      "q": "When is the DR229CL drum unit due on the MFC-L3720CDW?",
+      "a": "The DR229CL 4-color drum unit ($189.99) is rated for 30,000 pages (0.63 cents per page amortized), so a 1,000-page/month office replaces it once around Month 30."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l3780cdw-color-laser",
+    "brother-tn229xl-4pack-compat",
+    "brother-tn229xl-oem-set",
+    "brother-dr229cl-drum-kit",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp674cdw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-mf743cdw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-3850-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

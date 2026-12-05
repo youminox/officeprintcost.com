@@ -1,0 +1,276 @@
+{
+  "slug": "civil-engineering-firm-printing-costs-and-printer-tco",
+  "pillar": "small-office-printing-costs-by-industry",
+  "path": "/small-office-printing-costs-by-industry/civil-engineering-firm-printing-costs-and-printer-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "civil engineering & surveying firm printing costs printer tco",
+  "title": "Civil Engineering & Surveying Firm Printing Costs: 3-Year TCO & Setup",
+  "seoTitle": "Civil Engineering & Surveying Print Costs: 11x17 3-Year TCO",
+  "metaDescription": "Civil engineering & surveying firm printing costs: compare 2.04¢–18.65¢/page 3-yr TCO across 11x17 MFC-J6955DW and Epson ET-5850. Run the TCO calculator.",
+  "excerpt": "A 36-month cost and break-even blueprint for US civil engineering and land surveying firms printing 11x17 ledger plat check sets, grading overlays, and municipal stormwater permit packets. Compare Brother MFC-J6955DW dual-tray 11x17 hardware against Epson EcoTank Pro pigment tanks and high-CPP color lasers.",
+  "quickAnswer": "A US civil engineering or surveying firm printing 900 B&W and 500 color pages monthly at 10% dense CAD/GIS coverage on 24 lb duplex benchmark paper spends $2,187.00 over 3 years (2.85 cents per page all-in) on an Epson EcoTank Pro ET-5850 (Letter/Legal) or $2,337.00 on an 11x17 Epson ET-16600—versus $2,451.61 (4.42 cents per page) on a $449 Brother MFC-J6955DW with OEM LC406XL ink or $1,566.61 (2.41 cents per page) with compatible LC406XL cartridges. On 20% heavy shaded GIS maps, the 11x17 ET-16600 breaks even against OEM J6955DW in 18,545 pages (13.2 months) and saves $646.59.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial photograph of a US civil engineering and land surveying office desk featuring an 11x17 wide-format multifunction office printer beside stacked reams of 11x17 ledger paper, rolled topographic survey maps, a brass plumb bob, and a yellow field survey notebook under bright natural office daylight, crisp focus, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Civil engineering and surveying office print station with 11x17 multifunction printer beside ledger paper and rolled topo maps"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Multi-Format Print Profile in Civil Engineering & Surveying Firms"
+    },
+    {
+      "type": "p",
+      "text": "A 6-to-18 person US civil engineering and land surveying office lives in three distinct US paper formats every day: **11 x 17 Ledger (Tabloid)** half-size plat check sets, grading and drainage plan markups, and ALTA/NSPS survey redlines; **8.5 x 11 Letter** stormwater detention calculations, geotechnical boring logs, and DOT bid schedules; and **8.5 x 14 Legal** county easement recordings and plat dedication certificates. Active offices routinely output **1,400 pages per month** (900 B&W and 500 color, a **35.7% color share**) because contour elevations, utility conflict layers, and wetland boundaries cannot be read accurately in grayscale."
+    },
+    {
+      "type": "p",
+      "text": "Page coverage also drives replacement cadence. Vector line work in CAD check sets and dense engineering calculations average **10% dense coverage (1.85x ISO multiplier)**, whereas shaded LiDAR terrain maps, FEMA floodplain overlays, and aerial GIS exhibits surge to **20% heavy graphics (3.40x)**. Moreover, physical 11 x 17 Ledger pages consume twice the paper surface area of 8.5 x 11 Letter sheets—a hidden factor covered in our [tabloid 11x17 ink and toner yield guide](/page-yield-iso-standards-and-coverage-math/tabloid-11x17-ink-toner-yield-halving/)."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Monthly Print Volume for a 6-to-18 Staff US Civil Engineering & Surveying Firm (1,400 Pages/Mo)",
+      "headers": [
+        "Engineering & Survey Stream",
+        "Monthly Pages",
+        "Color Share",
+        "Coverage Tier",
+        "Required US Paper Size"
+      ],
+      "rows": [
+        [
+          "11x17 Plat Check Sets, Grading & Utility Markups",
+          "380",
+          "100% Color",
+          "10%–20% Coverage",
+          "11 x 17 Ledger (20–24 lb)"
+        ],
+        [
+          "Stormwater Reports, Hydrographs & GIS Exhibits",
+          "260",
+          "50% B&W / 50% Color",
+          "10%–20% Coverage",
+          "8.5 x 11 Letter (24 lb Duplex)"
+        ],
+        [
+          "Geotech Logs, DOT Specs & Bid Tabulations",
+          "540",
+          "100% B&W",
+          "10% Dense (1.85x)",
+          "8.5 x 11 Letter (24 lb Duplex)"
+        ],
+        [
+          "Easement Recordings & Municipal Permit Packets",
+          "220",
+          "100% B&W",
+          "10% Dense (1.85x)",
+          "8.5 x 14 Legal / 8.5 x 11"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Audit at 1,400 Pages/Month (900 B&W + 500 Color)"
+    },
+    {
+      "type": "p",
+      "text": "Using standardized 36-month calculation rules from our [3-year TCO engine](/printer-cost-per-page-calculator/)—incorporating upfront chassis price, inbox starter yields scaled by coverage, discrete supply purchases, maintenance box or drum replacement ($0.0009/page on EcoTank Pro), and our **24 lb duplex benchmark paper** ($0.0120/page, totaling **$602.78** across 50,400 pages, noting that physical 11x17 Ledger sheets run roughly 2x Letter sheet cost)—the audit below compares seven civil engineering printer configurations."
+    },
+    {
+      "type": "table",
+      "caption": "Civil Engineering 36-Month TCO at 1,400 Pages/Mo (900 B&W + 500 Color, 24 lb Benchmark Paper)",
+      "headers": [
+        "Printer & Supply Mode",
+        "Format & Coverage",
+        "Hardware",
+        "Supply CPP",
+        "All-In CPP",
+        "Year 1 Total",
+        "3-Year TCO"
+      ],
+      "rows": [
+        [
+          "[Brother MFC-J6955DW](/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/) (Compat LC406XL)",
+          "11x17 Dual / 10% Dup",
+          "$449.00",
+          "1.21¢",
+          "2.41¢",
+          "$799.88",
+          "**$1,566.61**"
+        ],
+        [
+          "[Epson EcoTank Pro ET-5850](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-5850-cost-per-page-and-3-year-tco/) (Compat 542)",
+          "Letter/Legal / 10% Dup",
+          "$849.00",
+          "0.85¢",
+          "2.04¢",
+          "$1,180.00",
+          "**$1,827.00**"
+        ],
+        [
+          "Epson EcoTank Pro ET-5850 (OEM 542)",
+          "Letter/Legal / 10% Dup",
+          "$849.00",
+          "1.66¢",
+          "2.85¢",
+          "$1,305.00",
+          "**$2,187.00**"
+        ],
+        [
+          "[Epson EcoTank Pro ET-16600](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-16600-cost-per-page-and-3-year-tco/) (OEM 542)",
+          "11x17 Dual / 10% Dup",
+          "$999.00",
+          "1.66¢",
+          "2.85¢",
+          "$1,455.00",
+          "**$2,337.00**"
+        ],
+        [
+          "Brother MFC-J6955DW (OEM LC406XL)",
+          "11x17 Dual / 10% Dup",
+          "$449.00",
+          "3.23¢",
+          "4.42¢",
+          "$1,056.88",
+          "**$2,451.61**"
+        ],
+        [
+          "HP OfficeJet Pro 9730e (OEM 936e)",
+          "11x17 Dual / 10% Dup",
+          "$369.00",
+          "9.98¢",
+          "11.18¢",
+          "$1,969.78",
+          "**$5,051.34**"
+        ],
+        [
+          "[Brother MFC-L3780CDW](/cost-per-page-and-tco-benchmarks/brother-mfc-l3780cdw-cost-per-page-and-3-year-tco/) (OEM TN229XL)",
+          "Letter Only / 10% Dup",
+          "$499.00",
+          "17.45¢",
+          "18.65¢",
+          "$3,341.20",
+          "**$8,920.62**"
+        ],
+        [
+          "Epson EcoTank Pro ET-16600 (OEM 542)",
+          "11x17 / 20% Heavy Sim",
+          "$999.00",
+          "2.97¢",
+          "5.27¢",
+          "$1,775.44",
+          "**$3,403.31**"
+        ],
+        [
+          "Brother MFC-J6955DW (OEM LC406XL)",
+          "11x17 / 20% Heavy Sim",
+          "$449.00",
+          "5.93¢",
+          "8.23¢",
+          "$1,649.30",
+          "**$4,049.90**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Brother MFC-J6955DW vs. Epson EcoTank Pro: Break-Even Thresholds"
+    },
+    {
+      "type": "p",
+      "text": "Civil firms face a clean architectural choice: keep 11x17 check sets in-house on the **$449 Brother MFC-J6955DW** (30/30 ppm, dual 250-sheet trays) or **$999 Epson EcoTank Pro ET-16600** (25/25 ppm, Epson 542 bottles), or run Letter/Legal engineering reports on the **$849 Epson EcoTank Pro ET-5850** (25/25 ppm, 500-sheet capacity) while sending 11x17 and 24x36 sets to a plotter. Either way, stay far away from the **$369 HP OfficeJet Pro 9730e** ($5,051.34 3-year TCO) and Letter-only color lasers like the **Brother MFC-L3780CDW** ($8,920.62): the Brother MFC-J6955DW beats the HP 9730e in just **1,185 pages** (Month 1 cash flow) and saves **$2,599.73**."
+    },
+    {
+      "type": "p",
+      "text": "Between OEM **Brother MFC-J6955DW** ($2,451.61) and OEM **Epson ET-5850** ($2,187.00), the Epson's $400 hardware premium pays back at **25,434 pages** (**18.2 months**, Month 20 cash-flow crossover), saving **$264.61** by Year 3. Comparing 11x17-to-11x17 at **10% dense CAD line coverage**, the $999 **Epson ET-16600** ($550 extra upfront) takes **34,972 pages** (**25.0 months**, Month 29 crossover) to pass the OEM J6955DW and nets just **$114.61** over 36 months—and never beats a J6955DW running compatible LC406XL cartridges ($1,566.61). Once your team prints **20% heavy shaded GIS/topo maps** ($1,159.20 simplex paper), however, the ET-16600 breaks even in **18,545 pages** (**13.2 months**, Month 16 crossover) and saves **$646.59** ($3,403.31 versus $4,049.90)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Remote Field Survey Trailers Under 120 Pages/Month: Avoid Supertanks",
+      "text": "A satellite survey job trailer printing 100 pages per month (70 B&W and 30 color at 5% ISO on 20 lb duplex stock) gets penalized $2.40/month ($86.40 over 3 years) for automatic ink-tank nozzle purges, putting an Epson EcoTank Pro ET-5850 at $964.10 over 36 months. Printing those 100 monthly sheets in B&W on a $159 Brother HL-L2460DW mono laser totals just $303.45 ($266.48 in Year 1), saving $660.65."
+    },
+    {
+      "type": "h2",
+      "text": "11x17 Ledger Paper, Pigment Water Resistance & Annual Print Budget"
+    },
+    {
+      "type": "p",
+      "text": "Surveying crews carry printed plats and stakeout sheets straight into rain, mud, and tailgate inspections, making paper and ink chemistry critical:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hammermill Copy Plus 11 x 17 Ledger (20 lb / 24 lb, 92–98 Bright):** Dedicated Tray 2 loading on the Brother MFC-J6955DW keeps 11x17 tabloid stock ready alongside Tray 1 Letter sheets without manual swaps—essential for [saving reprographics outsourcing fees](/office-print-cost-reduction-strategies/when-11x17-printers-save-outsourcing-fees/).",
+        "**All-Pigment Moisture & Highlighter Immunity:** Both Epson 542 and Brother LC406XL inks use pigment formulations that resist damp field clipboards and wet highlighter passes without bleeding survey callouts.",
+        "**Annual Print Budget Benchmark:** A 6-to-18 staff civil engineering office at 1,400 pages/month budgets **$522 to $817 per year** ($44 to $68 monthly) on a Brother MFC-J6955DW or Epson EcoTank Pro ET-5850/ET-16600, versus **$1,684/year** on an HP 9730e or **$2,974/year** on an OEM color laser."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Procurement Blueprint for Civil & Survey Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Whether 11x17 Check Sets Must Print at the Same Desk",
+          "text": "Choose the Brother MFC-J6955DW or Epson ET-16600 if project engineers print 150+ 11x17 check sets monthly; choose the Epson EcoTank Pro ET-5850 if 11x17 plotting already goes to a wide-format roll plotter."
+        },
+        {
+          "name": "Match Coverage Density to the 10% vs. 20% Crossover",
+          "text": "For 10% dense CAD line drawings, the $449 Brother MFC-J6955DW preserves Year 1–2 cash flow; step up to the $999 ET-16600 only when 20% shaded GIS exhibits cut break-even to 13.2 months."
+        },
+        {
+          "name": "Pair Dual Trays with Distinct US Paper Sizes",
+          "text": "Assign Tray 1 to 8.5 x 11 24 lb duplex calculations and Tray 2 to Hammermill 11 x 17 Ledger sheets, routing 8.5 x 14 Legal easement forms through the multipurpose tray."
+        },
+        {
+          "name": "Use Mono Lasers in Low-Volume Field Trailers",
+          "text": "Keep job-site trailers under 120 pages/month on a $159 Brother HL-L2460DW rather than letting an expensive pigment tank sit idle."
+        },
+        {
+          "name": "Standardize Duplexing on Internal Bid and Calc Packets",
+          "text": "Default 8.5 x 11 stormwater binders and specs to 2-sided printing on 24 lb 98-bright stock to lock in a 48% sheet reduction."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your civil engineering firm's monthly 11x17 check-set volume, Letter report mix, and 10%–20% GIS coverage in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does the Epson EcoTank Pro ET-5850 or ET-16600 beat the Brother MFC-J6955DW for civil engineers?",
+      "a": "At 1,400 pages/month (900 B&W + 500 color) and 10% dense coverage, the Letter/Legal ET-5850 ($849) pays back its $400 premium over the OEM Brother MFC-J6955DW ($449) at 25,434 pages (18.2 months) and saves $264.61 over 36 months. Comparing 11x17-to-11x17, the $999 ET-16600 takes 34,972 pages (25.0 months) at 10% coverage, but drops to 18,545 pages (13.2 months, saving $646.59) on 20% heavy shaded GIS maps."
+    },
+    {
+      "q": "Why should civil and surveying firms avoid the HP OfficeJet Pro 9730e despite its $369 price?",
+      "a": "Its 936e cartridges yield just 2,500 black and 1,650 color ISO pages (shrinking to 1,351 and 892 pages at 10% CAD density), driving 3-year TCO to $5,051.34 at 1,400 pages/month. The $449 Brother MFC-J6955DW pays back its $80 difference in 1,185 pages (Month 1) and saves $2,599.73."
+    },
+    {
+      "q": "Do Epson 542 and Brother LC406XL pigment inks survive wet field sites and highlighters?",
+      "a": "Yes. Both Epson 542 and Brother LC406XL supplies are pigment-based inks engineered to resist highlighter smudging and light field moisture on plain 20 lb and 24 lb bond, unlike consumer dye-based inkjet cartridges."
+    },
+    {
+      "q": "Can our surveying office run compatible LC406XL or Epson 542 supplies without voiding the warranty?",
+      "a": "Under the US Magnuson-Moss Warranty Act, manufacturers cannot void hardware warranty coverage solely for using third-party supplies. Compatible LC406XL cartridges drop the Brother MFC-J6955DW 3-year TCO from $2,451.61 to $1,566.61, while compatible 542 bottles lower the ET-5850 from $2,187.00 to $1,827.00."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-j6955dw-11x17",
+    "epson-ecotank-pro-et-5850",
+    "hammermill-ledger-11x17-paper"
+  ],
+  "related": [
+    "/small-office-printing-costs-by-industry/",
+    "/small-office-printing-costs-by-industry/customs-import-broker-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/interior-design-firm-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/marina-harbor-office-printing-costs-and-printer-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

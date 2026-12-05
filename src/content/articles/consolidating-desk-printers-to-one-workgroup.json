@@ -1,0 +1,166 @@
+{
+  "slug": "consolidating-desk-printers-to-one-workgroup",
+  "pillar": "office-print-cost-reduction-strategies",
+  "path": "/office-print-cost-reduction-strategies/consolidating-desk-printers-to-one-workgroup/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "consolidating desk printers to shared printer",
+  "title": "Replacing 5 Desk Inkjets with 1 Workgroup Laser: ROI",
+  "seoTitle": "Replacing 5 Desk Inkjets with 1 Workgroup Laser: 3-Yr ROI",
+  "metaDescription": "Replace 5 desk inkjets with 1 workgroup laser: cut 3-year TCO by $3,800+ and drop CPP from $0.11 to $0.018. Run your numbers in our calculator.",
+  "excerpt": "Giving five staffers their own $120 desk inkjet feels cheap until you tally 36 months of $45 standard-yield cartridges, dried printheads, and retail reams. Here is the exact ROI of consolidating to one shared workgroup laser.",
+  "quickAnswer": "Replacing five desk inkjets with one shared workgroup monochrome laser saves $3,800 to $5,200 over 36 months for a 2,000-page/month office. Desktop cartridge inkjets burn $0.09–$0.14 per page in ink and idle head cleanings, whereas one shared workgroup laser runs $0.015–$0.025 per page on high-yield toner—paying back the hardware switch in under 4 months.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small-office hallway print hub featuring one shared monochrome workgroup laser printer on a sturdy rolling cabinet stocked with 10-ream copy paper cases and a duplex ADF scanner, clean modern office lighting, zero text or logos",
+    "alt": "Shared workgroup laser printer on a rolling cabinet replacing multiple individual desk printers"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Economics of 'Cheap' Desk Inkjets"
+    },
+    {
+      "type": "p",
+      "text": "Small offices rarely plan to buy five desk printers—they accumulate them organically as new hires ask for a printer within arm's reach. Because each consumer inkjet costs $99 to $159, managers approve the expense on a company card without modeling 36-month supply costs. Unfortunately, sub-$160 inkjets rely on the razor-and-blades model: tiny 200-to-400 page cartridges, frequent nozzle purges when idle, and five separate models requiring five different SKU families in the supply closet."
+    },
+    {
+      "type": "p",
+      "text": "Consolidating those five desk units into one central 36–40 ppm workgroup laser on a rolling print stand transforms both procurement and daily speed. Staff walk 15 feet to pick up a job that prints in 4 seconds instead of waiting 25 seconds at a noisy desk inkjet."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO: 5 Desk Inkjets vs. 1 Shared Workgroup Laser"
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Comparison at 2,000 Total Pages/Month (400 Pages/Desk, 72,000 Pages Total)",
+      "headers": [
+        "Cost Category (36 Months)",
+        "5 Individual Desk Inkjets",
+        "1 Shared Workgroup Laser",
+        "3-Year Savings"
+      ],
+      "rows": [
+        [
+          "Hardware Upfront (5x $130 vs. 1x $350 + $120 stand)",
+          "$650",
+          "$470",
+          "+$180"
+        ],
+        [
+          "Consumables (Ink Cartridges vs. XL Toner + Drum)",
+          "$7,200 ($0.10/pg blended)",
+          "$1,440 ($0.020/pg w/ drum)",
+          "+$5,760"
+        ],
+        [
+          "Idle Purge / Dried Cartridge Waste",
+          "$432 ($2.40/mo across 5 units)",
+          "$0 (dry laser toner)",
+          "+$432"
+        ],
+        [
+          "Paper (Single Reams vs. 20 lb Case @ $0.0136/sh)",
+          "$1,152 (retail reams, simplex)",
+          "$509 (case + 0.52 duplex)",
+          "+$643"
+        ],
+        [
+          "Total 36-Month TCO",
+          "$9,434",
+          "$2,419",
+          "$7,015 Saved (74%)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Consolidation Cuts Paper and Waste Automatically"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Eliminates the 'walk-and-forget' impulse: Walking 15 feet to a shared station makes employees think twice before printing 12-page email threads or web articles.",
+        "Single-SKU inventory control: Instead of stocking 15 different cyan, magenta, yellow, and black cartridge SKUs across five desk models, you stock one high-yield toner and one drum unit.",
+        "Zero dried-out ink during vacations: Dry laser toner never clogs if a staffer is out for two weeks, eliminating the $2.40/month per-device purge penalty seen on low-volume (<120 pages/mo) ink systems.",
+        "Standardized duplex & bulk paper: A 250-to-500 sheet shared laser tray holds an entire ream from a 10-ream 20 lb case ($6.80/ream, $0.0136/sheet) and enforces auto-duplexing across all users."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Handling Privacy Objections During Consolidation",
+      "text": "HR and payroll staff often resist losing their desk printer due to confidential W-2s or offer letters. Solve this for $0 by enabling the shared laser's built-in PIN-code Secure Print Release—jobs stay in memory until the sender types a 4-digit PIN at the keypad."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Rollout Plan to Retire Desk Printers Smoothly"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit current desk units and remaining cartridge stock",
+          "text": "List every desk printer, its monthly page count, and unopened cartridges on the shelf. Do not throw away working cartridges—let each desk unit exhaust its current ink before retiring it."
+        },
+        {
+          "name": "Deploy the central station on a locking rolling cabinet",
+          "text": "Place the shared workgroup laser in a central hallway or alcove on a rolling stand that stores two 10-ream cases of 20 lb paper and a Ricoh ScanSnap iX1600 duplex scanner for incoming mail."
+        },
+        {
+          "name": "Push the shared queue with default duplex and grayscale",
+          "text": "Install the network laser driver on all Windows and Mac laptops with 2-sided printing enabled by default so the transition immediately captures the 0.52 duplex paper savings factor."
+        },
+        {
+          "name": "Keep one shared color tank only if needed",
+          "text": "If two staffers genuinely need color charts, add one central pigment ink tank for color jobs rather than keeping five color inkjets active. Route <120 pg/mo users to the mono laser."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Payback Period and Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Even if you purchase a $350 workgroup laser, a $120 rolling supply stand, and a 5,000-sheet case of 20 lb paper ($68) on day one ($538 total), your monthly consumable savings of roughly $185/month pay back the entire consolidation in 2.9 months. Over 36 months, every single month after month three drops straight to your operating margin."
+    },
+    {
+      "type": "cta",
+      "text": "Model your own consolidation savings: enter your team's combined monthly B&W and color pages in our 3-Year TCO Calculator to see your exact payback month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Won't walking to a shared printer waste employee time?",
+      "a": "A 36–40 ppm workgroup laser prints a 10-page packet in 15 seconds, whereas a 10 ppm desk inkjet takes 60+ seconds. Walking 20 feet while the shared laser finishes actually saves time—and reduces casual printing by 15% to 20%."
+    },
+    {
+      "q": "What if one employee prints sensitive HR or legal documents?",
+      "a": "Use built-in Secure Print / PIN release on the shared workgroup printer. The document never hits the output tray until the sender enters their personal 4-digit PIN on the printer panel."
+    },
+    {
+      "q": "Should we replace 5 desk inkjets with 1 color laser or 1 mono laser?",
+      "a": "If 85%+ of your pages are black-and-white text, choose a monochrome workgroup laser (~$0.015–$0.025/pg). Color laser toners cost 4x–6x more per page; if you need occasional color, pair the mono laser with one shared pigment ink tank."
+    },
+    {
+      "q": "How many employees can share one desktop workgroup laser comfortably?",
+      "a": "A single 36–40 ppm monochrome laser with a 250-to-500 sheet tray easily supports 8 to 20 office staff printing up to 4,500 pages per month without queue bottlenecks."
+    }
+  ],
+  "amazonProductIds": [
+    "scansnap-ix1600-duplex-scanner",
+    "printer-stand-rolling-cabinet",
+    "hammermill-20lb-copy-10ream-case"
+  ],
+  "related": [
+    "/office-print-cost-reduction-strategies/",
+    "/office-print-cost-reduction-strategies/color-coding-folders-without-full-page-color/",
+    "/office-print-cost-reduction-strategies/preventing-humidity-paper-curls-and-jams/",
+    "/office-print-cost-reduction-strategies/balancing-print-speed-noise-and-placement/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

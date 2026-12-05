@@ -1,0 +1,162 @@
+{
+  "slug": "brother-mfc-l2820dw-vs-hp-smart-tank-7602-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-hp-smart-tank-7602-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l2820dw vs hp smart tank 7602 cost per page",
+  "title": "Brother MFC-L2820DW vs. HP Smart Tank 7602: 3-Year Cost & Break-Even",
+  "seoTitle": "Brother MFC-L2820DW vs. HP Smart Tank 7602: 3-Year Cost Audit",
+  "metaDescription": "Brother MFC-L2820DW vs. HP Smart Tank 7602 3-year cost: 4.51c vs. 1.11c CPP, 4,421-page break-even, and idle purge penalties. Run our TCO Calculator.",
+  "excerpt": "A 36-month Total Cost of Ownership comparison between the 36 ppm Brother MFC-L2820DW monochrome laser MFP and HP's Smart Tank 7602 business supertank. Breaks down HP 32XL/31 ink economics versus TN830XL/DR830 laser consumables, thermal printhead replacement, dye color limits, and duty-cycle ceilings for US small offices.",
+  "quickAnswer": "At 1,000 B&W pages/month on 20 lb duplex US Letter paper (36,000 pages over 3 years), the HP Smart Tank 7602 lowers 3-year TCO to $780.94 OEM ($735.94 compatible) versus $1,871.45 OEM ($1,103.45 compatible) on the Brother MFC-L2820DW, breaking even at 4,421 OEM pages (10,641 compatible). However, Brother wins at or below 100 pages/month ($393.45 vs. $514.10) and in 250/month compatible mode, while printing 2.4x faster at 36 ppm with a 2,500-page monthly ceiling.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angled overhead photograph of a monochrome laser multifunction printer beside a sleek white and slate ink tank office printer with glass ink level windows on a US small-business desk, ream of 24 lb Letter paper and dual-sided printed invoices nearby, warm daylight, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Monochrome laser multifunction printer beside an ink tank office printer on a US business desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother MFC-L2820DW vs. HP Smart Tank 7602: Two Different Office Engines"
+    },
+    {
+      "type": "p",
+      "text": "US small-office buyers weighing the **$249 Brother MFC-L2820DW All-in-One Mono Laser** against the **$399 HP Smart Tank 7602 Business Tank** are comparing a **$150 upfront gap** alongside two fundamentally different print architectures. Both machines feature automatic two-sided printing, an automatic document feeder, fax, and wireless plus Ethernet networking, yet they serve very different daily print rhythms."
+    },
+    {
+      "type": "p",
+      "text": "The **Brother MFC-L2820DW** delivers **36 ppm** monochrome laser output rated up to **2,500 pages/month** using dry toner powder and a **50-sheet ADF**. The **HP Smart Tank 7602** prints **15 ppm black / 9 ppm color**, caps recommended duty at **1,500 pages/month**, and introduces full-color graphics via a hybrid ink architecture (**pigment black** `HP 32XL` paired with **dye-based CMY** `HP 31` bottles) plus user-swappable thermal printheads. Review our standalone [Brother MFC-L2820DW TCO benchmark](/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/) or compare broader fleet options in our [laser vs. ink tank comparison hub](/laser-vs-ink-tank-comparisons/)."
+    },
+    {
+      "type": "h2",
+      "text": "Consumable Math: TN830XL + DR830 vs. HP 32XL / 31 Bottles"
+    },
+    {
+      "type": "p",
+      "text": "Brother's `$249` entry sticker conceals a **700-page starter toner** that depletes rapidly in a multi-staff office. Once you switch to **TN830XL high-yield toner** ($88.99 OEM / $24.99 compatible for **3,000 ISO pages**) and factor in the separate **$124.99 DR830 drum unit** (replaced every **15,000 pages**, or **0.833¢/page**), Brother's true supply CPP stands at **3.80¢ OEM** (**4.51¢** with 20 lb duplex paper) or **1.67¢ compatible** (**2.37¢** all-in)."
+    },
+    {
+      "type": "p",
+      "text": "HP ships the Smart Tank 7602 with **6,000 black pages** and **8,000 color pages** of inbox ink in the carton. Refilling with **HP 32XL black** ($18.99 OEM / $9.99 compatible for 6,000 pages) produces a black ink cost of just **0.32¢/page OEM** (**0.17¢ compatible**), or **0.41¢ OEM** (**0.26¢ compatible**) after adding `0.09¢/page` maintenance amortization. Unlike Epson or Canon fixed printheads, HP's thermal heads can be swapped by office staff like cartridges—removing total-loss clog anxiety."
+    },
+    {
+      "type": "table",
+      "caption": "Verified Specs & Per-Page Cost: Brother MFC-L2820DW vs. HP Smart Tank 7602",
+      "headers": [
+        "Metric",
+        "Brother MFC-L2820DW (Mono Laser)",
+        "HP Smart Tank 7602 (Ink Tank)",
+        "Operational Difference"
+      ],
+      "rows": [
+        ["Modeled Hardware Price", "$249.00", "$399.00", "Brother saves $150 upfront"],
+        ["Rated Speed (ISO)", "36 ppm B&W", "15 ppm B&W / 9 ppm Color", "Brother is 2.4x faster in B&W"],
+        ["Recommended Monthly Max", "2,500 pages/mo", "1,500 pages/mo", "Brother handles heavier surges"],
+        ["Inbox Starter Yield", "700 B&W pages", "6,000 B&W / 8,000 Color", "HP ships 8.5x more starter BK"],
+        ["Consumable SKU & Yield", "TN830XL (3,000) + DR830 (15k)", "HP 32XL (6k BK) / 31 (8k CMY)", "Swappable thermal heads on HP"],
+        ["B&W Supply CPP (OEM / Compat)", "3.80¢ / 1.67¢", "0.41¢ / 0.26¢", "HP is 89% lower OEM CPP"],
+        ["All-In B&W CPP (20 lb Duplex)", "4.51¢ / 2.37¢", "1.11¢ / 0.96¢", "Includes 0.71¢/pg paper"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Total Cost of Ownership Across Five Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "To isolate pure B&W office economics, the table below runs both printers on **100% monochrome US Letter workflows** at **5% ISO coverage** with **20 lb bulk duplex paper** (**0.71¢/page** via the `0.52` duplex savings factor). Notice how HP's **$150** higher upfront cost creates a sharp volume threshold—especially if your office approves compatible **TN830XL** toner."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO & Crossover Audit (100% B&W, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Supply Mode",
+        "MFC-L2820DW 3-Yr TCO",
+        "Smart Tank 7602 3-Yr TCO",
+        "3-Yr Net Winner & Savings",
+        "Break-Even / Crossover"
+      ],
+      "rows": [
+        ["100 / mo (3,600 pgs)", "OEM", "$393.45 ($367.99 no paper)", "$514.10 ($488.64 no paper)", "Brother saves $120.65", "Never (HP idle purge +$86.40)"],
+        ["100 / mo (3,600 pgs)", "Compatible", "$329.45 ($303.99 no paper)", "$514.10 ($488.64 no paper)", "Brother saves $184.65", "Never (HP idle purge +$86.40)"],
+        ["250 / mo (9,000 pgs)", "OEM", "$654.61 ($590.96 no paper)", "$489.74 ($426.09 no paper)", "HP saves $164.87", "Month 15 (4,421 pgs CPP)"],
+        ["250 / mo (9,000 pgs)", "Compatible", "$462.61 ($398.96 no paper)", "$480.74 ($417.09 no paper)", "Brother saves $18.13", "Month 43 (10,641 pgs CPP)"],
+        ["500 / mo (18,000 pgs)", "OEM", "$1,060.22 ($932.93 no paper)", "$580.48 ($453.18 no paper)", "HP saves $479.74", "Month 8 (4,421 pgs CPP)"],
+        ["500 / mo (18,000 pgs)", "Compatible", "$676.22 ($548.93 no paper)", "$562.48 ($435.18 no paper)", "HP saves $113.74", "Month 20 (10,641 pgs CPP)"],
+        ["1,000 / mo (36,000 pgs)", "OEM", "$1,871.45 ($1,616.86 no paper)", "$780.94 ($526.35 no paper)", "HP saves $1,090.51", "Month 4"],
+        ["1,000 / mo (36,000 pgs)", "Compatible", "$1,103.45 ($848.86 no paper)", "$735.94 ($481.35 no paper)", "HP saves $367.51", "Month 10"],
+        ["2,000 / mo (72,000 pgs)*", "OEM", "$3,493.90 ($2,984.71 no paper)", "$1,181.87 ($672.69 no paper)", "HP saves $2,312.03", "Month 2 (*Exceeds 7602 1.5k max)"],
+        ["2,000 / mo (72,000 pgs)*", "Compatible", "$1,957.90 ($1,448.71 no paper)", "$1,082.87 ($573.69 no paper)", "HP saves $875.03", "Month 5 (*Exceeds 7602 1.5k max)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The break-even math splits cleanly by supply policy. Against Genuine Brother OEM toner, HP's **$150** premium clears in **4,421 pages** (Month 15 at 250/month, Month 8 at 500/month, Month 4 at 1,000/month), saving **$1,090.51** over 36 months at 1,000 pages/month. Against $24.99 compatible TN830XL cartridges, however, HP requires **10,641 pages** to break even—meaning Brother actually stays **$18.13 ahead** over a full 3-year horizon at 250 pages/month."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "10% Dense Contracts vs. Mixed Color Reality",
+      "text": "On **10% dense legal/tax text** (`1.85x` coverage) with **24 lb duplex laser paper** (**1.20¢/page**) at 1,000 pages/month, Brother requires **22 TN830XL cartridges** and balloons to **$2,937.32 OEM** (**$1,529.32 compatible**), whereas the HP Smart Tank 7602 stays at **$1,070.85 OEM** (**$971.85 compatible**)—saving **$1,866.47 OEM**. And if your office adds 25% color (**750 B&W + 250 color/month**), the Smart Tank 7602 handles all 36,000 mixed pages for **$809.94 OEM (1.26¢ all-in)** or **$747.94 compatible**, while the mono MFC-L2820DW forces outside color print runs."
+    },
+    {
+      "type": "h2",
+      "text": "Dye Color Limits, Idle Penalties, and Duty Ceiling Risks"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Dye CMY vs. Dry Toner Smudge Risk**: HP `32XL` black is pigment-based and crisp, but `HP 31` cyan, magenta, and yellow bottles are **dye-based**. Highlighting or handling damp color graphs printed on 20 lb copy paper can bleed compared to dry laser toner or all-pigment tanks like Canon's MAXIFY GX4020.",
+        "**Under-120 Pages/Month Idle Penalty**: Below 120 pages/month, automatic head-cleaning purges add **$2.40/month ($86.40 over 3 years)** on the Smart Tank 7602, keeping Brother **$120.65 OEM ($184.65 compatible)** cheaper at 100 pages/month.",
+        "**1,500 vs. 2,500 Monthly Duty Ceiling**: Pushing 2,000 pages/month through a Smart Tank 7602 exceeds HP's **1,500-page** recommended monthly max and turns a 40-page packet into a nearly 3-minute print wait at 15 ppm, whereas the 36 ppm Brother clears that job in 67 seconds."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Verdict for US Small Offices"
+    },
+    {
+      "type": "p",
+      "text": "Choose the **Brother MFC-L2820DW** if your office prints **under 250 pages/month**, runs erratic low-volume weeks under 120 pages/month, uses compatible TN830XL toner up to 250 pages/month, or routinely exceeds 1,500 monochrome pages/month where **36 ppm speed** saves staff time. Choose the **HP Smart Tank 7602** if you print **500 to 1,500 pages/month**, stay strictly on OEM consumables, and need occasional color charts or marketing sheets without maintaining a second printer. Run custom monthly numbers in our [Break-Even Volume Calculator](/printer-break-even-volume-calculator/)."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact monthly B&W and color mix—with OEM or compatible supplies—in the 3-Year Print Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does it take for the HP Smart Tank 7602 to beat the Brother MFC-L2820DW?",
+      "a": "On Genuine OEM supplies at 5% ISO coverage with 20 lb duplex paper, the HP Smart Tank 7602 recovers its $150 higher upfront cost in 4,421 B&W pages (Month 15 at 250 pages/month or Month 4 at 1,000 pages/month). Against compatible TN830XL laser toner, the break-even stretches to 10,641 pages."
+    },
+    {
+      "q": "Are HP Smart Tank 7602 printheads permanent or user-replaceable?",
+      "a": "Unlike fixed piezo printheads on Epson EcoTank units, the HP Smart Tank 7602 uses user-replaceable thermal printheads that snap in like cartridges. If a head clogs after extended idle periods, staff can replace the head directly without shipping the printer to a repair depot."
+    },
+    {
+      "q": "Can I use third-party toner in the Brother MFC-L2820DW without voiding the warranty?",
+      "a": "Under the federal Magnuson-Moss Warranty Act, Brother cannot void your printer's hardware warranty simply because you installed third-party TN830XL toner or DR830 drums, unless the manufacturer proves the third-party part caused the specific failure. Always keep one OEM cartridge on hand for troubleshooting."
+    },
+    {
+      "q": "Why shouldn't a 2,000-page/month office buy the HP Smart Tank 7602 just for its 1.11-cent CPP?",
+      "a": "Even though 1.11¢ all-in CPP yields huge theoretical savings at 2,000 pages/month, that volume exceeds the Smart Tank 7602's 1,500-page recommended monthly maximum and 15 ppm speed creates reception queues. High-volume teams needing ink-tank economics should step up to a 24–25 ppm commercial tank or keep a 36–42 ppm mono laser."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l2820dw-mono-mfp",
+    "brother-tn830xl-compatible-2pk",
+    "brother-dr830-drum-unit",
+    "hp-32xl-31-bottles"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l8905cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l8905cdw-vs-canon-imageclass-mf753cdw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-hp-color-laserjet-3301fdw-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

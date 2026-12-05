@@ -1,0 +1,202 @@
+{
+  "slug": "brother-mfc-l2820dw-vs-epson-ecotank-et-4850-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-epson-ecotank-et-4850-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l2820dw vs epson ecotank et-4850 cost per page",
+  "title": "Brother MFC-L2820DW vs. Epson EcoTank ET-4850: 3-Year Cost & CPP",
+  "seoTitle": "MFC-L2820DW vs. EcoTank ET-4850: 3-Yr All-in-One Cost Audit",
+  "metaDescription": "Brother MFC-L2820DW vs. Epson EcoTank ET-4850 CPP: 3.80¢ laser vs. 0.34¢–0.53¢ tank, 5,787-page break-even, and $1,059 3-yr savings. Check our TCO calculator.",
+  "excerpt": "Both the $249 Brother MFC-L2820DW and $449 Epson EcoTank ET-4850 pack auto-duplex printing, ADF scanning, and fax into a 250-sheet small-office chassis—yet their 36-month operating costs differ by over $1,050. Here is how TN830XL + DR830 laser math compares against Epson 502 supertank bottles, 50-sheet ADF speed, and idle purge penalties.",
+  "quickAnswer": "At 1,000 pages per month on 20 lb duplex US Letter paper, the $449 Epson EcoTank ET-4850 totals $811.95 over 3 years for 100% B&W OEM printing (0.34 cents supply CPP, 1.05 cents all-in) or $837.95 on a 75% B&W / 25% color mix (0.53 cents supply, 1.24 cents all-in)—beating the $249 Brother MFC-L2820DW ($1,871.45 OEM B&W, 4.51 cents all-in) by $1,059.50 and breaking even at 5,787 pages (Month 6). However, the MFC-L2820DW wins below 120 pages/month ($393.45 vs. $564.10), prints 2.4x faster (36 ppm vs. 15/8 ppm), and includes a larger 50-sheet ADF.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic studio-lit US small-office reception counter photograph comparing a compact black monochrome laser all-in-one printer with a 50-sheet top document feeder next to a white color EcoTank touchscreen all-in-one printer with four ink tanks, ream of 24 lb laser paper beside ink refill bottles and a toner box, morning window daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Brother MFC-L2820DW mono laser all-in-one next to an Epson EcoTank ET-4850 color supertank on an office counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "True All-in-One Showdown: 36 ppm Mono Laser MFP vs. Color Fax Supertank"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating **brother mfc-l2820dw vs epson ecotank et-4850 cost per page** gives 2-to-5 person US offices a clean apples-to-apples hardware match: both machines combine auto-duplex printing, an automatic document feeder (ADF), built-in fax, Wi-Fi/Ethernet networking, and a **250-sheet front Letter/Legal paper tray**—priced exactly **$200 apart** ($249 vs. $449 modeled retail)."
+    },
+    {
+      "type": "p",
+      "text": "Yet their internal workflows prioritize opposite office bottlenecks. The **Brother MFC-L2820DW** ($249 modeled retail) is built for fast monochrome throughput (**36 ppm**, **2,500-page** monthly max, **50-sheet ADF**), shipping with a **700-page starter cartridge** before moving to **TN830XL** toner (3,000 pages at $88.99 OEM / $24.99 compatible) and a **DR830** imaging drum ($124.99 per 15,000 pages). The **Epson EcoTank ET-4850** ($449 modeled retail) trades speed (**15 ppm B&W / 8 ppm color**, **1,500-page** monthly max, **30-sheet ADF**) for color capability, a color touchscreen, and **7,500 black / 6,000 color inbox pages** of **Epson 502** bottles ($18.99 OEM black / $44.99 OEM CMY set) plus a replaceable **T04D1** maintenance box."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Starter Toner Drain vs. Two-Year Ink Box",
+      "text": "At 1,000 pages/month, the MFC-L2820DW consumes its 700-page inbox toner inside three weeks, forcing an $88.99 OEM TN830XL restock in Month 1 ($337.99 before drum wear). Meanwhile, the ET-4850 prints for over seven months on its included 7,500-page black bottle before needing its first $18.99 refill."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership & Break-Even Analysis"
+    },
+    {
+      "type": "p",
+      "text": "Using our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) parameters (**5% ISO coverage**, **20 lb bulk copy paper** at **$0.00707/page** duplexed, **$0.0009/page** EcoTank maintenance pool, and **$2.40/month** idle purge overhead under 120 pages/month), the table below details three-year costs across light, steady, and dense workloads."
+    },
+    {
+      "type": "table",
+      "caption": "MFC-L2820DW vs. EcoTank ET-4850: 36-Month TCO & Crossover (5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume & Mix",
+        "MFC-L2820DW All-In CPP",
+        "MFC-L2820DW 3-Yr TCO",
+        "ET-4850 All-In CPP",
+        "ET-4850 3-Yr TCO",
+        "3-Yr Savings (Crossover)"
+      ],
+      "rows": [
+        [
+          "100 / mo (100% B&W OEM, Idle)",
+          "4.51¢",
+          "$393.45",
+          "3.45¢*",
+          "$564.10",
+          "MFC-L2820DW wins by $170.65"
+        ],
+        [
+          "500 / mo (100% B&W OEM)",
+          "4.51¢",
+          "$1,060.22",
+          "1.05¢",
+          "$630.48",
+          "ET-4850 saves $429.74 (Mo 8)"
+        ],
+        [
+          "1,000 / mo (100% B&W OEM)",
+          "4.51¢",
+          "$1,871.45",
+          "1.05¢",
+          "$811.95",
+          "ET-4850 saves $1,059.50 (Mo 4)"
+        ],
+        [
+          "1,000 / mo (100% B&W Compat)",
+          "2.37¢",
+          "$1,103.45",
+          "0.93¢",
+          "$775.95",
+          "ET-4850 saves $327.50 (Mo 13)"
+        ],
+        [
+          "1,000 / mo (ET-4850 @ 75/25 OEM)",
+          "4.51¢ (B&W)",
+          "$1,871.45 (B&W)",
+          "1.24¢ (75/25)",
+          "$837.95",
+          "ET-4850 saves $1,033.50 + color"
+        ],
+        [
+          "1,000 / mo (10% Dense + 24 lb)",
+          "7.52¢ (B&W)",
+          "$2,309.73 (750/mo)",
+          "2.10¢ (75/25)",
+          "$1,115.88",
+          "ET-4850 saves $1,193.85 (Mo 5)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On 100% monochrome OEM output, the **$200 hardware spread** pays back in **5,787 cumulative pages**—Month 5.8 analytically at 1,000 pages/month (**Month 4** in cumulative cash flow) and Month 11.6 analytically at 500 pages/month (**Month 8** cash crossover). Across 36,000 B&W pages at 1,000/month, the ET-4850 spends just **$75.96** on four OEM Epson 502 black bottles versus **$1,067.88** in OEM TN830XL toner and **$299.98** in DR830 drum wear on the Brother—saving **$1,059.50**."
+    },
+    {
+      "type": "p",
+      "text": "Even when your procurement team equips the MFC-L2820DW with **$24.99 chipped compatible TN830XL cartridges** (dropping supply CPP from 3.80¢ to 1.67¢ including DR830 drum wear), the Brother finishes Year 3 at **$1,103.45** at 1,000 B&W pages/month—meaning the EcoTank ET-4850 still saves **$291.50 OEM** ($811.95) or **$327.50 compatible** ($775.95) after breaking even around Month 13. Explore our standalone [Brother MFC-L2820DW TCO audit](/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/) and [Epson EcoTank ET-4850 TCO audit](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-4850-cost-per-page-and-3-year-tco/) for full year-by-year numbers."
+    },
+    {
+      "type": "h2",
+      "text": "ADF Productivity, Dye Color Limits, and 24 lb Paper Selection"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**50-Sheet ADF vs. 30-Sheet ADF & 36 ppm Burst Speed:** Medical intake desks, property managers, and CPA teams scanning 40-to-50 page client packets appreciate the MFC-L2820DW's **50-sheet ADF** and **36 ppm** engine—completing large B&W print/copy runs more than twice as fast as the **15/8 ppm** ET-4850.",
+        "**Duty Ceiling & Idle Penalty Boundaries:** The MFC-L2820DW handles up to **2,500 pages/month** and sits dry indefinitely below 120 pages/month ($393.45 vs. $564.10 at 100/mo). The ET-4850 caps out at **1,500 pages/month** recommended volume and incurs **$86.40** in 3-year idle purge waste below 120 pages/month.",
+        "**24 lb Laser Stock for Duplex Bleed Control:** Because Epson 502 pairs pigment black with dye CMY color inks, printing double-sided reports on thin 20 lb copy paper ($0.00707/page duplex) risks slight show-through on saturated charts. Stepping up to **Hammermill 24 lb 98-bright laser paper** ($0.01196/page duplexed) stops bleed on both printers for less than half a cent per page."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Warranty Rules, Maintenance Boxes, and Drum Replacement Math"
+    },
+    {
+      "type": "p",
+      "text": "Long-term upkeep follows predictable consumable intervals on both MFPs. On the **Brother MFC-L2820DW**, the separate **DR830 imaging drum** ($124.99 / 15,000 pages = 0.83¢/page) survives five 3,000-page **TN830XL** toner cycles before needing replacement, keeping hardware waste low when using chipped compatible toner. On the **Epson EcoTank ET-4850**, the **T04D1 maintenance box** ($12.99 / 25,000 pages) absorbs cleaning purge ink so the printer stays serviceable for the full 36-month office lifecycle."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules & T04D1 Box Maintenance",
+      "text": "Under the US Magnuson-Moss Warranty Act, installing chipped compatible TN830XL toner in the MFC-L2820DW does not void Brother's hardware warranty, though Brother DR830 drums must still be swapped every 15,000 pages. On the ET-4850, replacing the snap-in T04D1 maintenance box (~25,000 pages) keeps waste-ink counters healthy for under $15."
+    },
+    {
+      "type": "h2",
+      "text": "Small-Office Procurement Decision Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick Brother MFC-L2820DW for <150 Pages/Mo, Heavy ADF Intake, or 100% B&W Speed",
+          "text": "If your front desk scans 40+ sheet stacks, prints 36 ppm contract bursts, or operates seasonally below 120 pages/month, dry TN830XL toner eliminates clogs and speeds up daily queues."
+        },
+        {
+          "name": "Pick Epson EcoTank ET-4850 for 300–1,500 Mixed Pages/Month + Color",
+          "text": "Offices printing 300 to 1,500 pages/month with regular color charts, statements, and light copying recoup the $200 price spread in 5,787 pages and save $430 to $1,194 over three years."
+        },
+        {
+          "name": "Need Pigment Color + 25 ppm Speed? Compare EcoTank Pro ET-5850",
+          "text": "Teams pushing 1,500 to 3,000 mixed pages/month or highlighting color tables daily should step up to all-pigment 25/25 ppm supertanks rather than overloading a 15/8 ppm ET-4850."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact monthly B&W pages, color pages, and 20 lb vs. 24 lb paper preference into our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what page volume does the Epson EcoTank ET-4850 beat the Brother MFC-L2820DW?",
+      "a": "On OEM supplies with 20 lb duplex paper, the $449 EcoTank ET-4850 breaks even against the $249 Brother MFC-L2820DW in 5,787 cumulative B&W pages—Month 6 analytically at 1,000 pages/month (Month 4 in cash-flow restocks) and saves $1,059.50 over 3 years."
+    },
+    {
+      "q": "Does the Brother MFC-L2820DW beat the EcoTank ET-4850 if we use compatible TN830XL toner?",
+      "a": "Compatible TN830XL cartridges drop the MFC-L2820DW 3-year TCO at 1,000 B&W pages/month from $1,871.45 to $1,103.45 (including $299.98 in DR830 drum wear), but the ET-4850 still costs less at $811.95 OEM ($775.95 compatible). However, the Brother wins at 100 pages/month ($393.45 vs. $564.10) because it never runs ink purges."
+    },
+    {
+      "q": "What is the biggest functional trade-off between the MFC-L2820DW and ET-4850?",
+      "a": "Speed and ADF capacity versus color capability. The Brother MFC-L2820DW prints strictly B&W at 36 ppm with a 50-sheet ADF and 2,500-page monthly rating, while the EcoTank ET-4850 adds color printing and a color touchscreen at 15 ppm black / 8 ppm color with a 30-sheet ADF and 1,500-page rating."
+    },
+    {
+      "q": "Should we use 20 lb or 24 lb paper in the MFC-L2820DW or ET-4850?",
+      "a": "Standard 20 lb copy paper ($0.00707 per duplexed page) works cleanly for internal monochrome drafts on both machines, while 24 lb 98-bright laser paper ($0.01196 duplexed) prevents show-through on double-sided contracts and keeps Epson 502 color graphics crisp without curl."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-mfc-l2820dw-mono-mfp",
+    "brother-tn830xl-compatible-2pk",
+    "brother-tn830xl-oem",
+    "brother-dr830-drum-unit",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l8360cdw-vs-hp-color-laserjet-4201dw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l8905cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-epson-ecotank-et-4850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

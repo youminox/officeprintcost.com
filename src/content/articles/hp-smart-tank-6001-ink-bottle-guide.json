@@ -1,0 +1,167 @@
+{
+  "slug": "hp-smart-tank-6001-ink-bottle-guide",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/hp-smart-tank-6001-ink-bottle-guide/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "hp smart tank 6001 ink refill bottles",
+  "title": "HP Smart Tank 6001 Ink Refill Bottles (32XL & 31): Yield, CPP & 3-Year TCO Guide",
+  "seoTitle": "HP Smart Tank 6001 Ink Bottles (32XL/31): Yield & 3-Yr TCO",
+  "metaDescription": "HP Smart Tank 6001 ink refill bottles guide: 32XL black (6,000 pg) & 31 color (8,000 pg) ISO math, OEM vs compatible, and 3-yr TCO. Run the calculator.",
+  "excerpt": "The HP Smart Tank 6001 eliminates cartridge markups with spill-free HP 32XL black and HP 31 color bottles, delivering up to 8,000 color pages per refill. This procurement guide breaks down real-world 10% and 20% coverage yields, idle purge costs, and how the 6001 compares against Epson 502 and Canon GI-26 fleets.",
+  "quickAnswer": "The HP Smart Tank 6001 uses HP 32XL pigment black (6,000 ISO pages) and HP 31 dye cyan, magenta, and yellow bottles (8,000 ISO pages)—putting 5% coverage ink cost around 0.28 cents per black page and 0.65 cents per color page. Over 36 months at 500 pages/month (18,000 pages), total ink outlay stays under $95, making genuine HP 32XL/31 4-packs the lowest-risk restock for most small offices.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small business desk showing a sleek light-gray Smart Tank all-in-one printer with integrated front ink tanks alongside four color-coded ink refill bottles and a neat stack of US Letter paper, natural daylight from office window, eye-level 35mm photography, zero text, zero logos, zero watermarks",
+    "alt": "Smart Tank all-in-one printer with integrated ink tanks beside four ink refill bottles and US Letter paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "HP 32XL & HP 31 Bottle Specs for the Smart Tank 6001"
+    },
+    {
+      "type": "p",
+      "text": "Unlike HP's cartridge-based OfficeJet Pro lineup, the HP Smart Tank 6001 (along with the 7001, 7301, and 7602) uses unchipped, spill-free bottles: the high-capacity HP 32XL Black (135 mL, 6,000 ISO pages) and the HP 31 Cyan, Magenta, and Yellow bottles (70 mL each, 8,000 composite color ISO pages). Because the 6001 ships with full bottles in the box, small offices often run 12 to 18 months before needing a first refill."
+    },
+    {
+      "type": "p",
+      "text": "From a chemistry standpoint, HP 32XL Black uses pigment ink for crisp, smudge-resistant invoices and contracts, while HP 31 CMY bottles use dye-based ink for smooth gradients on marketing handouts. Also notable for fleet managers: the Smart Tank 6001 uses user-replaceable thermal printheads, which can be swapped in minutes if a head ever ages out—unlike fixed-head EcoTanks."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "No Dynamic Security Chip Lockouts on Smart Tank 6001",
+      "text": "HP 32XL and HP 31 bottles contain zero electronic microchips. That means firmware updates cannot lock out compatible refills, and you can top off individual colors (such as black or cyan) independently without waiting for a 4-pack cycle."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Cost Math: HP 32XL/31 Bottles vs. OfficeJet & Tank Rivals"
+    },
+    {
+      "type": "p",
+      "text": "Modeling 36 months of output requires adjusting 5% ISO/IEC 24712 yields for real office density: 1.85x ink draw for 10% dense legal/tax text and 3.40x for 20% heavy graphics. Paper costs $0.0136/sheet for 20 lb bulk cases ($6.80/ream) or $0.0230/sheet for 24 lb duplex laser paper ($11.50/ream), with automatic duplexing delivering a 0.52 paper savings factor."
+    },
+    {
+      "type": "table",
+      "caption": "HP Smart Tank 6001 (32XL/31) vs. Small-Office Ink & Bottle Benchmarks",
+      "headers": [
+        "Supply System",
+        "Ink Chemistry",
+        "ISO Yield (BK / CMY)",
+        "10% Dense Yield (1.85x)",
+        "20% Graphic Yield (3.40x)",
+        "Target Hardware"
+      ],
+      "rows": [
+        [
+          "HP 32XL Black + 31 Color 4-Pack (OEM)",
+          "Pigment BK / Dye CMY",
+          "6,000 BK / 8,000 CMY",
+          "3,243 BK / 4,324 CMY",
+          "1,765 BK / 2,353 CMY",
+          "Smart Tank 6001 / 7301 / 7602"
+        ],
+        [
+          "HP 936e EvoMore 4-Pack (Cartridge)",
+          "All-Pigment",
+          "2,500 BK / 1,650 CMY",
+          "1,351 BK / 892 CMY",
+          "735 BK / 485 CMY",
+          "OfficeJet Pro 9125e / 9730e"
+        ],
+        [
+          "Epson 502 EcoTank Bottle Combo (OEM)",
+          "Pigment BK / Dye CMY",
+          "7,500 BK / 6,000 CMY",
+          "4,054 BK / 3,243 CMY",
+          "2,206 BK / 1,765 CMY",
+          "EcoTank ET-2850 / ET-3850 / ET-4850"
+        ],
+        [
+          "Canon GI-26 MegaTank 4-Pack (OEM)",
+          "All-Pigment",
+          "6,000 BK / 14,000 CMY",
+          "3,243 BK / 7,568 CMY",
+          "1,765 BK / 4,118 CMY",
+          "MAXIFY GX4020 / GX6021 / GX7021"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Avoiding the Low-Volume Idle Purge Penalty on Smart Tank 6001"
+    },
+    {
+      "type": "p",
+      "text": "The Smart Tank 6001 shines between 200 and 1,000 pages per month. If your office prints fewer than 120 pages per month, automated head-cleaning purges burn roughly $2.40 per month in maintenance ink—turning a low-utilization tank into an inefficient choice compared to a basic monochrome laser. Keeping weekly print activity steady eliminates unnecessary deep cleans and keeps maintenance waste near $0.0009 per page amortized."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Buy the genuine HP 32XL + 31 4-pack for most offices: at 500 pages/month, OEM bottles keep 3-year ink spend under $95, leaving little financial incentive to risk unverified third-party ink.",
+        "Confirm you order 32XL (135 mL, 6,000 pages) rather than standard 32 (90 mL, 4,000 pages) for black refills to maximize capacity per bottle.",
+        "Use 24 lb duplex laser paper ($0.0230/sheet) when printing two-sided color handouts with HP 31 dye inks so pages stay flat and crisp.",
+        "If your office prints 1,500+ pages/month or requires waterproof all-pigment color and a 500-sheet tray, compare the Canon MAXIFY GX6021/GX7021 (GI-26 bottles)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Smart Tank 6001 Refill & Printhead Maintenance Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Monitor the front ink windows monthly",
+          "text": "Never let any tank drop below the minimum fill line; refilling around 20% remaining capacity protects the printhead ink tubes from air ingestion."
+        },
+        {
+          "name": "Use the keyed spill-free bottle cap",
+          "text": "Flip open the tank cap, seat the matching HP 32XL or HP 31 bottle straight down onto the valve, and wait for gravity fill to stop automatically—no squeezing required."
+        },
+        {
+          "name": "Leave the printer powered on via its button",
+          "text": "Always use the front power button rather than a wall switch so the Smart Tank 6001 can cap its thermal printheads properly and avoid dried nozzles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare the HP Smart Tank 6001 against OfficeJet Pro 9125e, Epson EcoTank, and Canon MAXIFY GX models using your exact monthly page volume in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which ink bottles does the HP Smart Tank 6001 take?",
+      "a": "The HP Smart Tank 6001 uses HP 32XL Black (pigment, 6,000 ISO pages) and HP 31 Cyan, Magenta, and Yellow bottles (dye, 8,000 composite color ISO pages)."
+    },
+    {
+      "q": "Does the HP Smart Tank 6001 block compatible third-party ink bottles?",
+      "a": "No. HP 32XL and 31 bottles have no microchips, so HP Dynamic Security does not apply. Under the Magnuson-Moss Warranty Act, third-party ink does not void your warranty, though printhead damage caused by poor-quality ink is not covered."
+    },
+    {
+      "q": "How does HP 32XL/31 ink compare to HP 936e EvoMore cartridges?",
+      "a": "HP 32XL/31 bottles deliver 2.4x more black pages and nearly 5x more color pages per refill cycle than HP 936e cartridges, cutting per-page ink cost by more than 75% over 36 months."
+    },
+    {
+      "q": "Is the HP Smart Tank 6001 good for offices printing under 100 pages per month?",
+      "a": "Not ideally. Below 120 pages per month, ink tank printers consume roughly $2.40/month in idle head-cleaning purges. Very low-volume offices that mostly print text often get lower 3-year TCO from a compact monochrome laser."
+    }
+  ],
+  "amazonProductIds": [
+    "hp-32xl-31-bottles",
+    "hp-936e-4pack-ink",
+    "epson-502-oem-bottles",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-gi25-pigment-ink-bottles-gx2020/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-maxify-gx6021-ink-refill-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/hp-smart-tank-7301-ink-refill-bottles/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "glossy-brochure-mode-ink-consumption-rate",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/glossy-brochure-mode-ink-consumption-rate/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "heavy paper glossy setting ink usage",
+  "title": "Thick Paper & Photo Settings: Why Ink Yield Drops 40%",
+  "seoTitle": "Glossy & Thick Paper Settings: Why Ink Yield Drops 40% to 70%",
+  "metaDescription": "Selecting glossy or heavy paper cuts EcoTank 502/542 yields 40%–70% via higher DPI and composite CMY black. Model brochure CPP in our calculator.",
+  "excerpt": "Switching a printer driver from Plain Paper to Glossy Photo or Heavyweight Presentation Matte quietly slashes ink bottle yield by 40% to 70%—even on the exact same PDF file. Learn the droplet-density and composite-black math behind brochure modes, plus how EcoTanks still beat color lasers by over 90% on flyers.",
+  "quickAnswer": "Selecting Glossy Photo or High-Quality Thick Paper modes forces inkjets to fire overlapping high-DPI passes and—on hybrid ink sets like Epson 502—replaces pigment black entirely with Cyan, Magenta, and Yellow dye ink. Combined with 20% brochure graphic density (3.40x factor), effective Epson 502 CMY yield drops 70.6% from 6,000 pages to 1,765 pages (3.50 cents/page supply CPP), yet remains nearly 19x cheaper than an OEM color laser at 65.74 cents/page.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up three-quarter photograph of vibrant full-bleed color trifold marketing brochures and heavyweight matte presentation sheets emerging into the output tray of a supertank color printer beside four translucent ink bottles on a bright US marketing agency table, soft natural daylight, crisp detail, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Heavyweight color marketing brochures emerging from a supertank color printer beside four ink bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Driver Paper-Type Settings Cut Yield Before You Change Any Artwork"
+    },
+    {
+      "type": "p",
+      "text": "Most office managers assume ink consumption depends strictly on how much artwork sits on the page. In reality, the **Media Type** and **Print Quality** dropdowns inside your Windows or macOS print dialog alter ink flow dramatically—even when printing the identical PDF document. ISO/IEC 24711 page yields are tested exclusively on standard **Plain Paper** at **Standard / Normal quality** (typically 600 x 600 dpi single-pass or bi-directional firing)."
+    },
+    {
+      "type": "p",
+      "text": "The moment a staff member selects **Presentation Paper Matte**, **Thick / Cardstock**, or **Photo Paper Glossy**, three simultaneous firmware overrides slash effective yield by **40% to 70%** depending on graphic density:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Multi-Pass Droplet Density (1.7x to 2.2x Ink Volume):** Switching from Plain Standard to High-Quality Matte or Photo doubles or quadruples printhead pass overlap (1200 x 2400 or 4800 x 1200 dpi), laying down 40% to 120% more picoliters of ink per square inch to saturate heavier fibers.",
+        "**Composite CMY Black Replacement on Hybrid Tanks:** On standard EcoTank systems using **Epson 502** bottles, the black bottle is **pigment ink** while Cyan, Magenta, and Yellow are **dye ink**. Because large pigment particles sit on top of resin-coated glossy photo paper and wipe right off, selecting Glossy forces the driver to turn off the 7,500-page Black nozzle row completely and synthesize every black letter and shadow using **C + M + Y dye ink**—draining your 6,000-page color bottles while leaving the Black tank untouched.",
+        "**Borderless Overspray Into the T04D1 Pad:** Checking Borderless Printing on brochure layouts sprays ink slightly past all four edges of the sheet directly onto platen sponges, routing wasted ink straight into your **$12.99 Epson T04D1** maintenance box."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Pigment EcoTank Pro (542) vs. Hybrid (502) Media Rules",
+      "text": "Epson 542 (T542) bottles on EcoTank Pro models (ET-5150, ET-5850) use all-pigment ink in every channel. All-pigment ink stays waterproof and highlighter-proof on 24 lb and 28 lb matte presentation paper—where Epson 502 dye colors smear—but traditional glossy resin photo papers are best left to hybrid 502 dye channels."
+    },
+    {
+      "type": "h2",
+      "text": "Plain vs. Thick Matte vs. Glossy Brochure CPP Benchmark Table"
+    },
+    {
+      "type": "p",
+      "text": "The table below models real supply and paper cost per printed page across three common US small-office brochure and report modes: **5% ISO Plain Paper (1.00x)**, **10% Heavy/Matte Quality (1.85x effective multiplier, 45.9% yield drop)**, and **20% Full-Graphic Brochure Mode (3.40x effective multiplier, 70.6% yield drop)**. We compare **Epson 502** ($18.99 BK / $44.99 CMY, plus $0.0009/page T04D1 box), **Epson 542** ($29.99 BK / $74.99 CMY, plus $0.0009/page box), and an OEM **Brother TN229XL** color laser ($104.99 BK / $359.99 CMY + $0.0063/page DR229CL drum)."
+    },
+    {
+      "type": "table",
+      "caption": "Cost Per Color Page by Paper Setting & Graphic Coverage (OEM Supplies + Paper Benchmarks)",
+      "headers": [
+        "Printer Supply Platform",
+        "Driver Mode & Coverage",
+        "Effective Yield (BK / CMY)",
+        "Ink / Toner + Maint CPP",
+        "Paper Cost (Stock Used)",
+        "All-In Cost Per Side"
+      ],
+      "rows": [
+        [
+          "**Epson 502** (ET-3850 / ET-4850)",
+          "Plain 5% ISO (1.00x)",
+          "7,500 / 6,000",
+          "**1.09 cents**",
+          "0.71c (20 lb Duplex)",
+          "**1.80 cents/pg**"
+        ],
+        [
+          "**Epson 502** (ET-3850 / ET-4850)",
+          "Matte / High-Qual 10% (1.85x)",
+          "4,054 / 3,243",
+          "**1.94 cents**",
+          "1.87c (28 lb Duplex)",
+          "**3.81 cents/pg**"
+        ],
+        [
+          "**Epson 502** (ET-3850 / ET-4850)",
+          "Glossy / Graphic 20% (3.40x)",
+          "CMY Composite / 1,765",
+          "**3.50 cents**",
+          "3.60c (28 lb Simplex)",
+          "**7.10 cents/pg**"
+        ],
+        [
+          "**Epson 542 Pigment** (ET-5150 / ET-5850)",
+          "Plain 5% ISO (1.00x)",
+          "7,500 / 6,000",
+          "**1.74 cents**",
+          "0.71c (20 lb Duplex)",
+          "**2.45 cents/pg**"
+        ],
+        [
+          "**Epson 542 Pigment** (ET-5150 / ET-5850)",
+          "Matte / Heavy 10% (1.85x)",
+          "4,054 / 3,243",
+          "**3.14 cents**",
+          "1.87c (28 lb Duplex)",
+          "**5.01 cents/pg**"
+        ],
+        [
+          "**Epson 542 Pigment** (ET-5150 / ET-5850)",
+          "Heavy Brochure 20% (3.40x)",
+          "2,206 / 1,765",
+          "**5.70 cents**",
+          "3.60c (28 lb Simplex)",
+          "**9.30 cents/pg**"
+        ],
+        [
+          "**Brother TN229XL** (MFC-L3780CDW Laser)",
+          "Plain 5% ISO (1.00x)",
+          "3,000 / 2,300",
+          "**19.78 cents**",
+          "0.71c (20 lb Duplex)",
+          "**20.49 cents/pg**"
+        ],
+        [
+          "**Brother TN229XL** (MFC-L3780CDW Laser)",
+          "Heavy Brochure 20% (3.40x)",
+          "882 / 676",
+          "**65.74 cents**",
+          "3.60c (28 lb Simplex)",
+          "**69.34 cents/pg**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paper Stock Math: Why 28 lb Matte Beats True Glossy Photo Paper for Offices"
+    },
+    {
+      "type": "p",
+      "text": "When an office creates client proposals, open-house sell sheets, or medical clinic pamphlets, physical paper stock frequently costs more than the ink itself. Look at the spread in our standardized paper benchmarks: standard **20 lb copy paper** costs **$0.0136/sheet** ($0.0071 duplexed), **24 lb duplex laser stock** costs **$0.0230/sheet** ($0.0120 duplexed), and **28 lb color presentation paper** (100 bright) costs **$0.0360/sheet** ($0.0187 duplexed)."
+    },
+    {
+      "type": "h2",
+      "text": "Copy Shop vs. In-House Brochure Cost Per Page"
+    },
+    {
+      "type": "p",
+      "text": "By contrast, true resin-coated glossy brochure paper typically adds **$0.15 to $0.35 per sheet** and forces single-sided or specialized double-sided glossy runs. For 95% of small-office marketing handouts, stepping up to **28 lb 100-bright matte presentation paper** paired with **Epson 542 pigment** or **Epson 502** at Standard/Presentation Matte mode keeps all-in single-sided flyer cost around **7.1 to 9.3 cents**—versus **69.3 cents per page** on an OEM color laser or $0.35+ at a local copy shop."
+    },
+    {
+      "type": "h2",
+      "text": "4 Driver Tweaks to Stop Sticky Brochure Presets From Draining Tanks"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Create a Separate Brochure Print Preset Instead of Editing Default",
+          "text": "Never change your global Windows Printing Preferences to Heavy Paper or High Quality. Save a dedicated named preset called Marketing 28lb Brochure and keep the global default locked to Plain Paper Standard."
+        },
+        {
+          "name": "Avoid Glossy Mode Unless Feeding Coated Photo Sheets",
+          "text": "Running Plain or 28 lb uncoated office paper under a Glossy driver profile triggers composite CMY black on Epson 502 printers and floods fibers until sheets curl and smudge."
+        },
+        {
+          "name": "Leave 0.125-Inch White Margins Instead of Borderless Mode",
+          "text": "True borderless output sprays ink off the sheet into the T04D1 absorber pad, shortening maintenance box life and smearing trailing edges."
+        },
+        {
+          "name": "Match Ink Chemistry to Client Handling",
+          "text": "Use Epson 542 all-pigment ink on 24 lb or 28 lb matte stock for outdoor flyers, highlighted financial packets, and water-resistant handouts; reserve Epson 502 dye CMY for indoor glossy photos."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For more media-specific cost factors, see our breakdowns of [US Legal 8.5x14 consumption multipliers](/page-yield-iso-standards-and-coverage-math/legal-size-85x14-toner-consumption-multiplier/), [20 lb versus 24 lb paper cost per page](/page-yield-iso-standards-and-coverage-math/20lb-vs-24lb-paper-cost-per-page-impact/), and [the toner-shake yield myth](/page-yield-iso-standards-and-coverage-math/toner-shake-myth-real-remaining-pages/)."
+    },
+    {
+      "type": "cta",
+      "text": "Model how heavy 20% graphic coverage and 28 lb brochure paper change your 3-year ink tank vs. color laser spend in our TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does selecting Glossy Photo paper drain Cyan, Magenta, and Yellow ink so fast on black text?",
+      "a": "On hybrid ink tanks like the Epson ET-3850 and ET-4850 (Epson 502), the black bottle contains pigment ink while the CMY bottles contain dye ink. Pigment black cannot bond to glossy photo coatings, so choosing Glossy instructs the driver to disable the black nozzle and mix C+M+Y dye ink for all black text and shadows."
+    },
+    {
+      "q": "Can I use glossy photo paper with Epson 542 all-pigment EcoTank Pro printers?",
+      "a": "All-pigment Epson 542 ink is engineered for plain 20 lb/24 lb office paper and 28 lb matte presentation stock, where it delivers instant-dry highlighter and water resistance. On traditional swellable or microporous glossy photo sheets, pigment ink delivers lower gloss uniformity than dye ink."
+    },
+    {
+      "q": "How much cheaper is printing 20% color flyers on an EcoTank versus a color laser?",
+      "a": "At 20% heavy graphic coverage (3.40x ISO multiplier), an Epson 502 EcoTank prints for roughly 3.50 cents/page in ink plus T04D1 maintenance (5.70 cents on Epson 542 pigment), whereas an OEM Brother TN229XL color laser rises to 65.74 cents/page before paper."
+    },
+    {
+      "q": "Does thick 24 lb or 28 lb paper affect laser toner yield too?",
+      "a": "On laser printers, selecting Thick Paper or Cardstock slows fuser roller speed so toner melts cleanly onto heavier fibers. While it does not multiply toner mass the way glossy inkjet mode multiplies droplet passes, frequent heavy-stock feeding increases fuser and DR830/DR229CL drum wear."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/legal-size-85x14-toner-consumption-multiplier/",
+    "/page-yield-iso-standards-and-coverage-math/20lb-vs-24lb-paper-cost-per-page-impact/",
+    "/page-yield-iso-standards-and-coverage-math/toner-shake-myth-real-remaining-pages/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

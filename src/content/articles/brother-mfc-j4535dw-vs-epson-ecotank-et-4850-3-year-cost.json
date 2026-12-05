@@ -1,0 +1,257 @@
+{
+  "slug": "brother-mfc-j4535dw-vs-epson-ecotank-et-4850-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-j4535dw-vs-epson-ecotank-et-4850-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-j4535dw vs epson ecotank et-4850 cost per page",
+  "title": "Brother MFC-J4535DW vs. Epson EcoTank ET-4850: 3-Year Cost & Break-Even",
+  "seoTitle": "Brother MFC-J4535DW vs. Epson ET-4850: 3-Yr Cost ($960 vs $838 OEM)",
+  "metaDescription": "Brother MFC-J4535DW vs. Epson EcoTank ET-4850 3-yr TCO: 2.30¢ vs 1.28¢ OEM CPP breaks even at 19,450 pages, yet Brother wins w/ compat ink. Check TCO tool.",
+  "excerpt": "The $249 Brother MFC-J4535DW INKvestment Tank challenges the $449 Epson EcoTank ET-4850 by combining high-yield LC406XL all-pigment cartridges, dual paper trays, and 20/19 ppm speed. Our 36-month TCO audit reveals exactly when Epson's 1.28¢ all-in CPP catches up—and why compatible LC406XL ink flips the 3-year winner back to Brother.",
+  "quickAnswer": "At 1,000 pages/month (70% B&W, 30% color) on 20 lb duplex US Letter stock, the Epson EcoTank ET-4850 posts 0.57¢ blended OEM supply-plus-maintenance CPP (1.28¢ all-in) vs. 1.60¢ (2.30¢ all-in) on the Brother MFC-J4535DW—recouping its $200 hardware gap at 19,450 pages (Month 22 stepped) and saving $121.58 over 36 months ($837.95 vs. $959.53). However, Brother wins 3-year OEM TCO up to 500 pages/month ($604.27 vs. $611.49) and beats Epson at 1,000/month when running compatible LC406XL cartridges ($673.53 vs. $785.95).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angle photograph of a compact black dual-tray business inkjet printer beside high-yield front-loading ink cartridges on one side of a brushed steel office counter and a white refillable ink tank printer with ink bottles on the other, stacked US Letter and Legal contracts, crisp daylight, zero text, zero words, zero brand logos, zero watermarks",
+    "alt": "Dual-tray business inkjet printer with high-yield cartridges compared next to a refillable ink tank printer on an office counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dual-Tray INKvestment Cartridge Hybrid vs. Bottle Supertank"
+    },
+    {
+      "type": "p",
+      "text": "Unlike legacy $250 cartridge inkjets that bleed offices dry with 400-page starter packs, the **Brother MFC-J4535DW Dual-Tray INKvestment** (**$249** modeled upfront) bridges cartridge convenience and supertank economics. It ships with **2,500 black / 1,500 color inbox pages** and refills via high-capacity **LC406XL** cartridges (**6,000 black at $48.99 OEM**; **5,000 CMY set at $129.99 OEM**)—while giving teams **dual paper trays** (for simultaneous US Letter 8.5x11 and Legal 8.5x14 loading), **20 ppm mono / 19 ppm color** speeds, and a **2,000-page/month duty ceiling**."
+    },
+    {
+      "type": "p",
+      "text": "At **$449** modeled upfront (**$200 higher**), the **Epson EcoTank ET-4850** runs slower (**15 ppm mono / 8 ppm color**), tops out at **1,500 pages/month** on a single 250-sheet front cassette, and uses **dye CMY color inks** (`Epson 502`, paired with pigment black) rather than Brother's **all-pigment LC406XL** formulation. Yet Epson counters with massive **7,500/6,000 inbox bottles**, a **$12.99 user-replaceable T04D1 maintenance box**, and dirt-cheap **$18.99 / $44.99** bottle refills."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-J4535DW vs. Epson EcoTank ET-4850: Verified Specs & Supply Economics",
+      "headers": [
+        "Specification / Cost Line",
+        "Brother MFC-J4535DW (LC406XL)",
+        "Epson EcoTank ET-4850 (502)",
+        "Procurement Difference"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Price",
+          "$249.00",
+          "$449.00",
+          "Brother saves $200 Day 1"
+        ],
+        [
+          "Speed & Paper Handling",
+          "20/19 ppm · Dual Tray (Letter/Legal)",
+          "15/8 ppm · Single 250-Sheet Tray",
+          "Brother 2.38x faster in color"
+        ],
+        [
+          "Recommended Monthly Max",
+          "2,000 pages / month",
+          "1,500 pages / month",
+          "Brother built for heavier bursts"
+        ],
+        [
+          "Ink Chemistry",
+          "All-Pigment (BK + CMY)",
+          "Pigment BK / Dye CMY",
+          "Brother waterproof on plain bond"
+        ],
+        [
+          "Inbox Starter Yield (BK / CMY)",
+          "2,500 / 1,500 pages",
+          "7,500 / 6,000 pages",
+          "Epson 3x–4x larger starter reserve"
+        ],
+        [
+          "OEM Refill Yield & Cost",
+          "$48.99 (6k BK) / $129.99 (5k CMY)",
+          "$18.99 (7.5k BK) / $44.99 (6k CMY)",
+          "Raw OEM: 0.82¢/3.42¢ vs 0.31¢/1.06¢"
+        ],
+        [
+          "Compatible Refill Cost",
+          "$19.99 (6k BK) / $44.99 (5k CMY)",
+          "$9.99 (7.5k BK) / $19.99 (6k CMY)",
+          "Raw Compat: 0.33¢/1.23¢ vs 0.19¢/0.52¢"
+        ],
+        [
+          "Blended 70/30 CPP (OEM / Compat)",
+          "1.60¢ / 0.60¢ (2.30¢ / 1.31¢ All-In)",
+          "0.57¢ / 0.32¢ (1.28¢ / 1.03¢ All-In)",
+          "1.02¢/pg OEM spread (0.28¢ compat)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership & Break-Even Thresholds"
+    },
+    {
+      "type": "p",
+      "text": "Because Brother's OEM LC406XL supply CPP (**1.60¢ blended at 70/30**) is remarkably disciplined compared to typical cartridge inkjets (like the 4.98¢ HP 936e), Epson's **$200 upfront premium** takes **19,450 pages** to break even linearly on OEM supplies—meaning **38.9 months at 500 pages/month** and **Month 22 stepped at 1,000 pages/month**. You can test any custom split in our [Break-Even Volume Solver](/printer-break-even-volume-calculator/)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Matrix: MFC-J4535DW vs. EcoTank ET-4850 (70% B&W / 30% Color, 5% ISO)",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "Supply Tier",
+        "Brother MFC-J4535DW 3-Yr TCO",
+        "Epson ET-4850 3-Yr TCO",
+        "3-Yr Net Winner & Break-Even"
+      ],
+      "rows": [
+        [
+          "100 / mo (70 / 30) — Idle",
+          "OEM",
+          "$323.45 (1 BK / 0 CMY)",
+          "$564.10 (0 BK / 0 CMY)",
+          "Brother wins (-$240.65)"
+        ],
+        [
+          "500 / mo (350 / 150)",
+          "OEM",
+          "$604.27 (2 BK / 1 CMY)",
+          "$611.49 (1 BK / 0 CMY)",
+          "Brother wins (-$7.22 · BE 38.9 mo)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (All-In)",
+          "$959.53 (4 BK / 2 CMY)",
+          "$837.95 (3 BK / 1 CMY)",
+          "Epson saves $121.58 (19,450 pgs)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (Ex-Paper)",
+          "$704.94 ($455.94 ink)",
+          "$583.36 ($101.96 ink)",
+          "Epson saves $121.58 (Mo 22 stepped)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "Compatible",
+          "$673.53 ($169.94 ink)",
+          "$785.95 ($49.96 ink)",
+          "Brother wins (-$112.42 · BE 71.4 mo)"
+        ],
+        [
+          "1,500 / mo (1,050 / 450)",
+          "OEM",
+          "$1,314.80 (6 BK / 3 CMY)",
+          "$1,064.42 (5 BK / 2 CMY)",
+          "Epson saves $250.38 (Mo 15 stepped)"
+        ],
+        [
+          "2,000 / mo (1,400 / 600)",
+          "OEM",
+          "$1,800.05 (8 BK / 5 CMY)",
+          "$1,271.89 (6 BK / 3 CMY)",
+          "Epson saves $528.16 (Exceeds ET max)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the striking flip on **compatible consumables** at **1,000 pages/month**: third-party LC406XL 4-packs ($19.99 black / $44.99 CMY) pull Brother's blended supply CPP down to **0.60¢** (**1.31¢ all-in**), narrowing Epson's per-page edge to just **0.28¢/page**. At that thin margin, Epson needs **71,440 pages** (nearly six years) to pay back its $200 upfront premium—giving Brother a **$112.42 3-year win** (**$673.53 vs. $785.95**)."
+    },
+    {
+      "type": "h2",
+      "text": "The Under-120 Idle Purge Penalty and Pigmented Durability"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Sub-500/Mo & Legal Offices Gravitate to the MFC-J4535DW",
+      "text": "At **100 pages/month**, Epson's **$2.40/month ($86.40) idle tank purge overhead** stacks onto its $200 hardware gap, leaving Brother **$240.65 cheaper** over 36 months (**$323.45 vs. $564.10**). Add Brother's **dual Letter/Legal trays** and **all-pigment LC406XL ink** (which resists highlighter smear on contracts better than Epson 502 dye color), and the MFC-J4535DW excels for 2-to-6-person legal and administrative desks."
+    },
+    {
+      "type": "h2",
+      "text": "When Dense 10% Contracts and 20% Flyers Favor the EcoTank ET-4850"
+    },
+    {
+      "type": "p",
+      "text": "While Brother holds the line at 5% ISO coverage, scaling up to **10% dense documents (1.85x)** and **20% graphics flyers (3.40x)** cuts effective LC406XL color yields from 5,000 pages down to **2,703 and 1,471 pages**, accelerating Epson's crossover:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1,000/mo at 10% Dense Coverage + 24 lb Duplex Paper:** Brother needs 8 BK / 4 CMY sets (**$1,591.44** 3-yr TCO) vs. ET-4850 at 6 BK / 3 CMY (**$1,160.87**)—Epson saves **$430.57** and breaks even at **10,107 pages** (**Month 7** stepped).",
+        "**1,000/mo at 20% Heavy Graphics + 28 lb Simplex Presentation Stock:** Brother climbs to **$3,270.78** (14 BK / 8 CMY = **$1,725.78** ink) vs. ET-4850 at **$2,256.23**—Epson saves **$1,014.55** and pays back in **5,388 pages** (**Month 4** stepped).",
+        "**600/mo Color Flyers (200 B&W / 400 Color, 20% Coverage, 28 lb Simplex):** Brother totals **$2,522.46** (12.27¢ all-in) vs. ET-4850 at **$1,662.93** (6.25¢ all-in)—Epson saves **$859.53** (**3,324-page** break-even)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rights & 20 lb vs. 24 lb Duplex Paper",
+      "text": "Under the Magnuson-Moss Warranty Act, Brother cannot void your MFC-J4535DW warranty solely for installing compatible LC406XL cartridges unless it proves the cartridge caused damage—though offices should confirm compatible cartridges use all-pigment ink rather than dye substitutes. On either printer, stepping up from 20 lb bulk duplex stock ($254.59/36k pages) to 24 lb 98-bright duplex paper ($430.56/36k pages) prevents show-through on client handouts for $4.89/month."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Guide: Matching Volume and Paper Needs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select Brother MFC-J4535DW Under 600/Mo OEM or With Compatible LC406XL",
+          "text": "If your team prints 200 to 600 pages/month OEM, swaps between Letter and Legal trays daily, or approves compatible LC406XL ink at 1,000 pages/month, Brother wins on TCO and 20/19 ppm speed."
+        },
+        {
+          "name": "Select Epson ET-4850 Above 800/Mo OEM or Heavy Graphics",
+          "text": "Offices locked into genuine OEM supplies printing 800 to 1,500 pages/month—or heavy 10%–20% color charts—recoup Epson's $200 gap in 4 to 22 months and save $122 to $1,015 over 36 months."
+        },
+        {
+          "name": "Need Laser Speed Instead? Check Mono Laser Benchmarks",
+          "text": "Teams printing mostly monochrome text should benchmark both inkjets against 36 ppm monochrome lasers in our [Brother HL-L2460DW vs. HP LaserJet Pro 4001dw audit](/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-hp-laserjet-pro-4001dw-3-year-cost/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly B&W/color mix and compatible-supply preference in our Laser vs. Ink Tank 3-Year TCO Calculator to pinpoint your break-even month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many pages does the Epson EcoTank ET-4850 beat the Brother MFC-J4535DW?",
+      "a": "On genuine OEM supplies at a 70% B&W / 30% color mix (5% ISO), the ET-4850 breaks even against Brother's $200 lower upfront price at 19,450 pages (Month 22 stepped at 1,000 pages/month). Below 500 pages/month, Brother finishes 36 months cheaper ($604.27 vs. $611.49)."
+    },
+    {
+      "q": "Why does the Brother MFC-J4535DW beat the ET-4850 when using compatible ink?",
+      "a": "Compatible LC406XL cartridges ($19.99 black / $44.99 CMY) drop Brother's blended supply CPP to 0.60¢/page versus 0.32¢/page on compatible Epson 502 bottles. At a 0.28¢/page gap, Epson needs 71,440 pages to recover its $200 hardware premium—leaving Brother $112.42 ahead over 36,000 pages."
+    },
+    {
+      "q": "Does the Brother MFC-J4535DW use pigment or dye ink compared to the ET-4850?",
+      "a": "The MFC-J4535DW uses all-pigment LC406XL ink across black, cyan, magenta, and yellow, giving color text better water and highlighter resistance on plain 20 lb bond than the ET-4850's dye-based cyan, magenta, and yellow bottles."
+    },
+    {
+      "q": "Which model handles Legal (8.5x14) and Letter (8.5x11) workflows better?",
+      "a": "The Brother MFC-J4535DW features dual paper cassettes plus a bypass feed and faster 20/19 ppm print speeds, letting law and real estate desks keep US Letter and Legal stock loaded simultaneously without swapping trays."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-lc406xl-4pack",
+    "brother-mfc-j6955dw-11x17",
+    "hammermill-20lb-copy-10ream-case",
+    "epson-ecotank-et-4850",
+    "epson-ecotank-et-3850"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-epson-ecotank-et-m1170-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-hp-laserjet-pro-4001dw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-canon-maxify-gx4020-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

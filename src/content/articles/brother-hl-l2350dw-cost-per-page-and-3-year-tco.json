@@ -1,0 +1,170 @@
+{
+  "slug": "brother-hl-l2350dw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-hl-l2350dw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother hl-l2350dw cost per page 3 year tco",
+  "title": "Brother HL-L2350DW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother HL-L2350DW Cost Per Page & 3-Yr TCO Audit (TN760)",
+  "metaDescription": "Brother HL-L2350DW legacy 3-year TCO audit: 3.83c OEM TN760 vs 1.67c compatible CPP, DR730 12k drum cost, and upgrade math. Try the TCO calculator.",
+  "excerpt": "A 36-month TCO audit of the legacy Brother HL-L2350DW Compact Mono Laser comparing TN760 OEM vs. compatible toner and DR730 12,000-page drum amortization. Helps US small offices decide whether to keep running existing TN760 fleets or migrate to newer TN830XL/DR830 hardware.",
+  "quickAnswer": "Using our standardized benchmark ($149 hardware, $84.99 Genuine TN760 3,000-page toner, and $119.99 DR730 12,000-page drum), the Brother HL-L2350DW runs 3.83 cents per page OEM or 1.67 cents per page with $19.99 compatible TN760 toner. Over 36 months at 1,000 pages/month, 3-year TCO totals $1,528.85 OEM ($1,783.44 with 20 lb duplex paper) or $748.85 compatible ($1,003.44 with paper)—nearly identical to the newer HL-L2460DW.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-three-quarter photograph of a compact matte black monochrome duplex laser printer on a US home-office or small-business desk beside an open cardboard box of compatible toner cartridges and a stack of printed US Letter invoices, warm desk lamp and soft window light, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Legacy compact monochrome duplex laser printer on a small-office desk next to toner supplies and printed Letter pages"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother HL-L2350DW Legacy Fleet Overview"
+    },
+    {
+      "type": "p",
+      "text": "Millions of US small businesses still run the **Brother HL-L2350DW** as a workhorse desktop monochrome duplex printer, or pick up remaining stock at **$149.00** upfront. Rated at **32 ppm** with automatic two-sided printing and a **2,000-page** recommended monthly ceiling, it bridges the previous **TN760 / DR730** supply generation and Brother's newer **TN830XL / DR830** lineup."
+    },
+    {
+      "type": "p",
+      "text": "The critical procurement question for office managers is twofold: how much does an existing HL-L2350DW cost over the next 36 months, and does upgrading early to a newer $159 HL-L2460DW save enough in consumables to justify replacing working hardware? Running the exact ISO yield and drum amortization math settles that question immediately."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why the 12,000-Page DR730 Drum Offsets Cheaper TN760 Toner",
+      "text": "Genuine TN760 toner ($84.99 / 3,000 pages = **$0.02833/page**) is $4 cheaper per cartridge than newer TN830XL ($88.99 = $0.02966/page). However, the HL-L2350DW's **DR730 drum** lasts only **12,000 pages** ($119.99 = **$0.01000/page**) vs. 15,000 pages on the DR830 ($0.00833/page)—making blended OEM CPP **3.83 cents** vs. **3.80 cents**."
+    },
+    {
+      "type": "h2",
+      "text": "TN760 & DR730 Cost Per Page Math (OEM vs. Compatible)"
+    },
+    {
+      "type": "p",
+      "text": "Like most entry-to-mid mono lasers, the HL-L2350DW ships with a **700-page starter cartridge** at 5% ISO/IEC 19752 coverage. Moving to Genuine **TN760** high-yield toner (**$84.99** for **3,000 pages**) plus **$0.01000/page** DR730 drum wear locks OEM supply CPP at **$0.0383 per page**. Moving to mature third-party chipped **TN760 compatible cartridges** (**$19.99** for **3,000 pages**, or **$0.00666/page** in toner) drops blended supply-plus-drum CPP to **$0.0167 per page**—matching newer TN830XL compatible fleets."
+    },
+    {
+      "type": "p",
+      "text": "Enabling default automatic duplexing (`0.52` paper factor) on **20 lb bulk Letter copy paper** ($0.0136/sheet simplex) adds **$0.00707 per page**, producing all-in costs of **$0.0454/page OEM** or **$0.0237/page compatible**. Using **24 lb 98-bright duplex laser stock** ($0.0230/sheet) adds **$0.01196 per page** duplexed for client-facing agreements."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership at 250, 1,000, and 2,500 Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "The table below models 36-month cash outlays across **250**, **1,000**, and **2,500 pages/month** (note that 2,500 pages/month exceeds the HL-L2350DW's 2,000-page recommended maximum and is shown strictly to benchmark overload wear against the HL-L2460DW)."
+    },
+    {
+      "type": "table",
+      "caption": "Brother HL-L2350DW 3-Year TCO Audit (5% ISO Coverage, $149 Hardware, 700-Page Inbox)",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Supply Mode",
+        "TN760 Carts Needed",
+        "Blended Supply CPP",
+        "Year 1 Total (No Paper)",
+        "3-Year Drum Cost",
+        "3-Year TCO (No Paper)",
+        "3-Year TCO (+20 lb Duplex Paper)"
+      ],
+      "rows": [
+        ["250 / mo (9,000)", "Genuine OEM", "3", "$0.0383", "$263.99", "$89.99", "$493.96", "$557.61"],
+        ["250 / mo (9,000)", "Compatible", "3", "$0.0167", "$198.99", "$89.99", "$298.96", "$362.61"],
+        ["1,000 / mo (36,000)", "Genuine OEM", "12", "$0.0383", "$608.95", "$359.97", "$1,528.85", "$1,783.44"],
+        ["1,000 / mo (36,000)", "Compatible", "12", "$0.0167", "$348.95", "$359.97", "$748.85", "$1,003.44"],
+        ["2,500 / mo (90,000)*", "Genuine OEM", "30", "$0.0383", "$1,298.88", "$899.93", "$3,598.62", "$4,235.10"],
+        ["2,500 / mo (90,000)*", "Compatible", "30", "$0.0167", "$648.88", "$899.93", "$1,648.63", "$2,285.11"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Over 90,000 pages (exceeding the 2,000-page monthly spec), DR730 drum amortization climbs to **$899.93** (7.5 drum lifetimes) compared with **$749.94** on the 15,000-page DR830—a **$149.99** hidden drum penalty at high volume. At **1,000 pages/month**, compatible TN760 cartridges save **$780.00** over OEM (**$748.85** vs. **$1,528.85** before paper)."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Stress Test & Upgrade Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "When your office prints dense **10% legal contracts** or **20% graphics/tables**, TN760 yield contracts identically to TN830XL—while the **DR730** drum continues eroding at $0.0100/page per physical sheet."
+    },
+    {
+      "type": "table",
+      "caption": "HL-L2350DW Coverage Sensitivity at 1,000 Pages/Month (36,000 Pages, No Paper)",
+      "headers": [
+        "Coverage Level",
+        "Effective TN760 Yield",
+        "3-Yr Carts Needed",
+        "OEM CPP (Incl. Drum)",
+        "OEM 3-Yr TCO",
+        "Compat CPP (Incl. Drum)",
+        "Compat 3-Yr TCO"
+      ],
+      "rows": [
+        ["5% ISO Standard (1.0x)", "3,000.0 pages", "12", "$0.0383", "$1,528.85", "$0.0167", "$748.85"],
+        ["10% Dense Text (1.85x)", "1,621.6 pages", "22", "$0.0624", "$2,378.75", "$0.0223", "$948.75"],
+        ["20% Heavy Forms (3.4x)", "882.4 pages", "41", "$0.1063", "$3,993.56", "$0.0327", "$1,328.56"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Should you replace a working HL-L2350DW with a **$159** Brother HL-L2460DW ($0.0380/page OEM)? **No—do not retire a healthy unit early.** Buying a new HL-L2460DW saves just **0.03 cents ($0.00033)** per page OEM, requiring **30,016 pages** (Month 30 at 1,000/month) just to recover a $10 upfront gap—and **over 480,000 pages** to pay back a full $159 replacement purchase. Wait until the HL-L2350DW's fuser or pickup rollers wear out, then standardize new desks on the HL-L2460DW."
+    },
+    {
+      "type": "p",
+      "text": "For offices buying net-new hardware above 1,500 pages/month, evaluate higher-duty engines like the [Canon imageCLASS LBP246dw](/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp246dw-cost-per-page-and-3-year-tco/) ($279, $0.0225/page OEM, 42 ppm) or [Canon imageCLASS MF455dw](/cost-per-page-and-tco-benchmarks/canon-imageclass-mf455dw-cost-per-page-and-3-year-tco/) ($399, $0.0215/page OEM). If your team only prints occasional color charts alongside mono invoices, compare against the [Brother HL-L3280CDw color laser audit](/cost-per-page-and-tco-benchmarks/brother-hl-l3280cdw-cost-per-page-and-3-year-tco/)."
+    },
+    {
+      "type": "h2",
+      "text": "Extending Legacy HL-L2350DW Life Without Overpaying"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Buy 2-packs of chipped compatible TN760 toner**: Mature third-party TN760 2-packs drive toner down near $0.0067/page, making legacy units among the cheapest office printers on compatible supplies.",
+        "**Skip the standard 1,200-page TN730 cartridge**: Always order 3,000-page TN760 yields regardless of OEM or compatible preference.",
+        "**Reset the DR730 drum counter only after inspecting print quality**: If pages remain crisp at 12,000 impressions, inspect for grey streaks before discarding a functional drum—though budget $119.99 per 12,000 pages for true accounting.",
+        "**Enforce 20 lb duplex defaults**: Cuts paper cost to $0.00707/page and extends fuser life by avoiding thick envelope or cardstock jamming."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your remaining HL-L2350DW fleet volume and TN760 supply prices into our 3-Year TCO Calculator to model keep-vs-upgrade break-even dates."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should our office replace working HL-L2350DW printers with the newer HL-L2460DW?",
+      "a": "No. On OEM supplies, the HL-L2350DW ($0.0383/page) and HL-L2460DW ($0.0380/page) differ by just 0.03 cents per page, and on compatible toner both average 1.67 cents per page. Keep running healthy HL-L2350DW units until mechanical wear forces retirement, then buy HL-L2460DW or HL-L5210DW for new desks."
+    },
+    {
+      "q": "Why does the DR730 drum cost more per page than the DR830 drum?",
+      "a": "The DR730 ($119.99) is rated for 12,000 pages, which equals 1.00 cent ($0.0100) per page. The newer DR830 ($124.99) extends drum life to 15,000 pages, reducing drum amortization to 0.83 cents ($0.00833) per page."
+    },
+    {
+      "q": "Does TN760 compatible toner work after Brother firmware updates on the HL-L2350DW?",
+      "a": "Yes, when purchasing chipped compatible TN760 cartridges. Under the US Magnuson-Moss Warranty Act, third-party cartridges cannot void your hardware warranty, and mature TN760 chips are widely tested across legacy HL-L2350DW firmware."
+    },
+    {
+      "q": "What is the real monthly maximum for the Brother HL-L2350DW?",
+      "a": "Brother recommends up to 2,000 pages per month. Pushing 2,500+ pages monthly accelerates paper-pick roller fatigue and consumes DR730 drums roughly every five months."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn760-compatible-2pk",
+    "brother-tn760-oem",
+    "brother-dr730-drum-unit",
+    "brother-hl-l2460dw-mono-laser",
+    "brother-tn830xl-compatible-2pk",
+    "brother-dr830-drum-unit"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp246dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-mf455dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l3280cdw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "font-choice-century-gothic-ecofont-toner-savings",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/font-choice-century-gothic-ecofont-toner-savings/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "printer font toner ink savings math",
+  "title": "Do Ink-Saving Fonts Actually Lower Small-Office CPP?",
+  "seoTitle": "Century Gothic vs. Ecofont vs. Calibri: Toner Savings Math",
+  "metaDescription": "Can Century Gothic or Ecofont cut TN830XL toner bills by 20%–31%? Compare real 5% vs 10% coverage CPP, duplex paper costs, and run our 3-year TCO calculator.",
+  "excerpt": "Test whether switching your small office from Arial to Century Gothic, Calibri, Garamond, or Ecofont actually cuts 3-year laser toner and ink spend. Discover the hidden page-expansion trap where wider glyphs inflate DR830 drum and paper costs faster than they save toner.",
+  "quickAnswer": "Century Gothic and perforated Ecofont cut toner mass per character by 20% to 30% compared to Arial 11 pt, trimming 5%-coverage Brother TN830XL toner from 2.97¢ to roughly 2.15¢ per page. However, unscaled Century Gothic widens line spacing by 15% to 25%, adding extra pages that trigger DR830 drum wear (0.83¢/page) and duplex paper cost (0.71¢–1.20¢/page) and can erase 100% of the savings unless you drop font size to 9.5–10 pt or switch to Calibri or Garamond.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Overhead 45-degree studio photograph of four crisp US Letter 8.5x11 printed contract pages laid across a matte gray small-office conference table showing distinct typography density alongside a black high-yield laser toner cartridge, a green highlighter, and a neat ream of 24 lb duplex laser paper, natural window lighting, high detail, photorealistic, zero text, no legible words, no brand logos, no watermarks.",
+    "alt": "Four printed US Letter pages comparing typeface density beside a laser toner cartridge and 24 lb paper ream"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Viral Font Claim vs. ISO/IEC 19752 Coverage Math"
+    },
+    {
+      "type": "p",
+      "text": "Every few years, a procurement memo makes the rounds claiming a small office can slash its printing budget by 30% overnight simply by replacing **Arial** or **Times New Roman** with **Century Gothic** or **Ecofont Vera Sans**. The premise sounds logical: **ISO/IEC 19752** monochrome laser yields and **ISO/IEC 24711** ink yields assume roughly **5% black area coverage** per US Letter 8.5 x 11 sheet. Thinner glyph strokes—or microscopic white holes punched inside letters—deposit less toner powder or liquid pigment per character."
+    },
+    {
+      "type": "p",
+      "text": "In real US small-office workflows, however, **toner is only one piece of all-in cost per page (CPP)**. On a workhorse **Brother HL-L2460DW** monochrome laser running genuine **TN830XL** cartridges (`$88.99` benchmark for `3,000` ISO pages = `2.97¢/page`), every printed side also consumes **DR830 drum life** (`$124.99` / `15,000` impressions = `0.83¢/page`) plus **paper** (`0.71¢/page` for 20 lb bulk copy duplex or `1.20¢/page` for **Hammermill 24 lb** duplex laser stock). Any font that reduces toner per character while stretching text onto extra pages shifts costs from toner into drum clicks and paper—often raising total spend."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Century Gothic Line-Wrap Trap",
+      "text": "Unscaled Century Gothic 11 pt is roughly 20% wider horizontally than Arial 11 pt or Calibri 11 pt. A 10-page contract in Arial frequently stretches to 12 pages in Century Gothic 11 pt—adding two extra DR830 drum impressions and an extra sheet of paper that completely wipe out the toner discount."
+    },
+    {
+      "type": "h2",
+      "text": "Head-to-Head Font Math: Arial vs. Calibri vs. Garamond vs. Century Gothic vs. Ecofont"
+    },
+    {
+      "type": "p",
+      "text": "To isolate real procurement savings, consider a 10-person US CPA or legal office printing **1,000 B&W pages/month (36,000 pages over 36 months)** of dense **10% contract/memo text** (`1.85x` ISO coverage multiplier baseline on Arial 11 pt) using duplex 20 lb copy paper on a **Brother HL-L2460DW** (`$159` hardware, `700`-page inbox starter, genuine **TN830XL** + **DR830**). Below is how font glyph stroke weight and horizontal width combine to change real document cost per 1,000-page monthly workload."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Cost Comparison by Font Choice on Brother HL-L2460DW (1,000-Page Arial Baseline, 10% Dense Text, 20 lb Duplex)",
+      "headers": [
+        "Font & Size Policy",
+        "Toner Draw vs. Arial",
+        "Page Count Multiplier",
+        "Effective Pages / 36 Mo",
+        "Supplies + Drum + Paper / 1k Base",
+        "3-Year All-In TCO"
+      ],
+      "rows": [
+        [
+          "**Arial 11 pt** (Baseline)",
+          "1.00x (5.49¢ toner)",
+          "1.00x (0% extra)",
+          "36,000 pages",
+          "5.49¢ + 0.83¢ + 0.71¢ = **7.03¢**",
+          "**$2,671.35**"
+        ],
+        [
+          "**Century Gothic 11 pt** (Unscaled)",
+          "0.73x (4.01¢ toner)",
+          "**1.20x (+20% pages)**",
+          "43,200 pages",
+          "4.81¢ + 1.00¢ + 0.85¢ = **6.66¢**",
+          "$2,554.00 (only -$117)"
+        ],
+        [
+          "**Century Gothic 9.5–10 pt** (Size-Matched)",
+          "0.73x (4.01¢ toner)",
+          "1.00x (0% extra)",
+          "36,000 pages",
+          "4.01¢ + 0.83¢ + 0.71¢ = **5.55¢**",
+          "**$2,140.00 (-$531)**"
+        ],
+        [
+          "**Calibri 11 pt** (Default Narrow)",
+          "0.86x (4.72¢ toner)",
+          "0.96x (-4% pages)",
+          "34,560 pages",
+          "4.53¢ + 0.80¢ + 0.68¢ = **6.01¢**",
+          "**$2,305.00 (-$366)**"
+        ],
+        [
+          "**Garamond 11 pt** (Compact Serif)",
+          "0.80x (4.39¢ toner)",
+          "**0.92x (-8% pages)**",
+          "33,120 pages",
+          "4.04¢ + 0.76¢ + 0.65¢ = **5.45¢**",
+          "**$2,104.00 (-$567)**"
+        ],
+        [
+          "**Ecofont Vera Sans 10.5 pt**",
+          "0.75x (4.12¢ toner)",
+          "1.02x (+2% pages)",
+          "36,720 pages",
+          "4.20¢ + 0.85¢ + 0.72¢ = **5.77¢**",
+          "**$2,219.00 (-$452)**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **Century Gothic 11 pt vs. 24 lb paper** tipping point. When an office prints client-facing legal binders on **Hammermill 24 lb duplex laser paper** ($0.0230/sheet = 1.20¢/page duplex), adding 20% extra pages in unscaled Century Gothic 11 pt pushes drum + paper cost up by 0.41¢ per baseline page—cutting net savings to near zero. By contrast, **Garamond 11 pt** and **size-matched Century Gothic 9.5–10 pt** simultaneously trim toner draw **and** prevent page inflation, saving **$531 to $567** over three years on a single 1,000-page/month OEM laser."
+    },
+    {
+      "type": "h2",
+      "text": "Why Font Choice Barely Matters on Pigment Ink Tanks"
+    },
+    {
+      "type": "p",
+      "text": "Switch the hardware from an OEM laser to an **Epson EcoTank Pro ET-5150** running genuine **Epson 542** all-pigment black bottles (`$29.99` for `7,500` ISO pages = `0.40¢/page` at 5%, or `0.74¢/page` at 10% dense text), and font-driven ink savings collapse to rounding errors. Cutting `0.74¢/page` ink by 25% saves just `0.18¢/page`—roughly **$65 over three full years** at 1,000 pages/month. On an EcoTank or MegaTank, **reducing page count via tighter margins or Garamond/Calibri pagination** saves **4x more money in paper and T04D1 maintenance** than perforated fonts ever save in liquid ink."
+    },
+    {
+      "type": "h2",
+      "text": "Legibility, OCR Scanning & Legal Filing Constraints"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Perforated Fonts Hurt Low-DPI Scans:** Ecofont punches tiny circular voids inside strokes that vanish cleanly at 1,200 dpi laser output, yet look jagged on 300 dpi multifunction inkjets or when client forms are re-scanned through an ADF at 200 dpi for OCR indexing.",
+        "**Court & Regulatory Font Rules:** Federal appellate briefs, state real estate disclosures, and IRS attachments frequently specify 12-point proportional serif (such as Times New Roman, Georgia, or Garamond) or specific line spacing—making Century Gothic 9.5 pt non-compliant for formal filings.",
+        "**Compatible Toner Eliminates Most Font Friction:** Under the US Magnuson-Moss Warranty Act, offices can legally run third-party TN830XL-equivalent toner (`1.67¢/page` supplies including DR830 drum vs. `3.80¢` OEM), cutting 1,000-page/month laser bills far more than font micro-optimization."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Office Font Policy That Actually Cuts CPP"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Standardize Internal Word & Google Docs Templates on Calibri 10.5 pt or Garamond 11 pt",
+          "text": "Skip unscaled Century Gothic 11 pt; Calibri 10.5 pt and Garamond 11 pt maintain compact horizontal line lengths while dropping toner density 14% to 20% below Arial or Times New Roman."
+        },
+        {
+          "name": "Pair Font Discipline With 0.75-Inch Margins and Auto-Duplex",
+          "text": "Trimming default 1.0-inch Word margins to 0.75 inches cuts page count by another 10% to 14%, compounding both DR830 drum longevity and 20 lb/24 lb duplex paper savings."
+        },
+        {
+          "name": "Keep Client Contracts on 24 lb Duplex Paper With Standard Fonts",
+          "text": "Reserve crisp non-perforated typefaces on Hammermill 24 lb 98-bright paper for signed agreements, and apply Toner Save or compact fonts exclusively to internal review packets."
+        },
+        {
+          "name": "Benchmark Font & Coverage Multipliers in Our Calculator",
+          "text": "Plug your monthly monochrome volume and coverage tier into our [Cost Per Page Calculator](/printer-cost-per-page-calculator/) and review related yield trade-offs in our [ISO Page Yield Hub](/page-yield-iso-standards-and-coverage-math/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model how switching from 10% dense fonts to lighter coverage changes your 3-year Brother or Epson TCO in our calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Century Gothic really save 30% on printer ink and toner?",
+      "a": "Per character, yes—Century Gothic uses roughly 25% to 30% less toner or ink than Arial at the same point size. However, its wider letter spacing stretches documents onto 15% to 25% more pages unless you reduce the font size to 9.5 or 10 pt, which otherwise erases savings through extra paper and drum wear."
+    },
+    {
+      "q": "Which font saves the most total money on a Brother laser printer?",
+      "a": "Garamond 11 pt or Calibri 10.5 pt typically delivers the highest net 3-year savings on Brother TN830XL/DR830 lasers. Both use significantly less toner than Arial while keeping line lengths compact—cutting toner, drum impressions, and duplex paper consumption at the same time."
+    },
+    {
+      "q": "Does font choice affect Brother DR830 or DR229CL drum unit lifespan?",
+      "a": "Indirectly, yes—but only through page count. Drum units like the 15,000-page DR830 and 30,000-page DR229CL wear per printed impression regardless of whether a page has 3% or 8% text coverage. If a wide font adds 20% more pages to your monthly volume, it wears out your drum 20% faster."
+    },
+    {
+      "q": "Is font optimization worth the effort if our office uses an Epson EcoTank Pro?",
+      "a": "Only for paper savings, not ink. With genuine Epson 542 black ink costing roughly 0.40¢ per 5% ISO page, cutting ink draw by 25% saves about $3 to $6 per 5,000 pages. Choosing a compact font that eliminates 10% of total sheets saves far more in 20 lb or 24 lb paper."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/canon-069-vs-069h-color-laser-cpp/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn730-vs-tn760-3-year-tco/",
+    "/page-yield-iso-standards-and-coverage-math/canon-070-vs-070h-toner-cpp-analysis/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

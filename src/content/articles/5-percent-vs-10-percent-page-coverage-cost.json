@@ -1,0 +1,194 @@
+{
+  "slug": "5-percent-vs-10-percent-page-coverage-cost",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/5-percent-vs-10-percent-page-coverage-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "5 percent vs 10 percent toner coverage cost",
+  "title": "5% vs. 10% Page Coverage: Why Contracts Double Your CPP",
+  "seoTitle": "5% vs. 10% Page Coverage Cost: Why Legal Contracts Double CPP",
+  "metaDescription": "10% dense legal & tax pages cut ISO yield 45.9% (1.85x), raising MFC-L3780CDW 3-yr TCO by $1,965 & HL-L2460DW by $712 at 800/mo. Check our CPP calculator.",
+  "excerpt": "See the exact math behind why 10% dense legal agreements, 1040 tax forms, and bordered spreadsheets cut ISO cartridge yields by 45.9% and nearly double per-page toner spending.",
+  "quickAnswer": "Stepping from 5% ISO benchmark memos (1.00x) to 10% dense legal contracts and tax returns (1.85x coverage multiplier) slashes effective cartridge yield by 45.9%—dropping a 3,000-page TN830XL to 1,622 pages. At 800 pages/month on 24 lb duplex laser paper, 10% coverage adds $711.92 over 3 years on an OEM Brother HL-L2460DW ($1,633.33 to $2,345.25) and $1,964.91 on a Brother MFC-L3780CDW ($3,455.73 to $5,420.64), versus just $134.97 on an Epson EcoTank Pro ET-5150.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Side-by-side overhead studio photograph comparing two US Letter 8.5x11 printed sheets on a law office desk—left sheet showing sparse 5% memo spacing, right sheet showing dense 10% multi-clause contract text and bordered financial tables—resting beside a high-yield laser toner cartridge and a 24 lb duplex laser paper ream, natural daylight, photorealistic, zero readable words, no logos, no watermarks.",
+    "alt": "Comparison of sparse 5% memo layout and dense 10% contract sheet beside toner cartridge and 24 lb laser paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Real Small-Office Documents Sit at 10%, Not 5%"
+    },
+    {
+      "type": "p",
+      "text": "Every cartridge box uses **5% ISO coverage** as its baseline, yet almost no revenue-generating US small office prints 5% pages outside of brief shipping packing slips. Law firms, CPA practices, mortgage brokerages, and medical billing teams produce **dense 10% text and table layouts** all day long: single-spaced Master Services Agreements, IRS 1040/K-1 tax packets, multi-column QuickBooks ledgers with gridlines, and **Legal `8.5 x 14`** closing exhibits."
+    },
+    {
+      "type": "p",
+      "text": "In our print-cost benchmark model, **10% dense text carries a `1.85x` consumable multiplier** rather than a naive `2.00x` because small fixed warm-up and margin overheads remain constant while toner/ink deposition nearly doubles. Dividing rated ISO yield by `1.85` reduces effective pages by **45.9%** (`1 / 1.85 = 0.541`): a `3,000`-page **Brother TN830XL** drops to **`1,622` dense pages**, and a `2,300`-page **TN229XL** color set drops to **`1,243` dense pages**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Toner Jumps 85% While Paper & Drum Stay Fixed",
+      "text": "Switching from 5% to 10% coverage multiplies *only* toner or ink usage by `1.85x`. Your **24 lb duplex laser paper (`$11.50/ream` = `1.20¢/page`)**, **Brother DR830 drum (`0.83¢/page`)**, and **DR229CL drum (`0.63¢/page`)** still count physical impressions—which is why upgrading from low-yield OEM cartridges to high-capacity `HP 148X`, `Canon 070H`, or pigment ink tanks insulates dense-document offices."
+    },
+    {
+      "type": "h2",
+      "text": "800 Pages/Month Benchmark: 5% vs. 10% Coverage on 24 lb Duplex Paper"
+    },
+    {
+      "type": "p",
+      "text": "Client-facing contracts and tax packets look flimsy on thin 20 lb copy paper when printed double-sided, so the table below models **800 pages/month** (`28,800` total impressions over 36 months) on **24 lb 98-bright duplex laser paper** (`$0.0230/sheet` × `0.52` duplex factor = **`1.20¢/page`**, or `$344.45` over 3 years). Mono lasers model `800` B&W/mo; color devices model `500` B&W + `300` Color/mo using Genuine OEM supplies."
+    },
+    {
+      "type": "table",
+      "caption": "5% ISO vs. 10% Dense Coverage 3-Year TCO at 800 Pages/Month (28,800 Pages, 24 lb Duplex Paper, OEM)",
+      "headers": [
+        "Printer & Supply Model (Split)",
+        "5% ISO All-In CPP",
+        "5% ISO 3-Yr TCO",
+        "10% Dense All-In CPP",
+        "10% Dense 3-Yr TCO",
+        "3-Yr Coverage Penalty"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L2460DW** (800 B&W, `TN830XL`)",
+          "5.00¢/pg",
+          "$1,633.33",
+          "7.52¢/pg",
+          "**$2,345.25**",
+          "+$711.92"
+        ],
+        [
+          "**HP LaserJet Pro 4001dw** (800 B&W, `148X`)",
+          "3.46¢/pg",
+          "$1,278.42",
+          "5.38¢/pg",
+          "**$1,923.39**",
+          "+$644.97"
+        ],
+        [
+          "**Canon imageCLASS MF465dw** (800 B&W, `070H`)",
+          "3.45¢/pg",
+          "$1,483.42",
+          "5.37¢/pg",
+          "**$1,943.40**",
+          "+$459.98"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (500/300, `TN229XL`)",
+          "11.20¢/pg",
+          "$3,455.73",
+          "19.16¢/pg",
+          "**$5,420.64**",
+          "+$1,964.91"
+        ],
+        [
+          "**HP Color LaserJet 4301fdw** (500/300, `210X`)",
+          "8.17¢/pg",
+          "$2,828.40",
+          "14.09¢/pg",
+          "**$4,538.36**",
+          "+$1,709.96"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (500/300, `542`)",
+          "2.15¢/pg",
+          "$1,129.33",
+          "2.89¢/pg",
+          "**$1,264.30**",
+          "+$134.97"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The $1,965 Color Laser Shock vs. $135 Tank Stability"
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the rightmost column in the benchmark above. Stepping from 5% to 10% dense output adds **$1,964.91** to an OEM **Brother MFC-L3780CDW** budget (`$5,420.64` 3-year total) and **$1,709.96** to an **HP Color LaserJet Pro MFP 4301fdw** (`$4,538.36`) because color toner cartridges cost `$359.99–$679.99` per CMY set every time coverage doubles. Meanwhile, on the all-pigment **Epson EcoTank Pro ET-5150**, the exact same jump from 5% to 10% coverage adds only **$134.97 over 36 months (`$3.75/month`)**—keeping 3-year TCO at **`$1,264.30`**."
+    },
+    {
+      "type": "p",
+      "text": "Even within monochrome-only fleets, 10% dense legal work reshuffles the winner. At 5% memos, the `$159` **HL-L2460DW** trails the `$289` **HP 4001dw** by `$354.91`; at 10% dense contracts, the gap widens to **`$421.86`** (`$2,345.25` vs. `$1,923.39`), and the `$449` **Canon MF465dw** (`$1,943.40`) beats the `$159` Brother by `$401.85` because its `3,100`-page starter and `10,200`-page `070H` toner absorb high coverage far better."
+    },
+    {
+      "type": "h2",
+      "text": "4 Hidden Triggers That Push 5% Templates Past 10%"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Spreadsheet Cell Shading & Borders:** Adding a 15% gray header bar and vertical gridlines across an 80-row financial schedule pushes toner mass well past 10% even when numbers are sparse.",
+        "**Legal 8.5 x 14 Size Paper:** Printing on `8.5 x 14` Legal paper increases sheet surface area by **27.3%** over `8.5 x 11` Letter (`119` sq in vs. `93.5` sq in), compounding a 10% dense clause layout toward `2.3x` consumption per sheet.",
+        "**Scanned Document Re-Prints:** Printing scans saved from older copiers often transfers faint gray background noise (`2%–4%` blanket haze) across every square inch of the page.",
+        "**Heavy Display Fonts:** Switching body copy from 10.5 pt Calibri or Garamond to 12 pt bold sans-serif or Courier increases black pixel density by 18%–30%."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut 10% Coverage Costs Without Replacing Hardware"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Strip gray background fills from internal Excel templates",
+          "text": "Replace solid-gray table row zebra striping with thin `0.5 pt` horizontal rules on internal accounting printouts, trimming toner consumption by 15%–25% immediately."
+        },
+        {
+          "name": "Enforce Grayscale default queues on color MFPs",
+          "text": "Lock the `MFC-L3780CDW` or `4301fdw` default driver to Monochrome so 10% dense black agreements never fire `$359.99–$679.99` CMY sets on blue hyperlinks."
+        },
+        {
+          "name": "Upgrade to XL/XXL or chipped compatible toner at 800+ pages/month",
+          "text": "Moving from OEM `TN830XL` (`$88.99`) to chipped compatible `TN830XL` (`$24.99`) cuts `HL-L2460DW` 10% dense supply CPP from `6.32¢` down to `2.37¢/page`."
+        },
+        {
+          "name": "Match 24 lb duplex stock to client packets only",
+          "text": "Keep **Hammermill 24 lb 98-bright paper** (`$11.50/ream`) in Tray 1 for signed contracts and **20 lb bulk copy cases** (`$6.80/ream`) in Tray 2 for internal 10% drafts."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Toggle between 5% ISO and 10% Dense Text in our 3-Year TCO Calculator to see exact dollar savings across Brother, HP, Canon, and Epson fleets."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if our office documents are closer to 5% or 10% coverage?",
+      "a": "Look at white space: a sparse memo or simple invoice with generous margins sits near 5%. Full-page legal agreements, 1040 tax returns, multi-column financial ledgers, and intake forms filled edge-to-edge average 10% coverage (1.85x the ISO rating)."
+    },
+    {
+      "q": "Does 10% page coverage cut Brother DR830 drum life in half too?",
+      "a": "No—drum wear depends on printed page sides (impressions), not toner density. A DR830 drum still delivers roughly 15,000 impressions ($0.0083/page) whether you print 5% memos or 10% contracts, though dirty recycled paper can shorten roller life slightly."
+    },
+    {
+      "q": "Why does 10% dense text hurt color lasers so much more than pigment ink tanks?",
+      "a": "At 10% coverage (1.85x), color laser toner cost jumps roughly 85% across expensive $359.99–$679.99 CMY sets—adding $1,710 to $1,965 over 3 years at 800 pages/month. On Epson 542 pigment bottles ($29.99 BK / $74.99 CMY), the same 1.85x jump adds only $134.97 over 36 months."
+    },
+    {
+      "q": "Is 24 lb paper required for double-sided 10% dense contracts?",
+      "a": "While 20 lb paper works for internal duplex printing, dense 10% bold text or signature blocks frequently show through the back of 20 lb sheets. Upgrading to 24 lb 98-bright duplex laser paper adds only 0.49 cents per duplex impression ($1.20¢ vs. 0.71¢) while keeping client packets crisp."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/epson-502-vs-542-dye-vs-pigment-yield-cost/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn229-vs-tn229xl-color-yield-math/",
+    "/page-yield-iso-standards-and-coverage-math/canon-069-vs-069h-color-laser-cpp/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

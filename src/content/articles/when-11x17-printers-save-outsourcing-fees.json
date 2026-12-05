@@ -1,0 +1,177 @@
+{
+  "slug": "when-11x17-printers-save-outsourcing-fees",
+  "pillar": "office-print-cost-reduction-strategies",
+  "path": "/office-print-cost-reduction-strategies/when-11x17-printers-save-outsourcing-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "11x17 office printer vs print shop break even",
+  "title": "In-House 11x17 Printing vs. Local Blueprint Shop Break-Even",
+  "seoTitle": "11x17 Office Printer vs. Print Shop Break-Even (3-Year TCO)",
+  "metaDescription": "11x17 office printer vs. print shop break-even: compare $2.50/sheet blueprint shop fees against $0.14/sheet in-house 3-year TCO. Run the TCO Calculator.",
+  "excerpt": "Paying a local print or blueprint shop $1.50 to $3.50 per 11x17 ledger sheet adds up fast for architecture, construction, and accounting teams. Calculate the exact monthly 11x17 page threshold where owning a wide-format office printer beats outsourcing.",
+  "quickAnswer": "Owning a $450 to $650 wide-format 11x17 ink tank or color laser printer breaks even against local print shop fees ($2.25/sheet average) at just 11 to 16 ledger pages per month over 36 months. At 60 outsourced 11x17 color sheets per month, bringing tabloid printing in-house cuts 3-year TCO from $4,860 down to roughly $1,085—saving $3,775 while eliminating courier trips.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small-office architecture and engineering desk with an 11x17 ledger sheet floor plan emerging from a wide-format multifunction office printer, natural daylight from side windows, clean modern workspace, medium wide shot, zero text or logos or watermarks",
+    "alt": "Wide-format 11x17 ledger floor plan printing from a small-office multifunction printer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Outsourcing 11x17 Ledger Prints"
+    },
+    {
+      "type": "p",
+      "text": "Small US architecture studios, electrical contractors, real estate brokerages, and CPA firms that print 11x17 (tabloid/ledger) spreadsheets, site plans, and Gantt charts often assume wide-format printers are too expensive for a 5-to-25-person office. Instead, they send PDFs to a local blueprint shop or retail copy center. On paper, paying $0.45 for a black-and-white 11x17 sheet or $2.25 for a color 11x17 sheet feels painless because it hits the credit card in $30 increments."
+    },
+    {
+      "type": "p",
+      "text": "The hidden leak is twofold: high per-sheet retail markups and unbilled staff errand time. Every quick trip to pick up 25 tabloid sheets for a client walkthrough consumes 30 minutes of project-manager labor ($20.00+ in loaded wages) plus mileage or a $15.00 rush courier fee. When you model a full 36-month horizon, even modest 11x17 volume turns outsourcing into one of the highest-CPP habits in a small office."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Break-Even Math: In-House 11x17 Printer vs. Print Shop"
+    },
+    {
+      "type": "p",
+      "text": "To find the exact break-even volume, compare a typical $550.00 wide-format 11x17 multifunction ink tank printer against a local print shop charging $2.25 per color 11x17 sheet (or $0.75 per B&W 11x17 sheet) plus one $15.00 pickup/delivery trip per month. An 11x17 sheet has twice the surface area of US Letter (8.5x11), so ink or toner consumption runs 2.0x the Letter CPP—roughly $0.055 per color 11x17 page at 20% heavy graphics coverage (3.4x ISO multiplier) plus $0.045 for 24 lb/28 lb ledger paper, totaling ~$0.10 per sheet in consumables (or ~$0.14/sheet including maintenance box amortization at $0.0009 per Letter equivalent)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO: In-House 11x17 Wide-Format Ink Tank vs. Local Print Shop (Color 11x17)",
+      "headers": [
+        "Monthly 11x17 Volume",
+        "36-Mo Total Sheets",
+        "Print Shop 3-Yr Cost ($2.25/sh + $15/mo trip)",
+        "In-House 11x17 3-Yr TCO ($550 HW + $0.14/sh)",
+        "3-Year Net Savings (In-House)"
+      ],
+      "rows": [
+        [
+          "10 sheets / mo",
+          "360 sheets",
+          "$1,350.00",
+          "$686.80 (incl. $2.40/mo idle purge)",
+          "+$663.20"
+        ],
+        [
+          "25 sheets / mo",
+          "900 sheets",
+          "$2,565.00",
+          "$762.40 (incl. $2.40/mo idle purge)",
+          "+$1,802.60"
+        ],
+        [
+          "60 sheets / mo",
+          "2,160 sheets",
+          "$5,400.00",
+          "$938.80 (incl. $2.40/mo idle purge)",
+          "+$4,461.20"
+        ],
+        [
+          "150 sheets / mo",
+          "5,400 sheets",
+          "$12,690.00",
+          "$1,306.00 (no idle purge penalty)",
+          "+$11,384.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Account for Low-Volume Ink Tank Idle Purges",
+      "text": "If you buy an 11x17 ink tank printer but print fewer than 120 pages per month across all paper sizes, expect roughly $2.40/month ($86.40 over 3 years) in automatic head-cleaning ink purges. Route your daily 8.5x11 Letter prints through the same machine—or choose a wide-format LED/laser if you only print 11x17 once a month."
+    },
+    {
+      "type": "h2",
+      "text": "When You Should Still Outsource to a Blueprint Shop"
+    },
+    {
+      "type": "p",
+      "text": "Bringing 11x17 in-house is a clear financial win for internal markups, field redlines, and 11x17 financial spreadsheets, but not every wide-format job belongs on an office printer. Outsourcing remains cheaper and cleaner in four specific scenarios:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Arch D (24x36) and Arch E (36x48) full-size permit sets: A $2,500+ roll plotter only breaks even if you print 40+ large sheets every month.",
+        "Full-bleed 11x17 marketing brochures on 80 lb gloss cover stock: Office ink tanks and mid-tier lasers cannot print borderless heavy gloss without curling or smearing.",
+        "Saddle-stitched 11x17 booklets exceeding 200 copies per run: Commercial digital presses beat office per-page finishing time.",
+        "Ultra-low volume under 5 sheets per month with zero 8.5x11 backup usage: Paying $135/year at a print shop beats letting an idle ink tank dry out."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Checklist Before Buying an In-House 11x17 Printer"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit 6 Months of Print Shop Invoices",
+          "text": "Separate 11x17 B&W, 11x17 color, and 24x36 plotter line items—do not lump architectural roll plots into your 11x17 ROI."
+        },
+        {
+          "name": "Verify Dual-Tray Support (8.5x11 + 11x17)",
+          "text": "Buy a unit with two dedicated 250-sheet trays so Tray 1 stays loaded with 20 lb Letter ($0.0136/sheet) and Tray 2 holds 11x17 stock without manual swapping."
+        },
+        {
+          "name": "Check 11x17 Auto-Duplex Capability",
+          "text": "If you print two-sided financial schedules or multi-page ledger packets, confirm the duplexer supports 11x17—some budget wide-format units only duplex 8.5x11."
+        },
+        {
+          "name": "Calculate Floor Footprint and Stand Load",
+          "text": "Wide-format 11x17 MFPs weigh 45–75 lbs and need deeper clearance; place the unit on a 100+ lb rated rolling printer stand with locking casters."
+        },
+        {
+          "name": "Standardize Digital Archiving for Redlines",
+          "text": "Once field markups return to the office, digitize 8.5x11 and Legal attachments on a 40 ppm duplex scanner like the Ricoh ScanSnap iX1600 rather than re-copying paper sets."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Laser vs. Ink Tank for 11x17 Small-Office Workflows"
+    },
+    {
+      "type": "p",
+      "text": "For 11x17 CAD line drawings, schedules, and color-coded project timelines, wide-format ink tank printers deliver the lowest consumable CPP—often $0.05 to $0.08 per color 11x17 sheet at 10%–20% coverage—compared to $0.22 to $0.35 per color 11x17 sheet on an 11x17 color laser. However, if your team prints fewer than 120 total pages a month and leaves the office closed for two-week stretches, a monochrome or color laser avoids nozzle-clog risk and idle purge waste ($2.40/month). Also verify whether your paper tray fits 24 lb 98-bright stock for double-sided ledger packets so dark fills do not bleed through."
+    },
+    {
+      "type": "cta",
+      "text": "Want to test your exact 11x17 and 8.5x11 print mix against local shop rates? Run your monthly B&W and color counts through our Break-Even Solver and 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many 11x17 pages per month justify buying an in-house wide-format printer?",
+      "a": "At typical US print shop rates of $2.00 to $2.50 per color 11x17 sheet (plus staff pickup time), an in-house $550 wide-format ink tank printer breaks even at just 11 to 16 sheets per month over a 36-month horizon."
+    },
+    {
+      "q": "How much does an 11x17 page cost to print in-house compared to 8.5x11 Letter?",
+      "a": "Because 11x17 ledger paper has exactly twice the area of 8.5x11 Letter, ink or toner usage doubles at the same coverage percentage. Expect roughly $0.05 to $0.14 per 11x17 sheet in consumables on an ink tank, or $0.22 to $0.35 on a color laser."
+    },
+    {
+      "q": "Do wide-format ink tank printers waste ink if we only print 11x17 once a week?",
+      "a": "Yes, if total monthly volume across all paper sizes stays below 120 pages, automatic printhead maintenance purges add roughly $2.40 per month ($86.40 over 3 years) plus $0.0009 per page in maintenance box wear. Print your daily 8.5x11 Letter pages on the same device to keep nozzles clear."
+    },
+    {
+      "q": "Can a standard 20 lb paper case be used for 11x17 client plans?",
+      "a": "Standard 20 lb paper ($0.0136/sheet in Letter, ~$0.027/sheet in 11x17) works for internal markups and wide spreadsheets, but 24 lb 98-bright laser/inkjet stock is better for double-sided client plans or 20% coverage charts to prevent curl and ink show-through."
+    }
+  ],
+  "amazonProductIds": [
+    "printer-stand-rolling-cabinet",
+    "scansnap-ix1600-duplex-scanner",
+    "hammermill-20lb-copy-10ream-case"
+  ],
+  "related": [
+    "/office-print-cost-reduction-strategies/",
+    "/office-print-cost-reduction-strategies/choosing-ethernet-over-wifi-reduces-reprints/",
+    "/office-print-cost-reduction-strategies/separating-high-volume-drafts-from-proposals/",
+    "/office-print-cost-reduction-strategies/color-coding-folders-without-full-page-color/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

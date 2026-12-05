@@ -1,0 +1,270 @@
+{
+  "slug": "brother-hl-l3280cdw-vs-epson-ecotank-et-3850-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-hl-l3280cdw-vs-epson-ecotank-et-3850-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother hl-l3280cdw vs epson ecotank et-3850 cost per page",
+  "title": "Brother HL-L3280CDW vs. Epson EcoTank ET-3850: 3-Year Cost",
+  "seoTitle": "Brother HL-L3280CDW vs Epson EcoTank ET-3850: 3-Yr Cost",
+  "metaDescription": "Brother HL-L3280CDW vs Epson EcoTank ET-3850 3-year cost: 8.75¢ vs 1.24¢ CPP, 1,065-page break-even, and <120/mo purge math. Open TCO calculator.",
+  "excerpt": "See how the $299 Brother HL-L3280CDW compact color laser stacks up against the $379 Epson EcoTank ET-3850 ADF supertank over 36 months in US small offices. This breakdown covers exact 1,065-page OEM break-even math, compatible supply curves, dye vs. toner durability, and the under-120 pages/month idle purge trap.",
+  "quickAnswer": "At 1,000 pages per month (75% B&W, 25% color, 5% ISO coverage) on 20 lb duplex paper, the Epson EcoTank ET-3850 ($379 modeled upfront) costs 1.24¢ all-in per page and $767.95 over 3 years on OEM Epson 502 bottles—saving $2,398.50 over the Brother HL-L3280CDW ($299 modeled upfront, 8.75¢ all-in CPP, $3,166.45 TCO) and breaking even at just 1,065 pages (Month 2). However, below 120 pages/month or for 27 ppm intermittent bursts, Brother wins on both 3-year cash ($442.60 vs. $488.36 at 80/mo) and zero printhead clogging.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angled view of a compact white single-function color laser printer beside a white ink tank all-in-one printer with automatic document feeder on a clean birch small-office table, four translucent cyan magenta yellow black ink bottles next to a sealed toner box, US Letter charts, crisp natural daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Compact color laser printer beside an ink tank all-in-one printer with refill bottles on a US office desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Laser Speed vs. Supertank Yield: Upfront and Workflow Trade-Offs"
+    },
+    {
+      "type": "p",
+      "text": "Small-office buyers comparing the **Brother HL-L3280CDW** ($299 modeled upfront) and the **Epson EcoTank ET-3850** ($379 modeled upfront) are not just choosing between toner and liquid ink—they are choosing between two completely different office workflows. Brother's HL-L3280CDW is a **print-only 27 ppm duplex color laser** built for teams that want fast bursts up to **2,500 pages/month** and already have a separate scanner."
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-3850** charges **$80 more** upfront to deliver a full **multifunction chassis** (30-sheet automatic document feeder, flatbed scanner, 250-sheet front cassette, and wired Ethernet) alongside **7,500 black / 6,000 color inbox ink bottles**. The trade-off is raw speed and monthly endurance: the ET-3850 prints at **15 ppm monochrome and 8 ppm color**, with a **1,200-page** recommended monthly ceiling—under half the Brother's 2,500-page duty comfort."
+    },
+    {
+      "type": "table",
+      "caption": "Hardware, Inbox Starter, and ISO/IEC 19798 & 24711 Supply Benchmark",
+      "headers": [
+        "Specification / Cost Driver",
+        "Brother HL-L3280CDW",
+        "Epson EcoTank ET-3850",
+        "Procurement Impact"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Hardware",
+          "$299.00 (Print-Only)",
+          "$379.00 (MFP + 30-Sheet ADF)",
+          "Brother saves $80.00 upfront"
+        ],
+        [
+          "Print Speed (B&W / Color) & Max",
+          "27 / 27 ppm (2,500/mo max)",
+          "15 / 8 ppm (1,200/mo max)",
+          "Brother prints color 3.4x faster"
+        ],
+        [
+          "Inbox Starter Yield (BK / CMY)",
+          "1,000 / 1,000 pages",
+          "7,500 / 6,000 pages",
+          "Epson bundles 6x–7.5x inbox ink"
+        ],
+        [
+          "Supply Code (BK / CMY Yield)",
+          "TN229XL (3,000 / 2,300)",
+          "Epson 502 (7,500 / 6,000)",
+          "Epson CMY lasts 2.6x longer"
+        ],
+        [
+          "OEM Refill Benchmark (BK / CMY)",
+          "$104.99 / $359.99",
+          "$18.99 / $44.99",
+          "OEM color set is 8.0x cheaper"
+        ],
+        [
+          "Compatible Benchmark (BK / CMY)",
+          "$32.99 / $89.99",
+          "$9.99 / $19.99",
+          "Compat color is 4.5x cheaper"
+        ],
+        [
+          "Drum / Maintenance Overhead",
+          "DR229CL ($189.99 / 30k = 0.63¢/pg)",
+          "T04D1 Box ($0.0009/pg modeled)",
+          "User-swappable maintenance on both"
+        ],
+        [
+          "Blended All-In CPP (75/25 + 20 lb Duplex)",
+          "**8.75¢ OEM / 3.42¢ Compat**",
+          "**1.24¢ OEM / 1.01¢ Compat**",
+          "Epson saves 7.51¢ OEM / 2.41¢ Compat"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Page Math: TN229XL + DR229CL vs. Epson 502 + T04D1"
+    },
+    {
+      "type": "p",
+      "text": "Because Brother separates its **DR229CL 4-color drum unit** ($189.99 benchmark / 30,000 pages = 0.63¢/page) from **TN229XL** toner, genuine Brother printing costs **4.13¢ per monochrome page** and **19.78¢ per color page**. Blended across a 75% B&W / 25% color office mix with 20 lb bulk duplex paper (**0.71¢/page**), the HL-L3280CDW runs **8.75¢ all-in** (8.05¢ supply+drum)."
+    },
+    {
+      "type": "p",
+      "text": "On the **Epson EcoTank ET-3850**, genuine **Epson 502** pigment black ($18.99 / 7,500 pages) and dye CMY bottles ($44.99 / 6,000 pages) combine with a standardized **0.09¢/page** allowance for the user-replaceable **T04D1 maintenance box** ($12.99 / 25,000 pages hardware rating). That produces **0.53¢/page** blended supply-plus-maintenance cost, or **1.24¢ all-in** with 20 lb duplex paper—an **85.8% reduction** in running cost per page on OEM consumables. Review the full standalone specs in our [Brother HL-L3280CDW TCO audit](/cost-per-page-and-tco-benchmarks/brother-hl-l3280cdw-cost-per-page-and-3-year-tco/) and [Epson EcoTank ET-3850 TCO audit](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-3850-cost-per-page-and-3-year-tco/)."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO and Break-Even Volume (500 to 2,000 Pages/Month)"
+    },
+    {
+      "type": "p",
+      "text": "Even though the EcoTank ET-3850 starts $80 higher, its **7.51¢/page OEM savings** pays back that premium in just **1,065 cumulative pages**—or **Month 3** of actual discrete cash flow at 500 pages/month. Because Epson's inbox 6,000-page color bottles cover **4,500 color pages** at 500/month, an office running 500 mixed pages/month buys **zero replacement color bottles** across the entire 36-month window."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Matrix: Brother HL-L3280CDW vs. Epson EcoTank ET-3850 (75/25 Mix, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume (3-Yr Total)",
+        "Supply Mode",
+        "Brother 3-Yr TCO",
+        "Epson ET-3850 3-Yr TCO",
+        "Epson 3-Yr Net Savings",
+        "Cash-Flow Crossover"
+      ],
+      "rows": [
+        [
+          "500 / mo (18,000 pgs)",
+          "OEM Genuine",
+          "$1,785.22 (5 BK / 2 CMY)",
+          "**$541.49** (1 BK / 0 CMY)",
+          "$1,243.73",
+          "Month 3 (1,065 linear pgs)"
+        ],
+        [
+          "1,000 / mo (36,000 pgs)",
+          "OEM Genuine",
+          "$3,166.45 (9 BK / 4 CMY)",
+          "**$767.95** (3 BK / 1 CMY)",
+          "$2,398.50",
+          "Month 2"
+        ],
+        [
+          "2,000 / mo (72,000 pgs)*",
+          "OEM Genuine",
+          "$6,033.90 (18 BK / 8 CMY)",
+          "**$1,175.89** (7 BK / 2 CMY)",
+          "$4,858.01",
+          "Month 1"
+        ],
+        [
+          "500 / mo (18,000 pgs)",
+          "Compatible + Chip",
+          "$885.22",
+          "**$532.49**",
+          "$352.73",
+          "Month 9 (3,327 linear pgs)"
+        ],
+        [
+          "1,000 / mo (36,000 pgs)",
+          "Compatible + Chip",
+          "$1,438.45",
+          "**$715.95**",
+          "$722.50",
+          "Month 5"
+        ],
+        [
+          "2,000 / mo (72,000 pgs)*",
+          "Compatible + Chip",
+          "$2,577.90",
+          "**$1,062.89**",
+          "$1,515.01",
+          "Month 3"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note on 2,000 pages/month: while the ET-3850 saves **$4,858.01** on paper math over 36 months, 2,000 pages/month exceeds Epson's **1,200-page** recommended monthly ceiling—high-volume teams should step up to an all-pigment commercial tank like the MAXIFY GX5020 or EcoTank Pro ET-5850. Even if you run third-party compatible **TN229XL** toner on the Brother (3.42¢ all-in), the ET-3850 still breaks even at **3,327 pages** and saves **$722.50** over 3 years at 1,000 pages/month."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Under-120 Pages/Month Idle Purge Trap",
+      "text": "Liquid ink tanks lose money when they sit unused. Below **120 total pages/month**, our benchmark applies a **$2.40/month ($86.40 over 3 years)** idle head-cleaning purge penalty to the ET-3850. At **80 pages/month** (60 B&W / 20 color), 36-month TCO climbs to **$488.36** on the Epson versus **$442.60** on the Brother HL-L3280CDW—making the dry-toner Brother **$45.76 cheaper** with zero risk of clogged nozzles."
+    },
+    {
+      "type": "h2",
+      "text": "20% Heavy Color Graphics, Dye vs. Toner, and Paper Choice"
+    },
+    {
+      "type": "p",
+      "text": "Print coverage and media durability separate occasional office use from heavy marketing production. Because **Epson 502** uses pigment black alongside **dye-based** cyan, magenta, and yellow inks, plain-paper color graphics can smear under wet hands or yellow highlighters, whereas dry laser toner fuses cleanly into fibers."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**20% Heavy Graphics Stress Test (600/mo: 200 B&W / 400 Color on 28 lb Simplex Stock):** At 3.40x coverage, Brother's CMY yield plunges to 676 pages, driving 36-month OEM spend to **$9,613.10** (51.61¢ all-in). The ET-3850 drops to **$1,592.93** (6.25¢ all-in)—saving **$8,020.17** and breaking even at just **177 pages** (Month 1).",
+        "**10% Dense Text & 24 lb Duplex Contracts (1,000/mo, 75/25):** On 24 lb 98-bright duplex stock (1.20¢/page) at 1.85x coverage, Brother totals **$5,262.31** (15.54¢ all-in) versus **$1,045.88** (2.10¢ all-in) on the Epson.",
+        "**WT229CL & DR229CL Spares vs. Epson T04D1 Box:** Both machines let office staff swap maintenance items without technician dispatches, though Brother's DR229CL drum ($189.99) costs roughly 14.6x more than Epson's $12.99 T04D1 waste ink box."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Warranty Protection on Compatible Toner & Refill Ink",
+      "text": "Under the US Magnuson-Moss Warranty Improvement Act, running chipped compatible **TN229XL** cartridges or third-party **502** ink bottles cannot automatically void your printer warranty. Still, given genuine Epson 502 ink adds only **$52.00** over 36 months at 1,000 pages/month ($767.95 OEM vs. $715.95 compatible), most offices keep OEM bottles on the ET-3850 to protect printhead longevity."
+    },
+    {
+      "type": "h2",
+      "text": "Decision Rules for US Small-Office Procurement"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Buy Brother HL-L3280CDW Under 120 Pages/Month or for Highlighted Contracts",
+          "text": "Seasonal tax desks, field trailers, and legal teams printing fewer than 120 pages/month—or needing smudge-proof highlighter stability and 27 ppm speed—save **$45.76** at 80/mo and avoid dried ink heads."
+        },
+        {
+          "name": "Buy Epson EcoTank ET-3850 for 200 to 1,200 Color-Heavy Pages/Month",
+          "text": "Small 1-to-4 person offices printing regular color reports and needing a 30-sheet ADF scanner recoup the $80 hardware gap in **1,065 pages** and save **$1,243.73 to $2,398.50** over 3 years."
+        },
+        {
+          "name": "Print One Color Test Page Weekly on Any Supertank",
+          "text": "Keep ET-3850 nozzles hydrated by scheduling a tiny CMYK test strip every Friday so automatic head-cleaning cycles never drain your 502 ink bottles."
+        },
+        {
+          "name": "Compare Commercial Pigment Tanks Above 1,200 Pages/Month",
+          "text": "If your team regularly exceeds 1,200 pages/month, model a 24 ppm all-pigment supertank in our [Break-Even Volume Calculator](/printer-break-even-volume-calculator/) before overworking the ET-3850."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact monthly B&W and color page mix in our 3-Year TCO Calculator to verify your payback month between Brother laser and Epson EcoTank."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many pages does the Epson EcoTank ET-3850 break even against the Brother HL-L3280CDW?",
+      "a": "On genuine OEM supplies at a 75% B&W / 25% color mix (5% ISO coverage, 20 lb duplex paper), the ET-3850 breaks even against the Brother HL-L3280CDW in just 1,065 pages—crossing over in Month 3 at 500 pages/month and Month 2 at 1,000 pages/month. Even against chipped compatible TN229XL toner, the ET-3850 breaks even at 3,327 pages."
+    },
+    {
+      "q": "Why does the Brother HL-L3280CDW win below 120 pages per month?",
+      "a": "Ink tank printers run periodic nozzle-cleaning purges when left idle. Below 120 pages/month, our TCO benchmark adds $2.40/month ($86.40 over 3 years) in wasted purge ink to the ET-3850, lifting 3-year cost at 80 pages/month to $488.36 versus $442.60 on the dry-toner Brother HL-L3280CDW."
+    },
+    {
+      "q": "Does Epson 502 color ink smear compared to Brother HL-L3280CDW toner?",
+      "a": "Epson 502 uses pigment black ink (crisp and water-resistant for black text) paired with dye-based cyan, magenta, and yellow inks. Dye colors look vibrant on glossy flyer stock but can smear on plain 20 lb paper under moisture or highlighters, whereas Brother laser toner is heat-fused and immediately smudge-proof."
+    },
+    {
+      "q": "Is the Brother DR229CL drum included in per-page cost, and how long does it last?",
+      "a": "Yes. Unlike integrated-drum cartridges, the Brother HL-L3280CDW uses a separate DR229CL 4-color drum unit ($189.99 benchmark) rated for 30,000 pages, adding 0.63¢ per page to both OEM and compatible toner runs—and requiring a replacement around Month 30 at 1,000 pages/month."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l3280cdw-color-laser",
+    "brother-tn229xl-4pack-compat",
+    "brother-tn229xl-oem-set",
+    "brother-dr229cl-drum-kit",
+    "brother-wt229cl-waste-toner",
+    "brother-mfc-l3780cdw-color-laser"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf753cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf753cdw-vs-hp-color-laserjet-4301fdw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-maxify-gx7021-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

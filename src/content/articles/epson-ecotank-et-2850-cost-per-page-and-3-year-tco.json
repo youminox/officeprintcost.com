@@ -1,0 +1,274 @@
+{
+  "slug": "epson-ecotank-et-2850-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-2850-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-2850 cost per page 3 year tco",
+  "title": "Epson EcoTank ET-2850 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Epson EcoTank ET-2850 Cost Per Page & 3-Year TCO Benchmark",
+  "metaDescription": "Epson EcoTank ET-2850 3-year TCO audit: 0.25¢ mono / 1.00¢ color OEM CPP, 6,500-page inbox yield, and 36-month cash-flow tables. Model your office pages.",
+  "excerpt": "A 36-month Total Cost of Ownership audit of the Epson EcoTank ET-2850 using ISO/IEC 24711 yields, starter inbox bottle coverage, and 20 lb duplex paper math. See why its sub-cent ink math shines below 500 monthly pages while its non-replaceable waste pad caps heavy office scaling.",
+  "quickAnswer": "At a modeled $279 upfront hardware cost, the Epson EcoTank ET-2850 delivers raw Epson 502 OEM ink costs of 0.25¢ per black page and 1.00¢ per color page (0.57¢ blended supply-plus-maintenance CPP at a 70/30 B&W/color office mix, or 1.28¢ all-in with 20 lb duplex paper). Thanks to its 6,500-page black and 5,200-page color inbox bottles, an office printing 250 pages per month buys zero replacement ink for three full years ($287.10 ex-paper; $350.75 all-in), while a 1,000-page monthly workload lands at $413.36 ex-paper ($667.95 all-in) and breaks even against the cartridge-based Epson WorkForce Pro WF-4830 at 863 pages.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic eye-level photograph of a compact black supertank color inkjet all-in-one printer sitting on a light oak micro-office desk beside sealed cyan magenta yellow and black ink refill bottles and a neat ream of US Letter copy paper, soft morning window light, shallow depth of field, clean composition with no text, words, brand logos, or watermarks.",
+    "alt": "Compact black refillable ink tank printer on a small-office desk next to CMYK ink bottles and US Letter paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Epson EcoTank ET-2850 Hardware Baseline & Inbox Ink Economics"
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-2850** is positioned at the entry tier of Epson's supertank lineup, pairing a **$279 modeled upfront hardware benchmark** with automatic two-sided printing, multifunction copy/scan glass, and **Epson 502** keyed refill bottles. Unlike traditional cartridge inkjets that ship with depleted 300-to-350-page starter cartridges, the ET-2850 arrives with **6,500 ISO black pages** and **5,200 ISO color pages** in the box. For a solo practitioner, boutique insurance desk, or home-based CPA practice, that inbox allocation eliminates replacement ink purchases well into Year 2 or Year 3."
+    },
+    {
+      "type": "p",
+      "text": "Procurement buyers must separate the ET-2850's sensational per-page ink math from its mechanical throughput ceiling. Rated at **10 ppm monochrome and 5 ppm color**, equipped with a rear 100-sheet paper feed, and lacking an automatic document feeder (ADF), the chassis carries a **recommended monthly maximum of 800 pages**. It uses a **pigment black** formula paired with **dye-based cyan, magenta, and yellow** inks—sharp for invoices and memos, though color charts on plain 20 lb stock can smear if exposed to moisture or yellow highlighters."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Hardware Cost:** $279 upfront with automatic duplexing and wireless connectivity.",
+        "**Inbox Starter Yield:** 6,500 pages black / 5,200 pages color (ISO/IEC 24711).",
+        "**OEM Epson 502 Replacement Bottles:** $18.99 black (7,500 pages = 0.25¢/page) and $44.99 CMY 3-pack (6,000 pages = 0.75¢ color component, or 1.00¢ total per color page).",
+        "**Compatible 502 Replacement Bottles:** $9.99 black (7,500 pages = 0.13¢/page) and $19.99 CMY 3-pack (6,000 pages = 0.33¢ color component, or 0.47¢ total per color page).",
+        "**Waste Ink Architecture:** Uses an internal **Maint. Pad** ($0 itemized parts in hardware spec; $0.0009/page modeled in the site's 3-Year TCO Calculator) rather than a user-swappable T04D1 maintenance cartridge."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Office Volume Tiers"
+    },
+    {
+      "type": "p",
+      "text": "To model real procurement cash flow over 36 months, we evaluate a standard small-office **70% monochrome / 30% color mix** at **5% ISO coverage** on **20 lb bulk copy paper** ($6.80 per 500-sheet ream, or $0.0136/sheet) with automatic duplexing enabled (which applies our **0.52 duplex paper savings factor**, lowering sheet cost to **0.707¢ per printed page**). In line with our [3-Year TCO Calculator](/printer-cost-per-page-calculator/), ink tank models include a standardized **0.09¢/page ($0.0009)** maintenance allowance, discrete full-bottle replenishment after inbox ink runs dry, and a **$2.40/month ($86.40 over 36 months)** idle head-cleaning purge penalty whenever total output stays below 120 pages per month."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-2850: 36-Month TCO & Bottle Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Tier",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Bottles (BK / CMY)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "100 pages/mo (70/30)",
+          "OEM Epson 502",
+          "2.97¢",
+          "3.68¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$368.64",
+          "$394.10"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$287.10",
+          "$350.75"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$287.10",
+          "$350.75"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "3 BK / 1 CMY ($101.96)",
+          "$413.36",
+          "$667.95"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "3 BK / 1 CMY ($49.96)",
+          "$361.36",
+          "$615.95"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "8 BK / 4 CMY ($331.88)",
+          "$691.88",
+          "$1,328.36"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "8 BK / 4 CMY ($159.88)",
+          "$519.88",
+          "$1,156.36"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the counterintuitive cash-flow curve between 100 and 250 pages per month. At **250 pages/month** (9,000 total pages over 36 months: 6,300 black and 2,700 color), the ET-2850 finishes Year 3 entirely on its inbox bottles, keeping 3-year ex-paper spend at **$287.10** ($350.75 with $63.65 of 20 lb duplex paper). Drop down to **100 pages/month**, however, and infrequent nozzle firing triggers **$86.40 in idle purge ink waste**—pushing ex-paper 3-year TCO up to **$368.64** ($394.10 all-in), even though total paper consumption is 60% lower."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hidden Operational Trap: 800-Page Duty Ceiling & Non-Replaceable Waste Pad",
+      "text": "While the 2,500/mo row above looks remarkably cheap on paper ($691.88 ex-paper OEM), running 2,500 pages per month pushes the ET-2850 to 3.1x its 800-page recommended monthly maximum. Worse, unlike the ET-3850 and ET-4850, the ET-2850 lacks a user-swappable T04D1 maintenance box; once its internal waste ink pad saturates, service downtime or chassis replacement erases any upfront savings."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multiplier Stress Test: 5% ISO vs. 10% Dense Text vs. 20% Graphics"
+    },
+    {
+      "type": "p",
+      "text": "ISO/IEC 24711 bottle yields assume **5% page coverage**—roughly a short business letter or simple invoice. Real US small-office documents routinely hit **10% dense coverage** (1.85x multiplier for multi-column tax schedules, leases, and clinical forms) or **20% heavy graphics coverage** (3.4x multiplier for full-bleed property flyers, charts, and marketing handouts). Because the ET-2850's bottle refill prices are tiny, higher ink density scales gently in absolute dollars compared to toner or cartridge inkjets."
+    },
+    {
+      "type": "table",
+      "caption": "ET-2850 Coverage Sensitivity at 1,000 Pages/Month (700 B&W / 300 Color, OEM Epson 502)",
+      "headers": [
+        "Coverage Tier",
+        "Factor",
+        "Effective Mono CPP",
+        "Effective Color CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Bottles (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard",
+          "1.00x",
+          "0.25¢",
+          "1.00¢",
+          "0.57¢",
+          "3 BK / 1 CMY",
+          "$413.36 / $667.95"
+        ],
+        [
+          "10% Dense Text",
+          "1.85x",
+          "0.47¢",
+          "1.86¢",
+          "0.98¢",
+          "6 BK / 3 CMY",
+          "$560.31 / $814.90"
+        ],
+        [
+          "20% Heavy Graphics",
+          "3.40x",
+          "0.86¢",
+          "3.41¢",
+          "1.72¢",
+          "11 BK / 6 CMY",
+          "$790.23 / $1,044.82"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume vs. Cartridge Inkjets & Entry Color Lasers"
+    },
+    {
+      "type": "p",
+      "text": "Procurement managers weighing the $279 ET-2850 against cheaper-upfront cartridge printers or entry color lasers need exact crossover math rather than marketing claims. Against Epson's own cartridge-based **WorkForce Pro WF-4830** ($229 upfront, Epson 822XL cartridges at 6.36¢ blended OEM supply CPP), the ET-2850's **$50 upfront premium** saves **5.79¢ per page**, hitting **break-even at just 863 total pages** (3.5 months at 250 pages/month) on OEM supplies—or **1,935 pages** using third-party compatible supplies. Over 36 months at 1,000 pages/month, the ET-2850 saves **$1,704.31** in OEM hardware-and-supply spend ($413.36 vs. $2,117.67)."
+    },
+    {
+      "type": "p",
+      "text": "Compared against an entry single-sided color laser such as the **Brother HL-L3220CDW** ($249 upfront, TN229 supplies + DR229CL drum at 10.80¢ blended OEM supply CPP), the **$30 hardware gap** disappears after just **294 pages** on OEM consumables (1,208 pages on compatible toner). You give up laser print speed (10/5 ppm vs. 19 ppm) and toner water resistance on color graphics, so the ET-2850 only wins when color volume is light and budget priority favors rock-bottom ink cost."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Act & Third-Party Ink Bottles",
+      "text": "Under the federal Magnuson-Moss Warranty Act, a printer manufacturer cannot void your hardware warranty solely because you poured compatible third-party Epson 502 ink bottles—unless the manufacturer proves the third-party ink directly caused the printhead failure. That said, because OEM Epson 502 refills cost only $63.98 for a full 4-bottle set, compatible ink only saves $52 over three years at 1,000 pages/month, making OEM bottles an easy risk-free choice during the warranty period."
+    },
+    {
+      "type": "h2",
+      "text": "When to Upgrade to the ET-3850, ET-4850, or EcoTank Pro ET-5850"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stay on the ET-2850 if you print 150–450 pages/month",
+          "text": "Solo desks that print light color invoices, packing slips, and occasional handouts without multi-page scanning stay under the 800-page monthly cap and capture the lowest upfront supertank entry cost ($279)."
+        },
+        {
+          "name": "Step up to the ET-3850 ($379) for an ADF, 250-sheet tray & T04D1 box",
+          "text": "Spending $100 more upfront eliminates rear-feed paper refilling, lifts print speed to 15/8 ppm, adds a 30-sheet ADF and 7,500/6,000 inbox bottles, and gives you a user-replaceable T04D1 maintenance box rated for 25,000 pages."
+        },
+        {
+          "name": "Upgrade to the EcoTank Pro ET-5850 ($849) for 5–15 staff & pigment durability",
+          "text": "Teams printing 1,000–3,000 pages per month need 25/25 ppm PrecisionCore speed, 500-sheet dual trays, and all-pigment Epson 542 ink so color contracts and highlighted financial sheets never smudge."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paper Weight Optimization: 20 lb Bulk vs. 24 lb Duplex Laser Stock"
+    },
+    {
+      "type": "p",
+      "text": "At 0.57¢ per page in OEM ink and maintenance, paper is the single largest operating line item on the ET-2850. Using **20 lb bulk copy paper** ($0.0136/sheet, or **0.707¢/page** with automatic duplexing) accounts for **55% of your all-in CPP** (0.707¢ out of 1.275¢). Upgrading to **24 lb 98-bright laser/inkjet duplex stock** ($0.023/sheet, or **1.196¢/page** duplex) eliminates show-through on two-sided color handouts and reduces dye ink cockling, adding **$176.04** over 36 months at 1,000 pages/month—worth reserving for client-facing packets while keeping 20 lb cases for internal drafts."
+    },
+    {
+      "type": "cta",
+      "text": "Have a custom monthly black-and-color page split or denser coverage? Plug your exact office numbers into our 3-Year TCO Calculator to model ET-2850 vs. ET-3850 and color laser alternatives."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long do the starter inbox bottles in the Epson EcoTank ET-2850 actually last?",
+      "a": "The ET-2850 ships with 6,500 black and 5,200 color ISO pages—slightly below the full 7,500/6,000 replacement bottles, yet enough to cover 100% of a 250-page/month office's 36-month print volume (6,300 B&W and 2,700 color pages at a 70/30 mix) with zero replacement ink purchases. At 1,000 pages/month (25,200 B&W / 10,800 color over 3 years), you exhaust inbox black around Month 10 and inbox color around Month 18."
+    },
+    {
+      "q": "What happens to ET-2850 cost per page if our office prints fewer than 120 pages a month?",
+      "a": "Infrequent ink-tank printing triggers automatic printhead cleaning cycles to prevent clogged nozzles. In our TCO model, dropping below 120 total pages/month adds $2.40/month ($86.40 over 3 years) in wasted purge ink, raising effective blended supply CPP from 0.57¢ at 250 pages/month to 2.97¢ at 100 pages/month."
+    },
+    {
+      "q": "Can I replace the waste ink pad on the ET-2850 myself like on the ET-3850?",
+      "a": "No. The ET-2850 relies on a non-user-replaceable internal maintenance pad rather than a chipped, snap-in Epson T04D1 maintenance box. For micro-offices printing under 500 pages/month, the pad typically lasts past the 3-year horizon; offices printing 1,000+ pages/month should step up to the ET-3850 or ET-4850 so a full waste absorber does not sideline the printer."
+    },
+    {
+      "q": "Is 20 lb copy paper good enough for duplex color printing on the ET-2850?",
+      "a": "For internal invoices and 5% ISO memos, 20 lb bulk copy paper ($0.0136/sheet, or 0.707¢/page duplex) delivers the lowest all-in CPP of 1.28¢. However, because the ET-2850 uses dye-based CMY color inks, heavy color charts on 20 lb paper can ripple and show through on the reverse side—step up to 24 lb duplex paper (1.196¢/page duplex) for client brochures."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-3850",
+    "epson-ecotank-et-4850",
+    "epson-502-oem-bottles",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/canon-pixma-g4270-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-smart-tank-7602-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j4535dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

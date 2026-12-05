@@ -1,0 +1,195 @@
+{
+  "slug": "brother-mfc-j6555dw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-mfc-j6555dw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-j6555dw cost per page 3 year tco",
+  "title": "Brother MFC-J6555DW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother MFC-J6555DW Cost Per Page & 3-Year TCO (11x17 Budget)",
+  "metaDescription": "Brother MFC-J6555DW 11x17 3-year TCO audit: $329 upfront, 1.60¢ OEM LC406XL CPP, and blueprint coverage math vs ET-16600. Try the TCO calculator.",
+  "excerpt": "A 36-month CFO audit of the $329 Brother MFC-J6555DW 11x17 INKvestment MFP (28/28 ppm, LC406XL all-pigment cartridges, 3,000 black / 1,500 color inbox yield). Benchmarks wide-format Ledger economics against the HP OfficeJet Pro 9730e, Epson EcoTank ET-15000, and $999 EcoTank Pro ET-16600.",
+  "quickAnswer": "At $329 upfront with 3,000 black / 1,500 color inbox yields and LC406XL pigment cartridges, the 28 ppm 11x17 Brother MFC-J6555DW runs 0.82¢ monochrome and 3.42¢ color OEM—equal to 1.60¢ blended supply CPP at a 70/30 mix (2.30¢ all-in on 20 lb Letter duplex paper), or 0.60¢ compatible. Over 36 months, ex-paper TCO totals $784.94 ($1,039.53 all-in) at 1,000 pages/month and $1,598.84 ($2,235.32 all-in) at 2,500 pages/month—beating both the $369 HP OfficeJet Pro 9730e ($1,908.83) and, at 5% ISO density, the $999 Epson EcoTank Pro ET-16600 ($1,694.87).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle studio view of a compact wide-format 11x17 ledger color inkjet multifunction printer with an automatic document feeder and 250-sheet front tray on a US contractor jobsite office desk beside rolled CAD drawings, Ledger spreadsheets, and Letter forms, bright natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Wide-format 11x17 color INKvestment all-in-one printer beside construction drawings and ledger spreadsheets on an office desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother MFC-J6555DW: Budget 11x17 Speed at $329 Upfront"
+    },
+    {
+      "type": "p",
+      "text": "The **$329 Brother MFC-J6555DW** is the lowest-cost true **11x17 Ledger/Tabloid** all-in-one in US small-office procurement, delivering full **11x17 print, copy, duplex scan (50-sheet ADF), and fax** at **28 ppm monochrome and 28 ppm color**. Rated up to **2,500 pages/month**, it targets general contractors, engineering field trailers, and CPA practices that need tabloid spreadsheets and CAD redlines without paying $449 for the dual-tray MFC-J6955DW or $999 for the Epson EcoTank Pro ET-16600."
+    },
+    {
+      "type": "p",
+      "text": "Compared with Brother's Letter-only J4335DW/J4535DW, the J6555DW boosts inbox black ink from 2,500 to **3,000 pages** (while keeping **1,500 color inbox pages**), dropping black refill counts by one cartridge at 2,500 pages/month. Its main physical compromise versus the $449 J6955DW is paper capacity: a **single 250-sheet cassette** plus a **100-sheet multipurpose tray**, requiring manual swaps if you alternate constantly between Letter and 11x17 stock."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Upfront Price:** $329 ($120 below J6955DW; $670 below EcoTank Pro ET-16600).",
+        "**Inbox Starter Yield:** **3,000 black / 1,500 color** ISO/IEC 24711 pages.",
+        "**Print & Scan Specs:** 28/28 ppm, auto-duplex up to **11x17 Ledger**, 50-sheet duplex ADF, 250-sheet tray + 100-sheet MP tray, Ethernet + Wi-Fi + fax.",
+        "**Consumables:** **LC406XL** all-pigment black ($48.99 OEM / $19.99 compatible, 6,000 pages) and **LC406XL** CMY set ($129.99 OEM / $44.99 compatible, 5,000 pages); `$0.00` modeled maintenance box fee."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "LC406XL Cost Per Page & 11x17 Ledger Paper Economics"
+    },
+    {
+      "type": "p",
+      "text": "Using genuine **LC406XL cartridges** at 5% ISO Letter density, monochrome pages cost **0.82¢/page** (**0.33¢** compatible) and color pages cost **3.42¢/page** (**1.23¢** compatible), locking blended CPP at **1.60¢/page OEM** (**0.60¢ compatible**) on a 70/30 B&W/color mix. On standard **20 lb bulk Letter duplex paper** (**0.707¢/page**), all-in cost is **2.30¢/page OEM** (**1.31¢ compatible**)."
+    },
+    {
+      "type": "p",
+      "text": "Keep a sharp eye on paper sizing in tabloid offices: one **11x17 Ledger sheet** has twice the surface area of an **8.5x11 Letter sheet** (roughly double the paper cost per side and roughly double the ink draw when scaling diagrams across the full page). For clean cross-printer benchmarking, the baseline schedule below uses Letter-equivalent 20 lb duplex paper (`$254.59` per 36,000 pages) while highlighting Ex-Paper totals."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership: 100 to 2,500 Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "Modeled in our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) using discrete whole-cartridge restocking and `$0.00` idle purge surcharges (`cartridge-inkjet` architecture), here is the MFC-J6555DW's 36-month cost curve:"
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-J6555DW: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Letter Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Mode",
+        "Blended Supply CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "Year 1 Total (Ex-Paper)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        ["100 / mo (70/30)", "OEM LC406XL", "1.60¢", "2.30¢", "0 BK / 0 CMY ($0.00)", "$329.00", "$329.00", "$354.46"],
+        ["250 / mo (175/75)", "OEM LC406XL", "1.60¢", "2.30¢", "1 BK / 1 CMY ($178.98)", "$329.00", "$507.98", "$571.63"],
+        ["250 / mo (175/75)", "Compatible", "0.60¢", "1.31¢", "1 BK / 1 CMY ($64.98)", "$329.00", "$393.98", "$457.63"],
+        ["1,000 / mo (700/300)", "OEM LC406XL", "1.60¢", "2.30¢", "4 BK / 2 CMY ($455.94)", "$507.98", "$784.94", "$1,039.53"],
+        ["1,000 / mo (700/300)", "Compatible", "0.60¢", "1.31¢", "4 BK / 2 CMY ($169.94)", "$393.98", "$498.94", "$753.53"],
+        ["2,500 / mo (1,750/750)", "OEM LC406XL", "1.60¢", "2.30¢", "10 BK / 6 CMY ($1,269.84)", "$735.95", "$1,598.84", "$2,235.32"],
+        ["2,500 / mo (1,750/750)", "Compatible", "0.60¢", "1.31¢", "10 BK / 6 CMY ($469.84)", "$478.95", "$798.84", "$1,435.32"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Because the J6555DW is rated up to **2,500 pages/month**, all four volume tiers stay within Brother's recommended duty spec. At **1,000 pages/month**, chipped compatible LC406XL packs drop 3-year ex-paper spend from **$784.94** to **$498.94** (**$286.00** saved); at **2,500 pages/month**, compatible supplies save **$800.00** ($798.84 vs. $1,598.84)."
+    },
+    {
+      "type": "h2",
+      "text": "The Blueprint Coverage Flip: 5% Line Drawings vs. 20% Heavy Plans"
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month** OEM, stepping from 5% ISO to **10% dense specs (1.85x)** and **20% heavy color drawings (3.40x)** pushes J6555DW ex-paper 3-year TCO from **$784.94** (`$1,039.53` all-in, 4B/2C) to **$1,240.88** (`$1,495.47` all-in, 8B/4C) and **$2,054.78** (`$2,309.37` all-in, 14B/8C). More importantly, modeling **2,500 pages/month** exposes the exact crossover against the $999 [Epson EcoTank Pro ET-16600](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-16600-cost-per-page-and-3-year-tco/) and $369 HP OfficeJet Pro 9730e:"
+    },
+    {
+      "type": "table",
+      "caption": "2,500 Pages/Month Ex-Paper 3-Year TCO by Coverage: MFC-J6555DW vs. 11x17 Rivals (OEM)",
+      "headers": [
+        "Coverage Tier",
+        "Factor",
+        "MFC-J6555DW ($329)",
+        "EcoTank Pro ET-16600 ($999)",
+        "HP OfficeJet Pro 9730e ($369)",
+        "J6555DW vs. ET-16600 / OJ9730e"
+      ],
+      "rows": [
+        ["5% ISO Standard", "1.00x", "$1,598.84 (10B/6C)", "$1,694.87 (8B/5C)", "$4,158.58 (25B/17C)", "+$96.03 cheaper / +$2,559.74 cheaper"],
+        ["10% Dense Specs", "1.85x", "$2,559.71 (19B/10C)", "$2,129.77 (15B/8C)", "$7,258.23 (47B/30C)", "-$429.94 costlier / +$4,698.52 cheaper"],
+        ["20% Heavy Plans", "3.40x", "$4,562.45 (36B/19C)", "$3,044.57 (28B/15C)", "$13,107.58 (86B/56C)", "-$1,517.88 costlier / +$8,545.13 cheaper"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "91,578-Page Break-Even vs. ET-16600 at 5% ISO — Until Blueprint Density Climbs",
+      "text": "At standard 5% ISO coverage (CAD linework and financial tables), the $999 Epson ET-16600 needs 91,578 pages OEM to recover its $670 upfront gap—so the $329 MFC-J6555DW wins at 1,000/mo ($784.94 vs. $1,271.35) AND still wins by $96.03 at 2,500/mo! Only when offices print 2,500/mo of 10%–20% shaded blueprints does the ET-16600 pull ahead by $429.94 to $1,517.88."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Summary & Letter-Only Laser Offloading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. HP OfficeJet Pro 9730e ($369 upfront, 4.98¢ OEM CPP):** The J6555DW costs $40 less upfront AND runs 3.1x cheaper per page OEM, saving **$1,123.89** at 1,000/mo ($784.94 vs. $1,908.83 ex-paper) and **$2,559.74** at 2,500/mo.",
+        "**vs. Epson EcoTank ET-15000 ($599 upfront, 0.57¢ OEM CPP):** The ET-15000 needs **26,258 pages** OEM (**96,444** compatible) to recover its $270 upfront premium, finishing $51.58 ahead at 1,000/mo OEM ($733.36 vs. $784.94)—but lacks an 11x17 scanner, uses dye color ink, and prints 9 ppm color vs. Brother's 28 ppm.",
+        "**Offloading Letter-Only Text to Mono Lasers ([Brother HL-L5200DW](/cost-per-page-and-tco-benchmarks/brother-hl-l5200dw-cost-per-page-and-3-year-tco/), [HP LaserJet M209dw](/cost-per-page-and-tco-benchmarks/hp-laserjet-m209dw-cost-per-page-and-3-year-tco/), [HP LaserJet Pro M404dn](/cost-per-page-and-tco-benchmarks/hp-laserjet-pro-m404dn-cost-per-page-and-3-year-tco/)):** Because the J6555DW has only one 250-sheet main tray, busy estimators often leave 11x17 loaded in the J6555DW and route routine Letter invoices to an $888.96 HL-L5200DW or $1,178.96 M404dn mono laser."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty & Jobsite Pigment Durability",
+      "text": "All-pigment LC406XL prints withstand rain, damp jobsite clipboards, and highlighters without smearing—critical for field drawings. Under the Magnuson-Moss Warranty Act, third-party chipped LC406XL cartridges cannot void Brother's hardware warranty unless Brother proves ink damage, cutting 2,500/mo 3-year supplies from $1,269.84 down to $469.84."
+    },
+    {
+      "type": "h2",
+      "text": "Wide-Format Procurement Checklist for the MFC-J6555DW"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your 11x17 ink coverage before paying $999 for an ET-16600",
+          "text": "If your tabloid prints are mostly 5% CAD line drawings and spreadsheets under 2,500 pages/month, the $329 MFC-J6555DW saves $96 to $486 over 3 years."
+        },
+        {
+          "name": "Decide if a single 250-sheet tray slows down Letter/11x17 switching",
+          "text": "If your team prints both Letter contracts and 11x17 bids daily, spending $120 more for the dual-tray MFC-J6955DW ($449) eliminates constant drawer reloading."
+        },
+        {
+          "name": "Stock 24 lb stock for 11x17 jobsite packets",
+          "text": "Use 20 lb Letter cases ($254.59/36k) for office records and 24 lb 11x17 Ledger stock for field markups so double-sided pigment plots stay flat."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Comparing the $329 Brother MFC-J6555DW against the MFC-J6955DW, HP OfficeJet Pro 9730e, or EcoTank ET-16600? Run your exact monthly pages in the 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a construction office buy the $329 Brother MFC-J6555DW or the $999 Epson EcoTank Pro ET-16600?",
+      "a": "At 5% ISO line drawings and spreadsheets, the $329 MFC-J6555DW wins at both 1,000 pages/month ($784.94 vs. $1,271.35 ex-paper) and 2,500 pages/month ($1,598.84 vs. $1,694.87). Only heavy 10%–20% shaded blueprint workflows at 2,500 pages/month justify the ET-16600, where Epson saves $429.94 to $1,517.88 over 3 years."
+    },
+    {
+      "q": "How much cheaper is the MFC-J6555DW than the $369 HP OfficeJet Pro 9730e?",
+      "a": "The J6555DW saves $40 upfront and cuts blended OEM CPP from 4.98¢ down to 1.60¢—saving $1,123.89 over 36 months at 1,000 pages/month ($784.94 vs. $1,908.83 ex-paper) and $2,559.74 at 2,500 pages/month."
+    },
+    {
+      "q": "What is the main difference between the $329 MFC-J6555DW and $449 MFC-J6955DW?",
+      "a": "Both use identical LC406XL cartridges (1.60¢ OEM CPP) and 3,000/1,500 inbox yields. The $449 MFC-J6955DW adds a second 250-sheet paper tray (500 sheets total for simultaneous Letter + 11x17), single-pass duplex scanning, 30/30 ppm speed (vs. 28/28), and a 3,500/mo duty rating."
+    },
+    {
+      "q": "Does printing on 11x17 Ledger paper double our cost per page?",
+      "a": "Yes for paper—one 11x17 sheet equals two 8.5x11 Letter sheets—and proportionally for ink whenever designs scale across the larger sheet. Check Ex-Paper TCO figures first when comparing wide-format engines."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-lc406xl-4pack",
+    "brother-mfc-j6955dw-11x17",
+    "hammermill-20lb-copy-10ream-case",
+    "epson-ecotank-et-4850"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l5200dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-laserjet-m209dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-laserjet-pro-m404dn-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

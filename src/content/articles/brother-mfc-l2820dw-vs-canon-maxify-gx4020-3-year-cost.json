@@ -1,0 +1,175 @@
+{
+  "slug": "brother-mfc-l2820dw-vs-canon-maxify-gx4020-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-canon-maxify-gx4020-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l2820dw vs canon maxify gx4020 cost per page",
+  "title": "Brother MFC-L2820DW vs. Canon MAXIFY GX4020: 3-Year Cost & CPP",
+  "seoTitle": "Brother MFC-L2820DW vs. Canon MAXIFY GX4020: 3-Year Cost & CPP",
+  "metaDescription": "Brother MFC-L2820DW vs. Canon MAXIFY GX4020 3-year cost: 4.51c vs. 1.33c CPP, 3,149-page break-even, and 36 vs. 18 ppm math. Open our TCO Calculator.",
+  "excerpt": "A 36-month Total Cost of Ownership and break-even audit comparing the 36 ppm Brother MFC-L2820DW monochrome laser MFP against Canon's all-pigment MAXIFY GX4020 MegaTank. Evaluates TN830XL/DR830 laser economics, GI-26 ink bottle yields, idle purge penalties, and speed-versus-color tradeoffs for 2-to-5 person US offices.",
+  "quickAnswer": "At 1,000 B&W pages per month on 20 lb duplex US Letter paper (36,000 pages over 3 years), the Canon MAXIFY GX4020 costs $795.94 OEM ($715.94 compatible) versus $1,871.45 OEM ($1,103.45 compatible) on the Brother MFC-L2820DW, breaking even after 3,149 OEM pages (7,635 compatible). However, the Brother MFC-L2820DW wins below 120 pages/month ($393.45 vs. $464.10) because it avoids ink-tank nozzle purge waste and doubles Canon's print speed at 36 ppm.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic studio-lit US small-office workstation showing a compact black monochrome laser all-in-one printer next to a refillable pigment ink tank multifunction printer on a light oak credenza, neatly stacked US Letter legal contracts and a sealed ink bottle beside a toner box, natural side window light, crisp depth of field, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Compact monochrome laser all-in-one beside a pigment ink tank printer on a small office credenza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Hardware Architecture: 36 ppm Mono Laser vs. Pigment MegaTank"
+    },
+    {
+      "type": "p",
+      "text": "Small US offices shopping in the $249 to $349 bracket often weigh the **Brother MFC-L2820DW All-in-One Mono Laser** ($249 modeled retail) against the **Canon MAXIFY GX4020 Compact MegaTank** ($349 modeled retail). Although both fit on a compact reception counter and include auto-duplex printing, automatic document feeders, and analog fax, they solve opposite office bottlenecks. Check our full [Brother MFC-L2820DW TCO audit](/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/) for standalone laser benchmarks."
+    },
+    {
+      "type": "p",
+      "text": "The **Brother MFC-L2820DW** pushes **36 ppm** monochrome output with a **2,500-page** recommended monthly ceiling and zero wet ink channels, making it ideal for 2-to-5 person legal, medical, and accounting desks running uninterrupted B&W batches. The **Canon MAXIFY GX4020** slows down to **18 ppm black / 13 ppm color** (2,000-page monthly ceiling) and adds a flat rear feed for cardstock and envelopes, while unlocking full **all-pigment CMYK color** at supertank bottle economics."
+    },
+    {
+      "type": "h2",
+      "text": "Starter Yield, Cartridge Math, and Hidden Maintenance Parts"
+    },
+    {
+      "type": "p",
+      "text": "Upfront sticker price tells less than one-quarter of the 36-month story because starter yields diverge dramatically. Brother ships the MFC-L2820DW with a **700-page** inbox starter toner—barely three weeks of printing at 1,000 pages/month—before locking you into **TN830XL** cartridges ($88.99 OEM / $24.99 chipped compatible for **3,000 ISO/IEC 19752 pages**). You also must amortize the separate **$124.99 DR830 imaging drum** every 15,000 pages (**0.833¢/page**), bringing supply-only CPP to **3.80¢ OEM** or **1.67¢ compatible**."
+    },
+    {
+      "type": "p",
+      "text": "Canon flips that math out of the box. The MAXIFY GX4020 includes full-size **GI-26 pigment ink bottles** rated for **6,000 black pages** and **14,000 color pages** (ISO/IEC 24711). Replacement **GI-26 black bottles** cost **$31.99 OEM** ($15.99 compatible) for 6,000 pages, while the user-replaceable **MC-G03 maintenance box** ($14.99 / 25,000 pages) adds roughly **0.09¢/page** in our benchmark model—yielding **0.62¢ OEM** or **0.36¢ compatible** B&W supply CPP before paper."
+    },
+    {
+      "type": "table",
+      "caption": "Hardware Specs & Supply Economics: Brother MFC-L2820DW vs. Canon MAXIFY GX4020",
+      "headers": [
+        "Specification / Cost Driver",
+        "Brother MFC-L2820DW (Mono Laser)",
+        "Canon MAXIFY GX4020 (Pigment Tank)",
+        "Procurement Impact"
+      ],
+      "rows": [
+        ["Modeled Hardware Price", "$249.00", "$349.00", "Brother saves $100 upfront"],
+        ["Print Speed (Letter)", "36 ppm B&W (0 color)", "18 ppm B&W / 13 ppm Color", "Brother is 2x faster on B&W"],
+        ["Inbox Starter Yield", "700 B&W pages", "6,000 B&W / 14,000 Color", "Canon covers 6 mos @ 1k/mo"],
+        ["Primary Supply SKU", "TN830XL (3,000 pgs)", "Canon GI-26 (6k BK / 14k CMY)", "2x B&W yield per refill"],
+        ["Drum / Maint. Unit", "DR830 ($124.99 / 15,000 pgs)", "MC-G03 ($14.99 / 25,000 pgs)", "0.83¢ vs. 0.09¢/pg wear"],
+        ["B&W Supply CPP (OEM / Compat)", "3.80¢ / 1.67¢", "0.62¢ / 0.36¢", "Canon is 84% lower OEM"],
+        ["All-In B&W CPP (20 lb Duplex)", "4.51¢ / 2.37¢", "1.33¢ / 1.06¢", "Includes 0.71¢/pg paper"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Five Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Because the Brother MFC-L2820DW is strictly monochrome, the baseline table below models **100% B&W US Letter printing** at **5% ISO coverage** with automatic duplexing on **20 lb bulk copy case paper** ($0.0136/sheet, or **$0.007072/page** duplexed via our `0.52` duplex factor). We evaluate both Genuine OEM and Compatible supply paths from 100 to 2,000 pages/month."
+    },
+    {
+      "type": "table",
+      "caption": "3-Year (36-Month) TCO & Break-Even: 100% B&W, 5% ISO, 20 lb Duplex Paper",
+      "headers": [
+        "Monthly Volume (36-Mo Total)",
+        "Supply Tier",
+        "MFC-L2820DW 3-Yr TCO",
+        "MAXIFY GX4020 3-Yr TCO",
+        "3-Yr Net Winner & Savings",
+        "Cash Crossover Month"
+      ],
+      "rows": [
+        ["100 / mo (3,600 pgs)", "OEM", "$393.45 ($367.99 no paper)", "$464.10 ($438.64 no paper)", "Brother saves $70.65", "Never (Idle purge penalty)"],
+        ["100 / mo (3,600 pgs)", "Compatible", "$329.45 ($303.99 no paper)", "$464.10 ($438.64 no paper)", "Brother saves $134.65", "Never (Idle purge penalty)"],
+        ["250 / mo (9,000 pgs)", "OEM", "$654.61 ($590.96 no paper)", "$452.74 ($389.09 no paper)", "Canon saves $201.87", "Month 6 (3,149 pgs CPP)"],
+        ["250 / mo (9,000 pgs)", "Compatible", "$462.61 ($398.96 no paper)", "$436.74 ($373.09 no paper)", "Canon saves $25.87", "Month 27 (7,635 pgs CPP)"],
+        ["500 / mo (18,000 pgs)", "OEM", "$1,060.22 ($932.93 no paper)", "$556.48 ($429.18 no paper)", "Canon saves $503.74", "Month 3 (12 vs. 2 refills)"],
+        ["500 / mo (18,000 pgs)", "Compatible", "$676.22 ($548.93 no paper)", "$524.48 ($397.18 no paper)", "Canon saves $151.74", "Month 14"],
+        ["1,000 / mo (36,000 pgs)", "OEM", "$1,871.45 ($1,616.86 no paper)", "$795.94 ($541.35 no paper)", "Canon saves $1,075.51", "Month 2"],
+        ["1,000 / mo (36,000 pgs)", "Compatible", "$1,103.45 ($848.86 no paper)", "$715.94 ($461.35 no paper)", "Canon saves $387.51", "Month 7"],
+        ["2,000 / mo (72,000 pgs)", "OEM", "$3,493.90 ($2,984.71 no paper)", "$1,274.87 ($765.69 no paper)", "Canon saves $2,219.03", "Month 1"],
+        ["2,000 / mo (72,000 pgs)", "Compatible", "$1,957.90 ($1,448.71 no paper)", "$1,098.87 ($589.69 no paper)", "Canon saves $859.03", "Month 4"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The cash crossover math is striking. On OEM supplies, Canon recovers its **$100** upfront hardware premium in **3,149 theoretical pages**—and in practice crosses Brother's cumulative cash line as early as **Month 2** at 1,000 pages/month because Brother forces a second toner purchase immediately after its 700-page starter runs dry, whereas Canon's 6,000-page inbox bottle carries the office past Month 6. Even when running $24.99 chipped compatible **TN830XL** cartridges on the Brother, the MAXIFY GX4020 breaks even in **7,635 pages** (Month 7 at 1,000/mo) and saves **$387.51** over three years."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Under-120 Pages/Month Idle Nozzle Purge Trap",
+      "text": "Look closely at the 100 pages/month row: at low or intermittent volume, our benchmark adds **$2.40/month ($86.40 over 36 months)** in automatic printhead cleaning ink purges on ink tanks. That idle penalty pushes the MAXIFY GX4020's 3-year cost to **$464.10** while the dry-toner Brother MFC-L2820DW finishes at **$393.45 OEM ($329.45 compatible)** with zero risk of clogged nozzles after a two-week holiday shutdown."
+    },
+    {
+      "type": "h2",
+      "text": "10% Dense Contracts and Adding Occasional Color Output"
+    },
+    {
+      "type": "p",
+      "text": "Legal pleadings, IRS tax packets, and medical intake forms rarely sit at 5% ISO coverage; they routinely hit **10% page density** (**1.85x** consumable draw) on **24 lb duplex laser paper** ($0.0230/sheet, **$0.01196/page** duplexed). Under a 1,000 pages/month dense-contract stress test (36,000 pages), Brother's effective TN830XL yield shrinks from 3,000 to **1,622 pages**, demanding **22 toner cartridges** plus **$299.98** in DR830 drum amortization. All-in 3-year cost climbs to **$2,937.32 OEM (7.52¢/page)** or **$1,529.32 compatible (3.57¢/page)**."
+    },
+    {
+      "type": "p",
+      "text": "Under the exact same 10% dense workload, the Canon MAXIFY GX4020's GI-26 black yield drops to **3,243 pages** (11 bottles), keeping 3-year TCO at **$1,163.85 OEM (2.27¢/page)** or **$987.85 compatible (1.78¢/page)**—saving **$1,773.47 OEM** or **$541.47 compatible**. Meanwhile, if your office prints **750 B&W + 250 color pages/month** (which the Brother MFC-L2820DW physically cannot handle without outsourcing color), the GX4020 absorbs all 9,000 color pages on its **14,000-page inbox color bottles** for **$763.95 OEM (1.49¢ all-in)** or **$699.95 compatible**, requiring zero replacement color bottle purchases across 36 months."
+    },
+    {
+      "type": "h2",
+      "text": "Speed, Paper Handling, and Procurement Decision Rules"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Buy the Brother MFC-L2820DW for <120 Pages/Mo or 36 ppm Reception Bursts",
+          "text": "If your team prints intermittently under 120 pages/month or blasts 40-page B&W closing packets while clients wait at the front desk, 36 ppm dry laser toner beats 18 ppm wet pigment ink on uptime and turnaround."
+        },
+        {
+          "name": "Buy the Canon MAXIFY GX4020 for >=250 Pages/Mo or Any In-House Color",
+          "text": "Once volume crosses 250 pages/month—or the moment you need highlighter-safe **GI-26 pigment color** charts, forms, or flyers—Canon cuts 3-year OEM cost by **$201.87 to $2,219.03** and eliminates copy-shop color trips."
+        },
+        {
+          "name": "Factor Compatible Toner Legality Under Magnuson-Moss",
+          "text": "Under the US Magnuson-Moss Warranty Act, using third-party chipped **TN830XL** toner does not void Brother's hardware warranty unless the manufacturer proves the cartridge caused damage—cutting Brother's 1,000/mo 3-year bill by **$768.00**, though still trailing Canon's tank math."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your office's exact monthly B&W and color volume into our Laser vs. Ink Tank 3-Year TCO Calculator to pinpoint your crossover month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many pages does the Canon MAXIFY GX4020 break even against the Brother MFC-L2820DW?",
+      "a": "On Genuine OEM supplies at 5% ISO coverage with 20 lb duplex paper, the Canon MAXIFY GX4020 recoups its $100 upfront price difference in 3,149 pages (roughly Month 3 at 500 pages/month or Month 2 in cash flow at 1,000 pages/month). Against $24.99 compatible TN830XL laser cartridges, Canon breaks even at 7,635 pages."
+    },
+    {
+      "q": "Can the Canon MAXIFY GX4020 match laser text durability against highlighters?",
+      "a": "Yes. Unlike consumer dye-color EcoTank printers, the MAXIFY GX4020 uses all-pigment GI-26 black and CMY inks. Pigment particles bond near the paper surface and resist smearing under yellow highlighters and damp handling on both 20 lb copy paper and 24 lb laser stock."
+    },
+    {
+      "q": "Why does the Brother MFC-L2820DW still win for offices printing under 120 pages per month?",
+      "a": "Ink tank printers periodically fire automatic printhead cleaning purges when sitting idle, modeled at $2.40/month ($86.40 over 3 years) below 120 pages/month. Dry TN830XL laser toner never dries out during quiet weeks, leaving Brother $70.65 OEM ($134.65 compatible) cheaper over 36 months at 100 pages/month."
+    },
+    {
+      "q": "Does Brother's separate DR830 drum make the MFC-L2820DW more expensive than it looks?",
+      "a": "Yes—many buyers only divide $88.99 by 3,000 pages (2.97¢/page) and overlook the $124.99 DR830 drum rated for 15,000 pages. That drum adds 0.833¢ to every page ($299.98 over 36,000 pages), raising true OEM supply CPP to 3.80¢ before paper."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l2820dw-mono-mfp",
+    "canon-maxify-gx4020-megatank",
+    "brother-tn830xl-compatible-2pk",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l8360cdw-vs-canon-imageclass-lbp674cdw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l8905cdw-vs-canon-maxify-gx7021-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-canon-maxify-gx6021-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

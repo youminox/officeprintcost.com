@@ -1,0 +1,183 @@
+{
+  "slug": "epson-702xl-workforce-pro-wf-3720-ink",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/epson-702xl-workforce-pro-wf-3720-ink/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "epson 702xl ink cartridges 4 pack amazon",
+  "title": "Epson 702XL Ink 4-Pack for WorkForce Pro WF-3720 & WF-3730: TCO & Refill Guide",
+  "seoTitle": "Epson 702XL 4-Pack (WF-3720/3730): Real Yield & Upgrade TCO",
+  "metaDescription": "Epson 702XL ink 4-pack guide for WF-3720 and WF-3730 offices: ISO yield math, 10%/20% coverage CPP, and EcoTank 542/GI-26 break-even. Run the TCO calculator.",
+  "excerpt": "Offices operating Epson WorkForce Pro WF-3720 or WF-3730 printers rely on 702XL cartridges for crisp pigment output, but high replacement frequency inflates 36-month operating budgets. This guide breaks down 702XL cost per page by document density and shows when migrating to pigment ink bottles pays off.",
+  "quickAnswer": "An Epson 702XL high-yield 4-pack delivers 1,100 black and 950 color ISO pages—yielding a 5% coverage ink cost near 3.0 cents per black page and 10.5 cents per color page. For a US small office printing 600 pages monthly (21,600 pages over 3 years), cartridge expenses top $1,650, making an all-pigment EcoTank Pro (542 bottles) or Canon MAXIFY MegaTank (GI-26 bottles) break even in roughly 9 to 12 months.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small office reception desk featuring a black multifunction WorkForce inkjet printer beside neat stacks of US Letter 24 lb paper and organized supply boxes, soft overhead LED and natural window light, three-quarter camera angle, crisp editorial photography, zero text, zero logos, zero watermarks",
+    "alt": "WorkForce Pro inkjet multifunction printer on a small office desk beside US Letter paper and ink supply boxes"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Epson 702XL Yield Reality on the WorkForce Pro WF-3720 & WF-3730"
+    },
+    {
+      "type": "p",
+      "text": "The Epson WorkForce Pro WF-3720 and WF-3730 (along with the WF-3733) were built as compact PrecisionCore all-in-ones with 20-ppm black speeds and 250-sheet front cassettes. They run exclusively on the Epson 702 and 702XL cartridge family (T702XL120 black plus cyan, magenta, and yellow). While standard 702 cartridges top out at 350 black and 300 color pages—a classic starter-cartridge trap—the 702XL 4-pack stretches ISO/IEC 24711 yields to 1,100 black and 950 color pages."
+    },
+    {
+      "type": "p",
+      "text": "Even with XL sizing, procurement managers must adjust for real office ink density. ISO testing assumes 5% page coverage (brief memos or sparse invoices). Legal briefs, tax schedules, and itemized quotes average 10% coverage (a 1.85x ink multiplier), while color brochures and charts hit 20% coverage (a 3.40x multiplier). At 10% density, your 702XL color cartridges exhaust around 514 pages, forcing nearly monthly reorders in busy 5-to-10-person offices."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch for Firmware Updates & Asymmetric Color Depletion",
+      "text": "WorkForce Pro WF-3720/3730 printers require all four cartridges to hold ink to print—even for monochrome jobs—because PrecisionCore heads run periodic nozzle-clearing cycles using CMY ink. Keep spare cyan, magenta, and yellow 702XL units in your supply cabinet so a single depleted color never halts black-and-white invoicing."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Math: 702XL Cartridges vs. Pigment Bottle Ecosystems"
+    },
+    {
+      "type": "p",
+      "text": "Because the WF-3720 uses all-pigment DURABrite Ultra ink, the closest functional replacement in the bottle-fed market is an all-pigment tank system such as Epson EcoTank Pro (542 bottles) or Canon MAXIFY GX (GI-26 bottles). Comparing 36-month TCO at 600 pages/month (70% black, 30% color) on standard 20 lb bulk copy paper ($0.0136/sheet) reveals how quickly bottle refills amortize new hardware."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Small-Office Cost Model (600 Pages/Mo = 21,600 Pages, 70% B&W / 30% Color, 5% ISO Baseline)",
+      "headers": [
+        "Print Strategy",
+        "Supply / Bottle SKU",
+        "ISO Yield (BK / CMY)",
+        "Est. Ink CPP (BK / Color)",
+        "3-Yr Paper + Maint. Box",
+        "Upgrade Break-Even"
+      ],
+      "rows": [
+        [
+          "Keep WF-3720 + OEM 702XL",
+          "Epson 702XL 4-Pack",
+          "1,100 / 950",
+          "~3.0c / ~10.5c",
+          "$294 paper (20 lb) + $0 maint.",
+          "Baseline ($0 hardware)"
+        ],
+        [
+          "EcoTank ET-3850/4850 + OEM 502",
+          "Epson 502 Combo Pack",
+          "7,500 / 6,000",
+          "~0.24c / ~0.75c",
+          "$294 paper + $19 maint. box",
+          "~5,100 pages (~8.5 mos)"
+        ],
+        [
+          "EcoTank ET-4850 + Compat 502",
+          "502 Compatible 5-Pack",
+          "15,000 / 6,000",
+          "~0.11c / ~0.38c",
+          "$294 paper + $19 maint. box",
+          "~4,400 pages (~7.3 mos)"
+        ],
+        [
+          "EcoTank Pro ET-5150 + OEM 542",
+          "Epson 542 All-Pigment",
+          "7,500 / 6,000",
+          "~0.35c / ~1.10c",
+          "$294 paper + $19 maint. box",
+          "~6,800 pages (~11.3 mos)"
+        ],
+        [
+          "Canon MAXIFY GX4020 + GI-26",
+          "Canon GI-26 All-Pigment",
+          "6,000 / 14,000",
+          "~0.42c / ~0.68c",
+          "$294 paper + $19 maint. box",
+          "~6,200 pages (~10.3 mos)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Smart Procurement Rules for WorkForce WF-3720 & WF-3730 Owners"
+    },
+    {
+      "type": "p",
+      "text": "If your WF-3720 or WF-3730 is still under active duty and you need a reliable Amazon US restock without downtime, follow strict buying discipline. Third-party 702XL cartridges can cut short-term spend, but Epson firmware updates frequently block older aftermarket chip revisions. Meanwhile, low-volume offices printing fewer than 120 pages monthly should note that upgrading to an ink tank introduces roughly $2.40/month in idle head-cleaning purge waste—meaning sub-120-page offices are often better served keeping the WF-3720 until the printhead wears out."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always select 702XL over standard 702 cartridges: standard 300-page packs increase cartridge swaps by 3x and raise per-page ink cost by roughly 45%.",
+        "Enable automatic 2-sided printing in your WF-3720 driver defaults to capture the 0.52 duplex paper savings factor on internal drafts and multi-page invoices.",
+        "Stock 24 lb duplex paper ($11.50/ream) for client-facing color proposals so pigment ink dries flat without bleed-through.",
+        "Budget $0.0009 per page for a replaceable maintenance box if you transition to an EcoTank Pro or MAXIFY GX printer."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Transition From 702XL Cartridges Without Disrupting Office Workflows"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Deplete existing 702XL inventory strategically",
+          "text": "Run remaining 702XL cartridges down to empty rather than discarding partial packs, and set grayscale-only as the default print profile on administrative workstations."
+        },
+        {
+          "name": "Confirm pigment vs. dye requirements",
+          "text": "If your staff signs wet-ink forms or highlights printed spreadsheets, upgrade to Epson 542 or Canon GI-26 all-pigment bottles rather than dye-CMY 502 bottles."
+        },
+        {
+          "name": "Standardize on keyed auto-stop bottles",
+          "text": "Modern EcoTank and MegaTank bottles lock mechanically into matching color ports and stop flowing automatically when full, eliminating syringe messes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Verified High-Yield Ink Bottle Alternatives on Amazon US"
+    },
+    {
+      "type": "p",
+      "text": "Below are the top-performing genuine and compatible bottle packs from our Amazon US catalog for small offices ready to leave 702XL cartridge math behind, alongside pigment-grade options that preserve WorkForce-level water resistance."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate the exact break-even month for retiring your WorkForce Pro WF-3720 or WF-3730. Plug your monthly B&W and color pages into our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between Epson 702 and 702XL cartridges?",
+      "a": "Both fit the WF-3720, WF-3730, and WF-3733, but standard 702 cartridges yield just 350 black / 300 color pages under ISO 24711 testing, while 702XL high-yield cartridges deliver 1,100 black / 950 color pages—cutting your cost per page by roughly a third."
+    },
+    {
+      "q": "Why does my WF-3720 still use color ink when I print black-and-white documents?",
+      "a": "Epson PrecisionCore printheads run periodic maintenance cleaning cycles across all four channels to prevent dried nozzles, and composite black settings sometimes blend CMY ink for richer text. Set your driver to Grayscale / Black Ink Only for internal drafts."
+    },
+    {
+      "q": "Are compatible 702XL cartridges legal to use under warranty?",
+      "a": "Yes. Under the US Magnuson-Moss Warranty Act, using third-party ink cannot automatically void your printer's warranty. However, Epson firmware updates can reject non-OEM chips, and damage caused directly by third-party ink leaks is excluded from coverage."
+    },
+    {
+      "q": "How much does an EcoTank idle head-cleaning purge cost if we print very little?",
+      "a": "For offices printing fewer than 120 pages per month, ink tank printers consume roughly $2.40 per month in automated maintenance purges to keep printheads clear. Above 250 pages per month, normal printing keeps nozzles wet and reduces maintenance overhead to about $0.0009 per page."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-502-compatible-bottles",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/epson-ecotank-et-16600-pigment-ink-guide/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-gi26-compatible-pigment-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-maxify-gx4020-ink-refill-bottles/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

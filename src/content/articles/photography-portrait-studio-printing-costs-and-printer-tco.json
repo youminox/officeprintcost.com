@@ -1,0 +1,265 @@
+{
+  "slug": "photography-portrait-studio-printing-costs-and-printer-tco",
+  "pillar": "small-office-printing-costs-by-industry",
+  "path": "/small-office-printing-costs-by-industry/photography-portrait-studio-printing-costs-and-printer-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "portrait & commercial studio printing costs printer tco",
+  "title": "Portrait & Commercial Photo Studio Printing Costs: 3-Year TCO & Admin Setup",
+  "seoTitle": "Portrait & Commercial Photo Studio Print Costs: 3-Year TCO",
+  "metaDescription": "Portrait & commercial studio printing costs: compare $718–$2,382 3-year TCO on contracts, shot lists & low-volume winter lulls. Run our TCO Calculator.",
+  "excerpt": "Benchmark 36-month office printing costs per page and 3-year Total Cost of Ownership for US portrait and commercial photography studios. Separate pro-lab photo fulfillment from studio admin printing and avoid the sub-120-page off-season ink-tank purge penalty.",
+  "quickAnswer": "A US portrait and commercial photography studio printing 550 B&W and 100 color admin pages monthly (5% ISO coverage on 24 lb duplex stock) spends $745.89 over 36 months (1.92¢/page all-in) on a pigment Canon MAXIFY GX4020—or $717.90 (1.65¢/page) on an Epson EcoTank ET-3850—saving $599.88 to $1,636.08 over OEM Brother HL-L2460DW ($1,345.77) and MFC-L3780CDW ($2,381.97) lasers. However, low-volume solo photographers under 120 pages/month spend $317.39 on a Brother HL-L2460DW versus $479.38–$509.38 on ink tanks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial photograph of a modern US portrait and commercial photography studio back office desk featuring a sleek compact monochrome laser printer beside stacked 24 lb 98-bright US Letter laser paper, signed client model release clipboards, lens cases, and a studio lighting diagram under warm afternoon window light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact monochrome laser printer beside 24 lb Letter paper and clipboards in a US portrait photography studio"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Photography Studio Admin Print Profile: Separating Lab Prints from Office Paperwork"
+    },
+    {
+      "type": "p",
+      "text": "Professional US portrait, wedding, school, and commercial photography studios outsource gallery-grade silver-halide and fine-art framed prints to specialized pro labs (such as WHCC, Miller's, or Bay Photo). Where studio owners quietly leak cash is the **front-office business printer** handling daily operations: model and property releases, wedding and commercial licensing contracts, studio call sheets, tethering shot lists, client pricing guides, itemized sales invoices, and lab-order packing slips."
+    },
+    {
+      "type": "p",
+      "text": "For an active 1-to-5 person studio, office print volume averages **650 pages per month (23,400 pages over 36 months)** at **5% ISO standard coverage (`1.00x`)** on **24 lb 98-bright duplex laser paper** (`$0.0120/page` duplex, or `$279.86` over three years). Studios running pure black-and-white contracts and invoices (`650 B&W/month`) enjoy rock-solid laser economics, while studios printing **100 color pages/month** (pricing menus, lookbooks, or lighting mood cards) face a sharp divide between ink tanks and color lasers—and an equally sharp seasonal trap if winter volume dips below **120 pages/month**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Aligned Studio Admin Benchmark: 650 Pages/Month on 24 lb Duplex Paper",
+      "text": "At 550 B&W and 100 color pages/month (5% ISO, 24 lb duplex), a pigment **Canon MAXIFY GX4020 (`$745.89` 3-year TCO, `1.92¢/page`)** breaks even against an OEM **Brother HL-L2460DW (`$1,345.77`, `5.00¢/page`)** at **6,174 pages (`9.5 months`)** and saves **`$1,636.08`** versus an OEM **Brother MFC-L3780CDW color laser (`$2,381.97`, `7.74¢/page`)**."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Comparison: 650 Admin Pages/Month Photography Studio"
+    },
+    {
+      "type": "p",
+      "text": "Below we compare pure B&W contract workflows (`650 B&W/0`) against hybrid admin + pricing-guide workflows (`550 B&W + 100 Color/month`) on **24 lb 98-bright duplex laser stock** (`$279.86` paper over 23,400 pages) using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Photography Studio Admin TCO at 650 Pages/Month (5% ISO Coverage, 24 lb Duplex Paper)",
+      "headers": [
+        "Printer & Supply Configuration",
+        "Monthly Mix (B&W / Color)",
+        "Upfront Hardware",
+        "3-Yr Supplies + Drum/Maint",
+        "Year 1 Outlay",
+        "3-Year TCO (With Paper)",
+        "All-In CPP"
+      ],
+      "rows": [
+        [
+          "**Epson EcoTank ET-3850** (OEM 502)",
+          "550 / 100",
+          "$379.00",
+          "$37.98 + $21.06",
+          "$479.31",
+          "**$717.90**",
+          "1.65¢/pg"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (OEM GI-26)",
+          "550 / 100",
+          "$349.00",
+          "$95.97 + $21.06",
+          "$481.30",
+          "**$745.89**",
+          "1.92¢/pg"
+        ],
+        [
+          "**Brother HL-L2460DW** (Compat TN830XL)",
+          "650 / 0",
+          "$159.00",
+          "$199.92 + $194.98",
+          "$392.25",
+          "**$833.77**",
+          "2.86¢/pg"
+        ],
+        [
+          "**Canon imageCLASS MF465dw** (Compat 070H)",
+          "650 / 0",
+          "$449.00",
+          "$109.98 + $0.00",
+          "$597.28",
+          "**$838.84**",
+          "1.74¢/pg"
+        ],
+        [
+          "**Canon imageCLASS MF465dw** (OEM 070H)",
+          "650 / 0",
+          "$449.00",
+          "$459.98 + $0.00",
+          "$772.28",
+          "**$1,188.84**",
+          "3.45¢/pg"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (Compat TN229XL)",
+          "550 / 100",
+          "$499.00",
+          "$410.91 + $148.19",
+          "$797.66",
+          "**$1,337.97**",
+          "3.53¢/pg"
+        ],
+        [
+          "**Brother HL-L2460DW** (OEM TN830XL)",
+          "650 / 0",
+          "$159.00",
+          "$711.92 + $194.98",
+          "$584.25",
+          "**$1,345.77**",
+          "5.00¢/pg"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (OEM TN229XL)",
+          "550 / 100",
+          "$499.00",
+          "$1,454.91 + $148.19",
+          "$1,211.66",
+          "**$2,381.97**",
+          "7.74¢/pg"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the pure monochrome laser contest at 650 pages/month: using **compatible cartridges**, the `$159` [Brother HL-L2460DW](/cost-per-page-and-tco-benchmarks/brother-hl-l2460dw-cost-per-page-and-3-year-tco/) (`$833.77` TCO) and `$449` [Canon imageCLASS MF465dw](/cost-per-page-and-tco-benchmarks/canon-imageclass-mf465dw-cost-per-page-and-3-year-tco/) (`$838.84` TCO) finish in a virtual dead heat over 36 months (`$5.07` apart), though the Canon includes a **50-sheet single-pass duplex ADF** for scanning signed wedding contracts and vendor W-9s. On OEM toner, the MF465dw takes **18,773 pages (`28.9 months`, Month 20 crossover)** to beat the HL-L2460DW and saves **`$156.93`**."
+    },
+    {
+      "type": "h2",
+      "text": "The Winter Wedding Lull: When Solo Photographers Lose Money on Ink Tanks"
+    },
+    {
+      "type": "p",
+      "text": "Many US wedding and senior-portrait photographers print heavily from May through November, then slow down sharply between January and March—dropping below **120 pages/month**. Under our idle-overhead benchmark, any EcoTank or MegaTank averaging under 120 pages/month burns roughly **`$2.40/month` in automatic nozzle-cleaning purges (`$86.40` over 36 months)** without yielding client deliverables. At **95 pages/month** (`3,420` pages over 3 years on 24 lb duplex paper), an OEM **Brother HL-L2460DW totals `$317.39`**—beating a **Canon MAXIFY GX4020 (`$479.38`)** by `$161.99` and an **Epson EcoTank ET-3850 (`$509.38`)** by `$191.99`."
+    },
+    {
+      "type": "table",
+      "caption": "Photography Studio Hardware Matrix: Volume Floor, Seasonality & Paper Match",
+      "headers": [
+        "Studio Profile",
+        "Monthly Volume",
+        "Recommended Hardware",
+        "3-Year TCO & Seasonal Rule"
+      ],
+      "rows": [
+        [
+          "Year-Round Portrait / Commercial Studio",
+          "550 B&W + 100 Color",
+          "Canon MAXIFY GX4020 (GI-26 Pigment)",
+          "$745.89 TCO; breaks even Month 6 vs L2460DW OEM"
+        ],
+        [
+          "Contract & Invoice B&W Studio",
+          "650 B&W / 0 Color",
+          "Brother HL-L2460DW + Compat TN830XL",
+          "$833.77 TCO; zero winter clog/purge risk"
+        ],
+        [
+          "High-Scan Wedding / Agency Desk",
+          "650 B&W / 0 Color",
+          "Canon imageCLASS MF465dw (070H)",
+          "$838.84 compat / $1,188.84 OEM; single-pass DADF"
+        ],
+        [
+          "Solo / Seasonal Winter-Slow Studio",
+          "95 Pages/Mo (<120)",
+          "Brother HL-L2460DW (OEM TN830XL)",
+          "$317.39 TCO vs $479–$509 on Ink Tanks"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Starter Toner & Ink Tank Standby Hygiene for Studios on Location",
+      "text": "If your studio closes for a two-week destination shoot or winter break, never cut power to an ink tank via a wall switch—leave it plugged in (`$4.20/year` standby power) and print a weekly color nozzle test. Conversely, a laser like the Brother HL-L2460DW can sit powered off for six weeks with zero clog risk, though its 700-page starter cartridge lasts just over one month at 650 pages/month."
+    },
+    {
+      "type": "h2",
+      "text": "24 lb Laser Paper Presentation & Annual Studio Print Budget"
+    },
+    {
+      "type": "p",
+      "text": "Clients paying `$2,500 to $8,000` for portrait collections or commercial licensing expect contracts and studio price menus to feel substantial. Upgrading from 20 lb bulk copy (`$0.0071/page` duplex) to **Hammermill 24 lb 98-bright duplex laser paper** (`$0.0120/page` duplex, `$279.86` over 36 months) adds only **`$38.13/year`** at 650 pages/month while preventing double-sided ink show-through during client reveal consultations."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Avoid color lasers for light studio color menus:** At 100 color pages/month, an OEM Brother MFC-L3780CDW (`$2,381.97`) costs **`$1,636.08` more** over 36 months than a pigment Canon MAXIFY GX4020 (`$745.89`), even with `$148.19` in DR229CL drum wear.",
+        "**Use compatible TN830XL 2-packs for monochrome admin work:** Chipped compatible TN830XL cartridges drop Brother HL-L2460DW 3-year studio TCO from `$1,345.77` to **`$833.77`** (`$512.00` saved), protected by the Magnuson-Moss Warranty Act.",
+        "**Annual studio office print budget:** Plan for **`$20 to $37/month` (`$239–$449/year`)** all-in including 24 lb duplex paper on an EcoTank/MegaTank or compatible mono laser—versus **`$66/month` (`$794/year`)** on an OEM color laser."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Print Cost Playbook for Photo Studios"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check whether your slow months dip below 120 pages",
+          "text": "Audit January–March invoice and contract counts; if volume drops under 120 pages/month without weekly color test prints, choose a monochrome laser over an ink tank."
+        },
+        {
+          "name": "Keep pro-lab photo fulfillment out of the office printer budget",
+          "text": "Use pro labs for client wall art and restrict the studio printer to contracts, model releases, call sheets, and color pricing guides."
+        },
+        {
+          "name": "Standardize on 24 lb 98-bright duplex paper cases",
+          "text": "Run client contracts and studio rate cards on 24 lb duplex stock (`$0.0120/page`) and use 20 lb bulk copy paper strictly for warehouse/lab packing slips."
+        },
+        {
+          "name": "Simulate your studio's seasonal curve in our TCO Calculator",
+          "text": "Test your exact B&W and color counts in our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) before buying."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your photo studio's monthly contract, invoice, and color pricing-guide volume in our 3-Year TCO Calculator to compare laser vs. pigment tank costs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best office printer budget for a US portrait or commercial photo studio?",
+      "a": "At 650 admin pages/month on 24 lb duplex stock, a pigment Canon MAXIFY GX4020 (550 B&W + 100 color) costs $745.89 over 36 months (1.92¢/page all-in), while a monochrome Brother HL-L2460DW with compatible TN830XL toner costs $833.77 (2.86¢/page) with zero winter clog risk."
+    },
+    {
+      "q": "Why should seasonal wedding photographers watch the 120-page monthly threshold?",
+      "a": "Below 120 pages/month, ink-tank printers like the Epson ET-3850 and Canon MAXIFY GX4020 burn roughly $2.40/month ($86.40 over 3 years) in idle nozzle-cleaning purges—pushing a 95-page/month studio to $479.38–$509.38 versus $317.39 on an OEM Brother HL-L2460DW mono laser."
+    },
+    {
+      "q": "Can a studio use an Epson EcoTank ET-3850 or Canon MAXIFY GX4020 for client portrait prints?",
+      "a": "No—these office supertanks are engineered for documents, invoices, and color pricing guides, not gallery archival portraits. Outsource framed client portraits to pro labs and use pigment MegaTank or monochrome laser hardware strictly for studio administration."
+    },
+    {
+      "q": "Is 24 lb duplex paper worth the upgrade over 20 lb copy paper for photography contracts?",
+      "a": "Yes. Upgrading to 24 lb 98-bright duplex laser paper ($0.0120/page vs. $0.0071/page for 20 lb duplex) costs only $38.13 more per year at 650 pages/month while eliminating double-sided show-through on studio pricing guides and model releases."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "canon-imageclass-mf465dw",
+    "hammermill-24lb-laser-case",
+    "brother-tn830xl-compatible-2pk"
+  ],
+  "related": [
+    "/small-office-printing-costs-by-industry/",
+    "/small-office-printing-costs-by-industry/auto-repair-service-desk-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/freight-logistics-broker-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/private-elementary-school-printing-costs-and-printer-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

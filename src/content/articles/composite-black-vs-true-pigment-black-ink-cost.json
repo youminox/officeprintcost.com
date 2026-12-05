@@ -1,0 +1,203 @@
+{
+  "slug": "composite-black-vs-true-pigment-black-ink-cost",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/composite-black-vs-true-pigment-black-ink-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "composite black vs pigment black cost",
+  "title": "Composite Black vs. Pigment Black: Hidden Color Drain",
+  "seoTitle": "Composite Black vs. Pigment Black Ink: 3x Hidden CMY Cost Drain",
+  "metaDescription": "Composite CMY black costs 0.75c-1.25c/pg vs 0.25c-0.40c true pigment black on Epson 502/542—and up to 15.65c on color lasers. Test in our CPP calculator.",
+  "excerpt": "Uncover how driver settings, glossy paper profiles, and dark RGB grays force printers to mix expensive Cyan, Magenta, and Yellow for black text—tripling your per-page ink spend.",
+  "quickAnswer": "Composite (process) black mixes Cyan, Magenta, and Yellow to render dark text or gray shading instead of firing dedicated black (K). On an Epson EcoTank ET-3850 (Epson 502), composite CMY black costs 0.75¢/page ISO ($269.94 over 36,000 pages) versus 0.25¢/page ($91.15) for true pigment black—a 3.0x drain. On Epson 542 pigment sets it jumps 3.13x (1.25¢ vs. 0.40¢), and on a Brother MFC-L3780CDW color laser, waking CMY costs 15.65¢/page versus 3.50¢ (4.47x).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Macro studio photograph of two US Letter 8.5x11 text sheets side by side under a yellow highlighter swipe—one sheet crisp sharp waterproof pigment black text, the other slightly smudged process composite black—sitting beside four cyan magenta yellow black ink bottles and a waste maintenance box on a light desk, natural light, photorealistic, zero readable words, no logos, no watermarks.",
+    "alt": "Macro view comparing waterproof pigment black text against smudged composite black beside CMYK ink bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Composite Black Is—and Why Drivers Trigger It Silently"
+    },
+    {
+      "type": "p",
+      "text": "When your small office prints a black-and-white contract, invoice, or spreadsheet, you assume the printer draws strictly from the **Black (`K`)** reservoir or toner cartridge. Often, it does not. **Composite black** (also called *process black* or *rich black*) occurs when the printer firmware mixes **Cyan, Magenta, and Yellow (`C + M + Y`)** together to build dark gray or black—either replacing dedicated black entirely or layering CMY underneath it."
+    },
+    {
+      "type": "p",
+      "text": "On hybrid supertanks like the **Epson EcoTank ET-3850** (`Epson 502`: **pigment black + dye CMY**) or **Canon PIXMA G7020**, composite black happens automatically whenever someone leaves the media profile on *Matte Photo*, *Glossy Paper*, or *Borderless Letter*, because dye CMY adheres to coated surfaces whereas thick pigment black can rub off coated photo paper. Even on **all-pigment** systems (**Epson 542**, **Canon GI-26**, **HP 936e**) and **color lasers** (**Brother TN229XL**), exporting PDFs in RGB `#010101` charcoal, printing shaded Excel headers, or leaving Windows queues on *Auto Color* fires all three color channels on documents that look monochrome to staff."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Composite Dye Black Fails Highlighters and Damp Hands",
+      "text": "Beyond burning **2.6x to 4.5x more money**, composite black on hybrid tanks (`Epson 502`, `Canon GI-20`, `HP 32XL/31`) uses **water-soluble dye CMY ink** instead of waterproof pigment black. Swiping a yellow highlighter across a composite-black invoice immediately smears letters into murky green-brown streaks."
+    },
+    {
+      "type": "h2",
+      "text": "Channel Cost Math: True Pigment Black vs. Composite CMY"
+    },
+    {
+      "type": "p",
+      "text": "Black cartridges and bottles hold more ink or toner and carry far lower unit pricing than three-color CMY packs. The table below isolates **OEM 5% ISO channel cost per page** and **36-month supply spend at 1,000 pages/month (`36,000` pages)** when a job fires true dedicated **Black (`K`)** versus **Composite CMY** (or `K + CMY` rich black)."
+    },
+    {
+      "type": "table",
+      "caption": "True Black (K) vs. Composite CMY Channel Cost at 5% ISO Coverage (36,000 Pages / 36 Months)",
+      "headers": [
+        "Printer / Supply SKU",
+        "True Black (K) CPP",
+        "CMY Composite CPP",
+        "Rich Black (K+CMY)",
+        "CMY Cost Multiplier",
+        "36k Pages: K vs. CMY"
+      ],
+      "rows": [
+        [
+          "**Epson ET-3850** (`Epson 502`)",
+          "0.25¢/pg",
+          "0.75¢/pg",
+          "1.00¢/pg",
+          "**3.00x**",
+          "$91.15 vs. $269.94"
+        ],
+        [
+          "**Epson ET-5150** (`Epson 542`)",
+          "0.40¢/pg",
+          "1.25¢/pg",
+          "1.65¢/pg",
+          "**3.13x**",
+          "$143.95 vs. $449.94"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (`GI-26`)",
+          "0.53¢/pg",
+          "0.64¢/pg",
+          "1.18¢/pg",
+          "**1.21x**",
+          "$191.94 vs. $231.40"
+        ],
+        [
+          "**Canon PIXMA G7020** (`GI-20`)",
+          "0.32¢/pg",
+          "0.56¢/pg",
+          "0.87¢/pg",
+          "**1.75x**",
+          "$113.94 vs. $200.99"
+        ],
+        [
+          "**HP Smart Tank 7301** (`32XL/31`)",
+          "0.32¢/pg",
+          "0.60¢/pg",
+          "0.92¢/pg",
+          "**1.88x**",
+          "$113.94 vs. $215.96"
+        ],
+        [
+          "**HP OfficeJet Pro 9125e** (`936e`)",
+          "2.80¢/pg",
+          "7.27¢/pg",
+          "10.07¢/pg",
+          "**2.60x**",
+          "$1,007.86 vs. $2,617.96"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`TN229XL`)",
+          "3.50¢/pg",
+          "15.65¢/pg",
+          "19.15¢/pg",
+          "**4.47x**",
+          "$1,259.88 vs. $5,634.63"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Color Lasers and Cartridge Inkjets Suffer Worst"
+    },
+    {
+      "type": "p",
+      "text": "On bottle-fed supertanks, accidental composite black is irritating (`+$179` to `+$306` over 3 years on `Epson 502/542`), but on cartridge inkjets and color lasers it destroys the budget. When an **HP OfficeJet Pro 9125e** substitutes `HP 936e` CMY ink (`7.27¢/pg`) for true black (`2.80¢/pg`), 36,000 pages surge from `$1,007.86` to **`$2,617.96`** (`+$1,610.10`). Even steeper, a **Brother MFC-L3780CDW** firing `TN229XL` CMY (`15.65¢/pg`) instead of black (`3.50¢/pg`) jumps by **`$4,374.75`** over 36,000 pages—plus spinning all four `DR229CL` drums (`$0.63¢/pg`) unnecessarily."
+    },
+    {
+      "type": "p",
+      "text": "Notice one subtle engineering exception: **Canon MAXIFY GX4020 / GX7021 (`GI-26`)** spreads 14,000 ISO color pages across `$89.99` CMY bottles (`0.64¢/pg`), making its CMY set only `1.21x` the cost of pigment black (`0.53¢/pg`). Even then, forcing true pigment black preserves sharpness and protects your `MC-G01`/`MC-G03` waste ink box from triple-droplet saturation."
+    },
+    {
+      "type": "h2",
+      "text": "5 Common Triggers That Force Composite Black in Small Offices"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Media Type Set to Envelope, Thick, or Matte Presentation:** Many Epson and Canon drivers automatically switch from pigment black to composite CMY whenever *Plain Paper* is changed—even on `24 lb` laser stock!",
+        "**Borderless Printing Enabled:** Borderless mode on inkjets slows nozzles and often forces CMY black mixing near edges, while dumping overspray into the `T04D1` maintenance box.",
+        "**Gray Table Shading in Word & Excel:** A `20%` gray row highlight is typically printed via tiny CMY dots rather than black halftone dots unless *Black Ink Only* is checked.",
+        "**Scanned PDFs & Browser Webpages:** Chrome/Edge print dialogs send blue hyperlinks and `#222222` dark-gray web fonts as RGB color data, waking CMY on every page.",
+        "**Empty Black Cartridge Fallback:** Some cartridge inkjets offer a temporary emergency mode that mixes remaining CMY ink to imitate black after the black tank runs dry—burning `$7` of color ink for `$1` of text."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Driver Lock to Force True Pigment Black"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Keep Paper Type on 'Plain Paper / Bright White' for 20 lb and 24 lb bond",
+          "text": "Never pick *Matte Presentation* on standard `20 lb` or `24 lb` office stock unless you specifically want slower drying and composite CMY mixing."
+        },
+        {
+          "name": "Check 'Black / Grayscale Only' in the default Windows/Mac queue",
+          "text": "Create a primary queue named `Office B&W Default` locked to Monochrome/Black-Only, plus a secondary `Office Color` queue for intentional charts."
+        },
+        {
+          "name": "Upgrade to all-pigment ink for highlighter-heavy workflows",
+          "text": "If legal or CPA staff highlight printed sheets immediately, standardize on **Epson 542 (`ET-5150`/`ET-5850`)** or **Canon GI-26 (`GX4020`/`GX7021`)** rather than dye-CMY **Epson 502**."
+        },
+        {
+          "name": "Monitor CMY levels against monochrome volume monthly",
+          "text": "If Cyan, Magenta, and Yellow drop evenly during a B&W-heavy tax month, composite black is active in your driver or PDF export preset."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check how your office's true B&W-to-color split affects 3-year supplies and TCO in our Printer Cost Per Page Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my Epson EcoTank ET-3850 use color ink when I only print black PDFs?",
+      "a": "Two culprits cause this: selecting a coated/photo/borderless paper setting (which forces the printer to mix dye CMY instead of firing Epson 502 pigment black), or printing PDFs containing dark-gray RGB text (#1F2937 instead of pure #000000) without Grayscale / Black-Only enabled in the print driver."
+    },
+    {
+      "q": "What is the real difference between Epson 502 and Epson 542 black and color ink?",
+      "a": "Epson 502 ($18.99 BK / $44.99 CMY) pairs pigment black with dye cyan, magenta, and yellow—great for glossy photos, but dye colors smear under water or highlighters. Epson 542 ($29.99 BK / $74.99 CMY) uses waterproof, highlighter-safe pigment ink across all four channels."
+    },
+    {
+      "q": "Does printing composite black damage the Epson T04D1 maintenance box faster?",
+      "a": "Yes—generating black out of Cyan, Magenta, and Yellow fires roughly three times as many droplets (and triggers more frequent nozzle balance checks) than firing pure pigment black, filling the T04D1 sponge pad sooner."
+    },
+    {
+      "q": "Can a Brother color laser like the MFC-L3780CDW use composite black too?",
+      "a": "Yes. Unless the print driver is locked to Mono/Grayscale, rich-black PDFs and dark-gray Excel fills trigger C, M, and Y toners ($15.65¢/page ISO for CMY vs. 3.50¢/page for Black alone) and rotate all four DR229CL imaging drums."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn229-vs-tn229xl-color-yield-math/",
+    "/page-yield-iso-standards-and-coverage-math/hp-210a-vs-210x-color-yield-economics/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn730-vs-tn760-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

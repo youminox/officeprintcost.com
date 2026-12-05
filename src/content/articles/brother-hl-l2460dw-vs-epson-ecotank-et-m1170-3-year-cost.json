@@ -1,0 +1,209 @@
+{
+  "slug": "brother-hl-l2460dw-vs-epson-ecotank-et-m1170-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-epson-ecotank-et-m1170-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother hl-l2460dw vs epson ecotank et-m1170 cost per page",
+  "title": "Brother HL-L2460DW vs. Epson EcoTank ET-M1170: 3-Year Cost & CPP",
+  "seoTitle": "HL-L2460DW vs. Epson ET-M1170: 3-Yr Mono Laser vs. Tank TCO",
+  "metaDescription": "Brother HL-L2460DW vs. Epson EcoTank ET-M1170 cost per page: 3.80¢ vs. 0.47¢ OEM supply, 3,608-page break-even, and $1,100 3-yr gap. Check our calculator.",
+  "excerpt": "Both the Brother HL-L2460DW and Epson EcoTank ET-M1170 are strictly monochrome duplex workhorses—yet their 36-month cash flows diverge dramatically after Month 4. This audit compares OEM and compatible CPP, 700 vs. 11,000 inbox pages, DR830 drum math, and sub-120 page idle penalties.",
+  "quickAnswer": "At 1,000 monochrome pages per month on 20 lb duplex US Letter paper, the $279 Epson EcoTank ET-M1170 costs $680.94 over 3 years OEM (0.47 cents supply CPP, 1.18 cents all-in) compared to $1,781.45 for the $159 Brother HL-L2460DW (3.80 cents supply CPP, 4.51 cents all-in)—breaking even at just 3,608 pages (Month 4) and saving $1,100.51. Even with $24.99 compatible TN830XL toner ($1,013.45), the ET-M1170 still wins by $387.51 at 1,000/month, whereas the HL-L2460DW wins below 120 pages/month ($303.45 vs. $394.10) and prints 80% faster at 36 ppm.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side studio desk photograph comparing a compact matte black monochrome laser printer and a white-and-black monochrome refillable ink tank printer on a light oak US accounting desk, black pigment refill bottle next to a boxed black laser toner cartridge and stacks of crisp black-and-white Letter contracts, natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Brother compact monochrome laser printer beside an Epson monochrome EcoTank printer on a US office desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mono Laser vs. Mono Tank: How Two Single-Function Printers Differ"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating **brother hl-l2460dw vs epson ecotank et-m1170 cost per page** strips away color-ink distractions and isolates the pure economics of monochrome office printing. Both machines are compact, single-function, black-and-white printers with automatic two-sided printing, Wi-Fi, and US Letter/Legal support designed for solo law desks, shipping stations, and back-office billing teams."
+    },
+    {
+      "type": "p",
+      "text": "Under the hood, however, they represent opposite supply philosophies. The **Brother HL-L2460DW** ($159 modeled retail) is a **36 ppm** dry-toner laser with a 2,500-page monthly duty ceiling, but it ships with a tiny **700-page starter toner cartridge** before moving to **TN830XL** cartridges (3,000 ISO pages at $88.99 OEM / $24.99 compatible) and a separate **DR830 imaging drum** ($124.99 per 15,000 pages = 0.83¢/page). The **Epson EcoTank ET-M1170** ($279 modeled retail) uses a **20 ppm** PrecisionCore Heat-Free pigment inkjet head and ships with **11,000 ISO pages of Epson 532 black ink in the box**, followed by $22.99 OEM bottles ($11.99 compatible) rated for 6,000 pages plus a user-replaceable **T04D1** maintenance box."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The 15.7x Inbox Yield Gap",
+      "text": "At 1,000 pages per month, the Brother HL-L2460DW exhausts its 700-page starter cartridge in Week 3, triggering an immediate $88.99 TN830XL outlay in Month 1 ($247.99 before drum wear). Meanwhile, the ET-M1170 runs on its included 11,000-page starter ink through Month 11 without buying a single bottle."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Cost Breakdown From 100 to 2,000 Monochrome Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "Using our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) model (**100% B&W**, **5% ISO/IEC 19752 coverage**, **20 lb bulk copy paper** at **$0.00707/page** duplexed, **$0.0009/page** ink-tank maintenance box pool, and **$2.40/month** idle purge overhead under 120 pages/month), the table below maps 36-month cash outflow across five small-office duty tiers."
+    },
+    {
+      "type": "table",
+      "caption": "Brother HL-L2460DW vs. Epson EcoTank ET-M1170: 36-Month TCO (100% B&W, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Supply Tier",
+        "HL-L2460DW All-In CPP",
+        "HL-L2460DW 3-Yr TCO",
+        "ET-M1170 All-In CPP",
+        "ET-M1170 3-Yr TCO",
+        "Net 3-Yr Winner (Crossover)"
+      ],
+      "rows": [
+        [
+          "100 / mo (3,600, Idle)",
+          "OEM",
+          "4.51¢",
+          "$303.45",
+          "3.58¢*",
+          "$394.10",
+          "HL-L2460DW by $90.65 (Never)"
+        ],
+        [
+          "250 / mo (9,000)",
+          "OEM",
+          "4.51¢",
+          "$564.61",
+          "1.18¢",
+          "$350.75",
+          "ET-M1170 by $213.86 (Mo 15)"
+        ],
+        [
+          "500 / mo (18,000)",
+          "OEM",
+          "4.51¢",
+          "$970.22",
+          "1.18¢",
+          "$468.48",
+          "ET-M1170 by $501.74 (Mo 8)"
+        ],
+        [
+          "1,000 / mo (36,000)",
+          "OEM",
+          "4.51¢",
+          "$1,781.45",
+          "1.18¢",
+          "$680.94",
+          "ET-M1170 by $1,100.51 (Mo 4)"
+        ],
+        [
+          "1,000 / mo (36,000)",
+          "Compatible",
+          "2.37¢",
+          "$1,013.45",
+          "1.00¢",
+          "$625.94",
+          "ET-M1170 by $387.51 (Mo 7)"
+        ],
+        [
+          "2,000 / mo (72,000)",
+          "OEM",
+          "4.51¢",
+          "$3,403.90",
+          "1.18¢",
+          "$1,105.87",
+          "ET-M1170 by $2,298.03 (Mo 2)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the **250 pages/month** row: over 9,000 cumulative pages, the ET-M1170 spends **$0.00** on replacement bottles and still finishes Month 36 with 2,000 pages of starter ink remaining, saving **$213.86** over the HL-L2460DW ($350.75 vs. $564.61). At **1,000 pages/month**, the HL-L2460DW consumes **$1,067.88** in OEM TN830XL cartridges plus **$299.98** in amortized DR830 drum wear ($1,781.45 total), while the ET-M1170 spends just **$114.95** on five OEM Epson 532 bottles and **$32.40** in maintenance allowance ($680.94 total). Review our standalone [Brother HL-L2460DW TCO audit](/cost-per-page-and-tco-benchmarks/brother-hl-l2460dw-cost-per-page-and-3-year-tco/) and [Epson ET-M1170 TCO audit](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-m1170-cost-per-page-and-3-year-tco/) for full year-by-year cash curves."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume, Compatible Toner, and 10% Dense Legal Text"
+    },
+    {
+      "type": "p",
+      "text": "Dividing the **$120.00 upfront hardware spread** ($279 minus $159) by the **3.33¢/page OEM all-in CPP savings** yields an analytical break-even point of **3,608 pages**—Month 3.6 at 1,000 pages/month, Month 7.2 at 500 pages/month, or Month 14.4 at 250 pages/month. If your office runs chipped compatible **TN830XL** cartridges ($24.99 per 3,000 pages) on the Brother and OEM Epson 532 bottles on the Epson, the HL-L2460DW supply CPP drops to **1.67¢** (2.37¢ all-in), pushing break-even out to **8,719 pages** if both run compatible supplies (Month 7 cash-series crossover at 1,000/month, saving $387.51 on ET-M1170)."
+    },
+    {
+      "type": "p",
+      "text": "What happens when law or tax teams print **10% dense text** (1.85x coverage multiplier) on **24 lb duplex laser paper** ($0.01196/page)? At 1,000 pages/month, the HL-L2460DW effective TN830XL yield falls to 1,622 pages, pushing OEM supply CPP to **6.32¢** (**7.52¢ all-in**) and 3-year TCO to **$2,847.32** ($1,957.78 in toner alone). Meanwhile, the ET-M1170's Epson 532 bottle still yields **3,243 dense pages** per $22.99 bottle, keeping supply CPP under a penny and total 3-year spend well below **$1,000**."
+    },
+    {
+      "type": "h2",
+      "text": "Speed, Print Sharpness, and Intermittent Idle Risk"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Throughput Gap (36 ppm vs. 20 ppm):** The HL-L2460DW prints 80% faster in monochrome bursts and wakes instantly for 40-page discovery packets, whereas the ET-M1170 prints 20 ppm simplex (roughly 9–10 ipm duplex)."
+        ,
+        "**Sub-120 Pages/Month Idle Penalty:** When monthly volume dips to 100 pages/month or pauses for two-week vacations, the ET-M1170 triggers **$2.40/month** ($86.40 over 3 years) in automatic nozzle-cleaning waste—leaving the dry-toner HL-L2460DW **$90.65 cheaper** ($303.45 vs. $394.10)."
+        ,
+        "**Scanner Pairing Option:** Neither model scans or copies. Pairing the HL-L2460DW with a compact **Brother ADS-1700W** desktop document scanner—or stepping up to the **Brother MFC-L2820DW**—keeps scan workflows isolated so heavy document intake never slows down printing."
+        ,
+        "**Paper Weight & Archival Crispness:** Epson 532 is an all-pigment black ink that resists water and highlighters cleanly, though 24 lb 98-bright paper gives both devices sharper double-sided opacity than 20 lb bond."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Act & DR830 Drum Discipline",
+      "text": "Under the US Magnuson-Moss Warranty Act, Brother cannot void your HL-L2460DW warranty for using third-party TN830XL toner cartridges. Stick with chipped compatible TN830XL packs for accurate toner meters and replace the DR830 imaging drum on schedule every 15,000 pages to protect fuser quality."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Verdict: Which Mono Printer Fits Your Desk?"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Choose Brother HL-L2460DW Below 200 Pages/Month or for Fast 36 ppm Text Bursts",
+          "text": "Shipping stations, seasonal tax desks, and solo offices printing under 120–200 pages monthly avoid $86.40 in idle ink purges and get razor-sharp 36 ppm laser output for $159 upfront."
+        },
+        {
+          "name": "Choose Epson EcoTank ET-M1170 From 250 to 2,000 Pages/Month",
+          "text": "Steady invoice, medical billing, and back-office B&W desks printing 250 to 2,000 pages monthly recoup the $120 hardware delta in 3,608 pages and save $214 to $2,298 over 36 months on OEM ink."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact monthly B&W page count and OEM vs. compatible toner preference in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many pages does the Epson EcoTank ET-M1170 beat the Brother HL-L2460DW?",
+      "a": "On OEM supplies with 20 lb duplex paper, the $279 Epson EcoTank ET-M1170 breaks even against the $159 Brother HL-L2460DW at 3,608 cumulative pages—Month 4 at 1,000 pages/month, Month 8 at 500 pages/month, or Month 15 at 250 pages/month. Over 3 years at 1,000 pages/month, the ET-M1170 saves $1,100.51."
+    },
+    {
+      "q": "Does the Brother HL-L2460DW still win if we use third-party compatible TN830XL toner?",
+      "a": "At 1,000 pages/month, chipped compatible TN830XL cartridges drop Brother's 3-year TCO from $1,781.45 to $1,013.45 (including $299.98 for DR830 drum wear), narrowing the gap dramatically—but the ET-M1170 still finishes ahead at $680.94 OEM ($625.94 compatible). Below 120 pages/month, the HL-L2460DW always wins because it never wastes purge ink."
+    },
+    {
+      "q": "Why does the ET-M1170 cost more at 100 pages per month than at 250 pages per month?",
+      "a": "Below 120 pages/month, inkjet printheads run extra automated cleaning cycles to prevent dried nozzles, modeled at $2.40/month ($86.40 over 36 months). Because the ET-M1170 includes 11,000 inbox pages, a 250/month office buys zero bottles ($350.75 all-in) and avoids the idle penalty, whereas a 100/month office pays $394.10."
+    },
+    {
+      "q": "Is Epson 532 pigment black ink smudge-proof on US Letter contracts like laser toner?",
+      "a": "Yes. Unlike dye-based inkjets, the ET-M1170 uses all-pigment Epson 532 black ink designed to resist water smears and highlighter bleeding on 20 lb and 24 lb office paper, though Brother's heated laser fuser still delivers slightly crisper 4-point legal footnotes and prints at 36 ppm instead of 20 ppm."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-mfc-l2820dw-mono-mfp",
+    "brother-tn830xl-compatible-2pk",
+    "brother-tn830xl-oem",
+    "brother-dr830-drum-unit",
+    "brother-ads-1700w-compact-scanner"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l5210dw-vs-canon-imageclass-lbp246dw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l5210dw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l8360cdw-vs-canon-imageclass-lbp674cdw-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

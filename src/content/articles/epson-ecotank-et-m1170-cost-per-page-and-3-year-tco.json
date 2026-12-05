@@ -1,0 +1,269 @@
+{
+  "slug": "epson-ecotank-et-m1170-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-m1170-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-m1170 cost per page 3 year tco",
+  "title": "Epson EcoTank ET-M1170 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Epson EcoTank ET-M1170 Cost Per Page & 3-Year TCO (Mono Tank)",
+  "metaDescription": "Epson EcoTank ET-M1170 mono 3-year TCO: 11,000-page inbox ink, 0.47¢ supply CPP, and 3,608-page break-even vs Brother HL-L2460DW. Run your monthly volume.",
+  "excerpt": "A 36-month monochrome print-cost audit of the Epson EcoTank ET-M1170 ($279 upfront, 11,000-page inbox pigment black ink). See how its 0.43¢–0.47¢ CPP crushes Brother and HP mono lasers by over $1,100 across three years—and where 20 ppm speed sets the trade-off.",
+  "quickAnswer": "At a modeled $279 upfront cost, the monochrome-only Epson EcoTank ET-M1170 prints at 0.43¢ per page on OEM Epson 532 pigment black bottles including its T04D1 maintenance box (0.47¢/page in our 3-Year TCO Calculator, or 1.18¢/page all-in with 20 lb duplex paper). Shipping with a massive 11,000-page inbox ink supply, a 250-page/month desk buys zero replacement bottles for 36 months ($287.10 ex-paper / $350.75 all-in), while a 1,000-page/month office spends just $426.35 ex-paper ($680.94 all-in)—breaking even against the $159 Brother HL-L2460DW mono laser at 3,608 pages and beating the $289 HP LaserJet Pro 4001dw from Page 1.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up three-quarter view of a compact white and black monochrome refillable ink tank single-function printer on a back-office shipping and accounting desk beside a 120 ml black pigment ink refill bottle and stacked black-and-white invoices, crisp morning daylight, clean composition with no text, words, brand logos, or watermarks.",
+    "alt": "Compact monochrome refillable ink tank printer next to a black pigment ink bottle and US Letter invoices"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ET-M1170 Architecture: Replacing Mono Lasers With 11,000 Inbox Pages"
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-M1170** ($279 modeled upfront cost) targets US shipping desks, medical billing stations, and legal back offices that print strictly black-and-white invoices, manifests, and contracts—but hate paying $85 to $215 for monochrome laser toner and replacement drums. Powered by Epson's **PrecisionCore Heat-Free monochrome printhead**, it prints at **20 ppm** with automatic duplexing, Ethernet/Wi-Fi, a **2,000-page recommended monthly maximum**, and ultra-low standby/active wattage compared to heated laser fusers."
+    },
+    {
+      "type": "p",
+      "text": "Its standout procurement asset is the box contents: Epson includes **11,000 ISO pages of Epson 532 pigment black ink** upfront—nearly two full replacement bottles—compared to the tiny 700-page starter toner cartridge shipped inside budget mono lasers like the Brother HL-L2460DW. Subsequent **Epson 532 OEM bottles** cost **$22.99** ($11.99 compatible) for **6,000 ISO pages** (0.38¢ raw OEM ink CPP / 0.20¢ compatible). Adding the **$12.99 T04D1 maintenance box** rated for **30,000 pages** (0.043¢/page) yields a model-specific CPP of **0.43¢ OEM** (**0.24¢ compatible**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Hardware Cost:** $279 single-function monochrome printer with automatic two-sided printing and wired Ethernet.",
+        "**Inbox Starter Yield:** 11,000 ISO/IEC 19752 monochrome pages (over 15x larger than a 700-page starter laser cartridge).",
+        "**OEM Epson 532 Black Bottle:** $22.99 for 6,000 ISO pages (0.38¢ raw ink / 0.43¢ w/ T04D1 box).",
+        "**Compatible 532 Black Bottle:** $11.99 for 6,000 ISO pages (0.20¢ raw ink / 0.24¢ w/ T04D1 box).",
+        "**TCO Calculator Maintenance Pool:** Modeled at $0.0009/page (0.09¢) across all ink tanks, bringing OEM supply+maintenance CPP to **0.473¢** (**0.290¢** compatible)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership: Zero Ink Bills at 250 Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "Using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) assumptions (**100% monochrome**, **5% ISO coverage**, **20 lb bulk copy paper** at **0.707¢/page duplex**, discrete bottle restocking after 11,000 inbox pages, and a **$2.40/month** idle purge penalty below 120 pages/month), the ET-M1170 delivers one of the lowest 3-year operating totals in the US small-office market."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-M1170: 36-Month TCO & Supply Replacements (100% B&W, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Tier",
+        "Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refill Bottles",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "100 pages/mo",
+          "OEM Epson 532",
+          "2.87¢",
+          "3.58¢",
+          "0 bottles ($0.00)",
+          "$368.64",
+          "$394.10"
+        ],
+        [
+          "250 pages/mo",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "0 bottles ($0.00)",
+          "$287.10",
+          "$350.75"
+        ],
+        [
+          "250 pages/mo",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "0 bottles ($0.00)",
+          "$287.10",
+          "$350.75"
+        ],
+        [
+          "1,000 pages/mo",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "5 bottles ($114.95)",
+          "$426.35",
+          "$680.94"
+        ],
+        [
+          "1,000 pages/mo",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "5 bottles ($59.95)",
+          "$371.35",
+          "$625.94"
+        ],
+        [
+          "2,500 pages/mo*",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "14 bottles ($321.86)",
+          "$681.86",
+          "$1,318.34"
+        ],
+        [
+          "2,500 pages/mo*",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "14 bottles ($167.86)",
+          "$527.86",
+          "$1,164.34"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **250 pages/month** (9,000 total pages over 36 months), the ET-M1170 still has 2,000 pages of starter ink remaining in its tank at Month 36—zero ink bottles purchased, **$287.10 ex-paper**, and **$350.75 all-in**. At **1,000 pages/month** (36,000 pages over 36 months), you purchase just **five OEM Epson 532 bottles ($114.95)** across three years, putting total 3-year spend at **$426.35 ex-paper** ($680.94 all-in). Even at **2,500 pages/month** (above its 2,000-page recommended max), OEM ink comes to only **$321.86** over 36 months."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Sub-120 Page/Month Purge Waste & The 2,000-Page Duty Ceiling",
+      "text": "While mono lasers sit completely dry for weeks without wasting toner, the ET-M1170 triggers automatic printhead cleaning if left below 120 pages/month—adding $2.40/month ($86.40 over 3 years) and pushing 100/mo ex-paper TCO ($368.64) higher than 250/mo ($287.10). At the top end, 2,500 pages/month exceeds the 2,000-page recommended duty max; high-volume mailrooms should compare 42–50 ppm workgroup lasers."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multiplier Test: 5% Memos vs. 10% Legal Contracts vs. 20% Forms"
+    },
+    {
+      "type": "p",
+      "text": "Dense **10% coverage** legal contracts (1.85x) and **20% coverage** shaded forms or barcodes (3.40x) double or triple monochrome bottle consumption—yet because Epson 532 bottles cost $22.99 for 6,000 ISO pages, even 20% dense output at 1,000 pages/month stays under $750 ex-paper across three full years."
+    },
+    {
+      "type": "table",
+      "caption": "ET-M1170 Coverage Stress Test at 1,000 Pages/Month (100% B&W, OEM Epson 532)",
+      "headers": [
+        "Coverage Tier",
+        "Multiplier",
+        "Effective Ink CPP",
+        "Supply+Maint CPP",
+        "36-Mo Refill Bottles",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard",
+          "1.00x",
+          "0.38¢",
+          "0.47¢",
+          "5 bottles ($114.95)",
+          "$426.35",
+          "$680.94"
+        ],
+        [
+          "10% Dense Contracts",
+          "1.85x",
+          "0.71¢",
+          "0.80¢",
+          "10 bottles ($229.90)",
+          "$541.30",
+          "$795.89"
+        ],
+        [
+          "20% Heavy Forms",
+          "3.40x",
+          "1.30¢",
+          "1.39¢",
+          "19 bottles ($436.81)",
+          "$748.21",
+          "$1,002.80"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume vs. Brother HL-L2460DW & HP LaserJet Pro 4001dw"
+    },
+    {
+      "type": "p",
+      "text": "In monochrome office procurement, the ET-M1170 competes directly against compact and workgroup B&W lasers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother HL-L2460DW ($159 upfront, 36 ppm, TN830XL + DR830 drum):** The Brother laser saves $120 upfront, but its **3.80¢/page OEM CPP** (including $124.99 DR830 drum replacements every 15,000 pages) creates a **3.33¢/page operating disadvantage**. Using our [Break-Even Volume Calculator](/printer-break-even-volume-calculator/), the ET-M1170 breaks even at **3,608 pages** on OEM supplies (3.6 months at 1,000/mo) or **8,719 pages** on compatible supplies—and saves **$1,100.51** over 36 months at 1,000/mo OEM ($680.94 vs. $1,781.45 all-in).",
+        "**vs. HP LaserJet Pro 4001dw ($289 upfront, 42 ppm, HP 148X):** Because the ET-M1170 is **$10 cheaper upfront** ($279 vs. $289) AND **1.79¢/page cheaper on OEM supplies** (0.47¢ vs. 2.26¢), it wins on total cost from **Page 1**—trading off 20 ppm tank speed against the HP's 42 ppm laser engine.",
+        "**Energy & Circuit Bonus:** Without a high-wattage thermal fuser, the ET-M1170 avoids the brief 800W–1,100W power spikes that trip older office UPS battery backups or shared space-heater circuits."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules & 20 lb vs. 24 lb Duplex Paper Math",
+      "text": "Under the Magnuson-Moss Warranty Act, third-party Epson 532 pigment bottles cannot void your hardware warranty unless Epson proves they caused a printhead fault. That said, OEM 532 ink costs only $114.95 over three years at 1,000 pages/month (saving just $55 with compatible bottles), so OEM ink is easy to justify. On paper, 20 lb bulk copy stock costs 0.707¢/page duplex ($254.59 over 3 years at 1,000/mo)—over 60% of the ET-M1170's total operating expense—while 24 lb 98-bright duplex stock costs 1.196¢/page duplex ($430.63)."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Decision Steps for Monochrome Desks"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Choose ET-M1170 over a mono laser when volume exceeds 150 pages/month",
+          "text": "Above 150 pages/month, you avoid the $2.40/month idle purge penalty and break even against a $159 Brother HL-L2460DW inside 4–24 months depending on volume."
+        },
+        {
+          "name": "Stick with a $159 mono laser if you print sporadic batches under 120 pages/month",
+          "text": "If a printer sits idle for three weeks at a time, dry toner never clogs and needs zero maintenance purges."
+        },
+        {
+          "name": "Step up to the ET-M2170 ($349) if your desk needs copy/scan glass",
+          "text": "Paying $70 more upfront for the ET-M2170 keeps identical 11,000-page inbox ink and 0.47¢/page Epson 532 math while adding flatbed scanning and copying."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Weighing the ET-M1170 against the Brother HL-L2460DW or HP LaserJet Pro 4001dw? Run your monthly monochrome page count in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the Epson EcoTank ET-M1170 really cheaper over 3 years than a $159 Brother HL-L2460DW laser?",
+      "a": "Yes—after just 3,608 OEM pages (or 8,719 compatible pages). While the Brother HL-L2460DW starts $120 cheaper upfront, its 700-page starter cartridge runs dry quickly and TN830XL toner plus DR830 drum replacements push OEM CPP to 3.80¢/page. At 1,000 pages/month, the ET-M1170 saves $1,100.51 over three years ($680.94 vs. $1,781.45 all-in)."
+    },
+    {
+      "q": "How many replacement ink bottles does the ET-M1170 need in three years?",
+      "a": "At 250 pages/month (9,000 pages over 36 months), it needs zero replacement bottles because Epson includes 11,000 pages of Epson 532 pigment ink in the box. At 1,000 pages/month (36,000 pages), you buy five 6,000-page bottles ($114.95 OEM)."
+    },
+    {
+      "q": "Why does the ET-M1170 cost more per page at 100 pages/month than at 250 pages/month?",
+      "a": "Printing below 120 pages/month activates periodic head-cleaning purges modeled at $2.40/month ($86.40 over 3 years) to keep the pigment nozzles wet. That raises 100/mo supply+maintenance CPP to 2.87¢ vs. 0.47¢ at 250+ pages/month."
+    },
+    {
+      "q": "Does the ET-M1170 use a separate drum unit like Brother mono lasers?",
+      "a": "No. Ink tank printers have no imaging drum or fuser. Instead, the ET-M1170 uses a user-replaceable Epson T04D1 waste ink maintenance box ($12.99, rated around 30,000 pages) and a permanent piezoelectric printhead."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-532-mono-bottle",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j4535dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l2460dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

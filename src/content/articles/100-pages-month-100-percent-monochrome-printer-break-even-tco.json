@@ -1,0 +1,278 @@
+{
+  "slug": "100-pages-month-100-percent-monochrome-printer-break-even-tco",
+  "pillar": "monthly-print-volume-break-even-guides",
+  "path": "/monthly-print-volume-break-even-guides/100-pages-month-100-percent-monochrome-printer-break-even-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "100 pages per month 100% monochrome printer cost break even",
+  "title": "100 Pages/Mo (100% Monochrome): Mono Laser vs. EcoTank Break-Even TCO",
+  "seoTitle": "100 Pages/Mo (100% B&W): Mono Laser vs. EcoTank Break-Even TCO",
+  "metaDescription": "100 pages/mo 100% mono: Brother HL-L2460DW ($303 OEM / $239 compat) beats ET-M1170 ($394) & ET-3850 ($494) by avoiding $86.40 purges. Run TCO calculator.",
+  "excerpt": "For pure black-and-white offices printing 100 pages per month, buying an EcoTank or a 50 ppm workgroup laser never pays back inside 36 months. Discover why a $159 duplex mono laser beats cheaper $119 simplex units and $279+ supertanks alike.",
+  "quickAnswer": "At 100 monochrome pages per month (3,600 pages over 3 years), the $159 Brother HL-L2460DW wins 3-year OEM TCO at $303.45 ($239.45 with chipped TN830XL compatible toner)—beating the $119 simplex Brother HL-L2405W ($347.93 OEM), the $129 HP LaserJet M110w ($397.92 OEM), the $279 Epson EcoTank ET-M1170 ($394.10), and the $379 EcoTank ET-3850 ($494.10). Linear break-even for an ET-M1170 or HL-L5210DW sits past 12,950 pages (more than 10.8 years).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-to-medium shot of a US small-office legal desk featuring a compact black-and-white duplex laser printer producing crisp US Letter pleadings beside a high-yield black toner box and a sealed 500-sheet copy paper ream, natural daylight through blinds, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Compact black-and-white duplex laser printer on a US legal desk beside US Letter documents and reserve toner"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 100 Monochrome Pages/Month Is Compact Duplex Laser Territory"
+    },
+    {
+      "type": "p",
+      "text": "Solo attorneys, medical billing desks, notary stations, and warehouse shipping offices printing **100 monochrome pages per month** (3,600 black-and-white sheets over 36 months) face three common procurement traps: overbuying an expensive **ink tank**, overbuying a **50 ppm workgroup laser**, or underbuying a **$119–$129 simplex laser** with tiny starter toner and no automatic two-sided printing."
+    },
+    {
+      "type": "p",
+      "text": "At 3,600 total pages over three years, capital cost dominates per-page savings. Because **100 pages/month sits under the 120-page ink tank threshold**, any EcoTank loses **$2.40 per month ($86.40 over 3 years)** in head-cleaning purge ink—completely erasing its bottle cost advantage while adding dry-nozzle downtime risk."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Monochrome TCO & Break-Even Comparison (100 Pages/Month)"
+    },
+    {
+      "type": "p",
+      "text": "Every printer below is modeled across **36 months** at **5% ISO/IEC 19752 coverage** using **20 lb bulk US Letter paper** ($6.80/ream). Automatic duplexers apply our 0.52 sheet-reduction factor (**0.71 cents/page**), whereas single-sided simplex models pay the full **1.36 cents/page** sheet cost."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO at 100 Pages/Mo (100% B&W, 5% ISO, 20 lb Paper)",
+      "headers": [
+        "Printer & Supply Mode (Modeled Retail)",
+        "Inbox / Repl. Yield",
+        "All-In CPP (OEM / Compat)",
+        "Year 1 Cash",
+        "Year 2 Cash",
+        "3-Yr TCO (OEM / Compat)"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L2460DW** Duplex ($159, 36 ppm)",
+          "700 / 3,000 (TN830XL)",
+          "4.51¢ / 2.37¢",
+          "$266.48",
+          "$284.96",
+          "**$303.45** / **$239.45**"
+        ],
+        [
+          "**Brother HL-L2405W** Simplex ($119, 30 ppm)",
+          "700 / 1,200 (TN830 OEM)",
+          "6.36¢ / 2.93¢",
+          "$195.31",
+          "$271.62",
+          "**$347.93** / **$219.95**"
+        ],
+        [
+          "**HP LaserJet M209dw** Duplex ($159, 30 ppm)",
+          "700 / 2,400 (HP 134X)",
+          "4.17¢ / 2.17¢",
+          "$250.48",
+          "$259.01",
+          "**$350.44** / **$254.44**"
+        ],
+        [
+          "**Canon imageCLASS LBP122dw** ($149, 30 ppm)",
+          "700 / 2,500 (Canon 071H)",
+          "4.31¢ / 1.99¢",
+          "$247.48",
+          "$256.01",
+          "**$354.44** / **$238.44**"
+        ],
+        [
+          "**Brother MFC-L2820DW** Duplex MFP ($249, 36 ppm)",
+          "700 / 3,000 (TN830XL)",
+          "4.51¢ / 2.37¢",
+          "$356.48",
+          "$374.96",
+          "**$393.45** / **$329.45**"
+        ],
+        [
+          "**Epson EcoTank ET-M1170** Mono Tank ($279, 20 ppm)",
+          "11,000 / 6,000",
+          "3.58¢ / 3.40¢",
+          "$317.37",
+          "$355.73",
+          "**$394.10** / **$394.10**"
+        ],
+        [
+          "**HP LaserJet M110w** Simplex ($129, 21 ppm)",
+          "300 / 950 (HP 141A)",
+          "7.15¢ / 3.99¢",
+          "$200.31",
+          "$326.61",
+          "**$397.92** / **$277.92**"
+        ],
+        [
+          "**Brother HL-L5210DW** Workgroup ($319, 50 ppm)",
+          "3,000 / 6,000 (TN920XL)",
+          "3.33¢ / 1.67¢",
+          "$332.02",
+          "$345.04",
+          "**$493.05** / **$393.05**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** Color Tank ($379, 15 ppm)",
+          "7,500 / 7,500",
+          "3.45¢ / 3.33¢",
+          "$417.37",
+          "$455.73",
+          "**$494.10** / **$494.10**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The **$159 Brother HL-L2460DW** delivers an unmistakable OEM victory at **$303.45**—and drops to **$239.45** with a single chipped compatible **TN830XL** cartridge ($24.99). After its 700-page starter cartridge finishes in **Month 8**, one 3,000-page TN830XL supplies **3,700 total pages**—lasting all the way through Month 36 with 100 pages to spare. Meanwhile, **$30.00** in amortized **DR830** drum cost ($124.99 / 15,000 pages) and **$25.46** in duplex paper complete the 3-year total."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why the $119 HL-L2405W and $129 HP M110w Cost More in OEM Mode",
+      "text": "Budget buyers often grab the **$119 Brother HL-L2405W** or **$129 HP LaserJet M110w** to save $30 to $40 upfront. Both lack automatic duplexing, immediately inflating 3-year paper spend from **$25.46 to $48.96**. Worse, the M110w ships with a tiny **300-page inbox toner** and forces **four 950-page HP 141A OEM replacements** (Months 4, 13, 23, and 32 = $219.96), pushing 3-year TCO to **$397.92**—nearly $95 more than the HL-L2460DW. Similarly, the HL-L2405W forces three 1,200-page TN830 OEM purchases ($149.97), landing at **$347.93 OEM**."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Math: Why Mono Tanks and Workgroup Lasers Never Pay Back"
+    },
+    {
+      "type": "p",
+      "text": "Procurement managers sometimes consider stepping up to a **$279 Epson EcoTank ET-M1170** monochrome supertank or a **$319 Brother HL-L5210DW** (50 ppm workgroup laser) for lower per-page supply rates. At 100 pages/month, the linear break-even math rejects both upgrades:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ET-M1170 vs. HL-L2460DW**: $120 upfront difference divided by a 0.93-cent net all-in CPP gap (after $2.40/month idle purge overhead) equals **12,953 pages—129.5 months (10.8 years)** to break even.",
+        "**HL-L5210DW vs. HL-L2460DW**: $160 upfront difference divided by a 1.17-cent all-in CPP gap equals **13,652 pages—136.5 months (11.4 years)** to break even. The workgroup laser finishes Year 3 at **$493.05 OEM ($393.05 compatible)**—wasting **$153.60 to $189.60**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice also how the **HP LaserJet M209dw** ($159, 2,400-page HP 134X) and **Canon imageCLASS LBP122dw** ($149, 2,500-page Canon 071H) lose their 3-year OEM race against the HL-L2460DW. Because 700 + 2,400 = 3,100 (and 700 + 2,500 = 3,200) falls short of 3,600 pages, both printers require a **second OEM toner cartridge** in Year 3, raising OEM TCO to **$350.44** and **$354.44**."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage & Paper Sensitivity: Dense Legal Contracts and 24 lb Paper"
+    },
+    {
+      "type": "p",
+      "text": "Dense legal pleadings and tax schedules average **10% coverage (1.85x)** rather than 5% ISO memos, while heavy forms reach **20% coverage (3.40x)**. Here is how 36-month OEM totals shift when coverage or paper grade increases:"
+    },
+    {
+      "type": "table",
+      "caption": "36-Month OEM Sensitivity: Coverage & Paper Grade at 100 Pages/Mo (100% B&W)",
+      "headers": [
+        "Printer Model (OEM Supplies)",
+        "5% ISO / 20 lb",
+        "10% Dense / 20 lb",
+        "20% Heavy / 20 lb",
+        "5% ISO / 24 lb"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L2460DW** (Duplex)",
+          "$303.45",
+          "$392.44",
+          "$570.42",
+          "$321.04"
+        ],
+        [
+          "**Brother HL-L2405W** (Simplex)",
+          "$347.93",
+          "$447.91",
+          "$697.86",
+          "$381.77"
+        ],
+        [
+          "**HP LaserJet M209dw** (Duplex)",
+          "$350.44",
+          "$433.43",
+          "$599.41",
+          "$368.04"
+        ],
+        [
+          "**Epson EcoTank ET-M1170** (Duplex)",
+          "$394.10",
+          "$394.10",
+          "$417.09",
+          "$411.70"
+        ],
+        [
+          "**HP LaserJet M110w** (Simplex)",
+          "$397.92",
+          "$562.89",
+          "$892.83",
+          "$431.76"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the **10% dense legal contract** column: the **Brother HL-L2460DW ($392.44)** still edges out the **Epson EcoTank ET-M1170 ($394.10)** with zero risk of dried ink, while the simplex **HL-L2405W** climbs to **$447.91** ($381.77 on 24 lb paper at 5% ISO—$60.73 costlier than the HL-L2460DW's $321.04). Only at extreme **20% heavy black coverage** does the ET-M1170's 11,000-page starter bottle ($417.09) beat the HL-L2460DW OEM ($570.42)—and a chipped compatible **TN830XL 2-pack** keeps the Brother around **$314** even at 20% coverage."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "DR830 Drum Longevity & Magnuson-Moss Rules",
+      "text": "At 100 pages per month, the separate **DR830** drum unit inside the Brother HL-L2460DW and MFC-L2820DW (15,000-page lifespan) lasts **12.5 years**—so you only pay its $30.00 amortized wear in TCO models without buying a replacement drum in Years 1–3. Paired with a chipped compatible **TN830XL 2-pack**, you store 6,000 sealed pages legally protected by the **Magnuson-Moss Warranty Act**."
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Procurement Plan for 100-Page/Month B&W Desks"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Choose Auto-Duplex Over a $119–$129 Simplex Unit",
+          "text": "Paying $159 for the **Brother HL-L2460DW** saves **$23.50 in 20 lb paper** ($33.84 in 24 lb paper) and unlocks 3,000-page TN830XL cartridges, saving **$44 to $94** in OEM TCO over 3 years."
+        },
+        {
+          "name": "Step Up to MFC-L2820DW Only If You Need an ADF Scanner",
+          "text": "If reception needs copying and 50-sheet ADF scanning, the **$249 Brother MFC-L2820DW ($393.45 OEM / $329.45 compatible)** shares the exact same TN830XL and DR830 supply stack."
+        },
+        {
+          "name": "Add One Chipped TN830XL 2-Pack for Multi-Year Peace of Mind",
+          "text": "Buying a single chipped compatible **TN830XL 2-pack** drops 3-year cost to **$239.45** and gives your office 6,700 total pages—enough for **5.5 years** of uninterrupted printing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact monthly monochrome volume and paper weight into our 3-Year TCO Calculator to confirm your break-even crossover."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what monthly monochrome volume does a workgroup laser or EcoTank beat a Brother HL-L2460DW?",
+      "a": "Steady-state break-even between the $159 Brother HL-L2460DW (4.51 cents OEM CPP) and the $319 Brother HL-L5210DW (3.33 cents OEM CPP) is 13,652 pages—meaning you need roughly 380+ B&W pages per month over 36 months to break even. Similarly, the $279 EcoTank ET-M1170 requires 12,953 pages at low-volume CPP and should not be purchased below 120 pages/month."
+    },
+    {
+      "q": "Why does the Brother HL-L2460DW beat the HP LaserJet M209dw over 3 years at 100 pages/month?",
+      "a": "Both printers cost $159 upfront and include 700-page starter cartridges, but Brother's OEM TN830XL yields 3,000 pages ($88.99) while HP's OEM 134X yields 2,400 pages ($82.99). At 3,600 total pages, the Brother buys only one replacement cartridge ($303.45 TCO), whereas the HP runs dry at 3,100 pages and requires a second cartridge ($350.44 TCO)."
+    },
+    {
+      "q": "Does compatible TN830XL toner dry out if we only print 100 pages a month?",
+      "a": "No. Laser toner is dry static polymer powder, not liquid ink. Both installed cartridges and sealed spare TN830XL packs remain stable for 3 to 5+ years in a normal climate-controlled US office, and the Magnuson-Moss Warranty Act protects your right to use chipped compatible cartridges."
+    },
+    {
+      "q": "Is 24 lb duplex paper worth the extra cost at 100 pages per month?",
+      "a": "Yes for client-facing offices. With automatic duplexing (0.52 sheet factor), upgrading from 20 lb bulk paper ($6.80/ream) to 24 lb 98-bright duplex laser paper ($11.50/ream) raises 3-year HL-L2460DW OEM TCO from $303.45 to $321.04—an extra $17.59 across 36 months ($0.49/month) for substantially stiffer, less transparent double-sided contracts."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-tn830xl-compatible-2pk",
+    "epson-ecotank-et-3850"
+  ],
+  "related": [
+    "/monthly-print-volume-break-even-guides/",
+    "/monthly-print-volume-break-even-guides/2000-pages-month-90-10-bw-color-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/2000-pages-month-50-50-bw-color-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/3000-pages-month-70-30-bw-color-printer-break-even-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "300-pages-month-seasonal-tax-peak-printer-break-even-tco",
+  "pillar": "monthly-print-volume-break-even-guides",
+  "path": "/monthly-print-volume-break-even-guides/300-pages-month-seasonal-tax-peak-printer-break-even-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "300 pages per month seasonal peak cadence printer cost break even",
+  "title": "300 Pages/Mo (Seasonal Tax Peak Cadence): Printer TCO & Break-Even",
+  "seoTitle": "300 Pages/Mo Seasonal Tax Peak: Printer TCO & Break-Even",
+  "metaDescription": "300 pages/mo seasonal tax-peak printer TCO & break-even: 2,500-page Q1 surges vs. 7 quiet months costing $50.40 in tank purges. Model your cadence now.",
+  "excerpt": "An accounting office or property tax desk averaging 300 pages per month (3,600/year) concentrates 2,500 pages into February–April and 550 into Q4 while printing under 120 pages for seven quiet months. Learn how $50.40 in ink-tank idle purges, February starter exhaustion, and 50 ppm queue speed shift the 3-year winner.",
+  "quickAnswer": "With 300 pages/month concentrated into 2,500-page Q1 tax surges and October extensions, seven quiet months per year fall under 120 pages/month and penalize ink tanks by $50.40 in idle purges over 36 months. That reduces the Epson EcoTank ET-M1170's edge ($415.50) over a compatible-toner Brother HL-L2460DW ($425.33) to just $9.83—making dry monochrome lasers the safest operational choice.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Realistic photograph of a US small accounting firm desk during tax season showing a sleek monochrome workgroup laser printer beside tall sorted stacks of US Letter 8.5x11 financial statements, binder clips, and an ergonomic monitor, natural window daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Accounting firm desk during tax season with a monochrome laser printer beside tall US Letter financial printout stacks"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 300 Pages/Month Seasonal Surges Punish Both Under-Built Lasers and Ink Tanks"
+    },
+    {
+      "type": "p",
+      "text": "Averaging **300 pages per month** (**3,600 pages/year**, or **10,800 pages over 36 months**) sounds modest—until **1,000 pages hit in March alone** after a five-month summer lull of **75 pages/month**. In US CPA practices, estate planning offices, and school or HOA administration desks, spiky Q1 and Q4 billing cadences expose two opposite failure modes."
+    },
+    {
+      "type": "p",
+      "text": "Liquid ink tanks suffer **seven months per year** below the **120-page monthly idle threshold**, burning **$50.40** in automatic head-cleaning purges over 36 months and risking dried nozzles right before October 15 tax extensions. Conversely, entry lasers with **700-page inbox cartridges** die mid-February unless stocked upfront. Model this spiky profile alongside steady runs in our [3-Year TCO Calculator](/printer-cost-per-page-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Verified 12-Month Seasonal Surge Schedule (3,600 Pages/Year)"
+    },
+    {
+      "type": "table",
+      "caption": "300 Pages/Mo Annual Average Broken Into Peak Filing & Quiet Off-Season Months",
+      "headers": [
+        "Seasonal Period",
+        "Monthly Print Load",
+        "Annual Share",
+        "Tank Idle Status (<120/mo)",
+        "3-Year Purge Cost ($2.40/quiet mo)"
+      ],
+      "rows": [
+        [
+          "January (W-2 / 1099 Prep)",
+          "80 pages",
+          "2.2%",
+          "Below 120 floor (1 mo)",
+          "$7.20"
+        ],
+        [
+          "February – April (Tax Surge: 800 / 1,000 / 700)",
+          "700–1,000 pages/mo",
+          "69.4% (2,500 pg)",
+          "Above 120 floor (Active)",
+          "$0.00"
+        ],
+        [
+          "May – September (Summer Lull: 75/mo x 5)",
+          "75 pages/mo",
+          "10.4% (375 pg)",
+          "Below 120 floor (5 mos)",
+          "$36.00"
+        ],
+        [
+          "October (Q4 Extension Filing)",
+          "400 pages",
+          "11.1%",
+          "Above 120 floor (Active)",
+          "$0.00"
+        ],
+        [
+          "November (Pre-Year-End Quiet)",
+          "95 pages",
+          "2.6%",
+          "Below 120 floor (1 mo)",
+          "$7.20"
+        ],
+        [
+          "December (Year-End Statements)",
+          "150 pages",
+          "4.2%",
+          "Above 120 floor (Active)",
+          "$0.00"
+        ],
+        [
+          "**36-Month Total (10,800 Pages)**",
+          "**300/mo avg**",
+          "**100% (3,600/yr)**",
+          "**7 Quiet Months / Year**",
+          "**$50.40 Idle Purge Penalty**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Seasonal TCO & Starter Exhaustion Timing (10,800 Pages)"
+    },
+    {
+      "type": "p",
+      "text": "The benchmark below tracks both **100% B&W** and **90/10 B&W-color** options across this exact 7-quiet-month schedule on **20 lb duplex copy paper** (**$76.38** over 36 months) at **5% ISO** coverage."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Seasonal Tax-Peak TCO (300/Mo Avg, 7 Quiet Months/Yr <120 Pages, 5% ISO)",
+      "headers": [
+        "Printer Model & Workload",
+        "Modeled Retail / Inbox",
+        "Starter Runs Dry",
+        "Idle Purge (36 Mo)",
+        "3-Yr OEM TCO",
+        "3-Yr Compat TCO"
+      ],
+      "rows": [
+        [
+          "**Canon imageCLASS LBP122dw** (B&W, 30 ppm)",
+          "$149 / 700 pg",
+          "Month 2 (Feb Surge)",
+          "$0.00",
+          "$675.33",
+          "**$385.33**"
+        ],
+        [
+          "**Epson EcoTank ET-M1170** (B&W Tank, 20 ppm)",
+          "$279 / 11,000 pg",
+          "Never (36+ mo)",
+          "**$50.40**",
+          "**$415.50**",
+          "$415.50"
+        ],
+        [
+          "**Brother HL-L2460DW** (B&W Duplex, 36 ppm)",
+          "$159 / 700 pg",
+          "Month 2 (Feb Surge)",
+          "$0.00",
+          "$681.33",
+          "**$425.33**"
+        ],
+        [
+          "**Brother HL-L5210DW** (B&W 50 ppm Workgroup)",
+          "$319 / 3,000 pg",
+          "**Month 10** (October)",
+          "$0.00",
+          "$706.16",
+          "$506.16"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (90/10 Pigment Tank)",
+          "$349 / 6k + 14k",
+          "Month 22 (Yr 2)",
+          "**$50.40**",
+          "**$517.49**",
+          "$501.49"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (90/10 Color Tank)",
+          "$379 / 7.5k + 6k",
+          "Month 26–27 (Yr 3)",
+          "**$50.40**",
+          "$534.49",
+          "$525.49"
+        ],
+        [
+          "**Brother HL-L3280CDW** (90/10 Color Laser)",
+          "$299 / 1k + 1k",
+          "Month 3 (Mar Peak)",
+          "$0.00",
+          "$1,118.73",
+          "$632.73"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (90/10 Color MFP)",
+          "$499 / 1.5k + 1k",
+          "Month 3 (Mar Peak)",
+          "$0.00",
+          "$1,318.73",
+          "$832.73"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 7 Quiet Months Erase the Monochrome Tank Advantage",
+      "text": "Paying **$50.40** in summer and off-season idle purges narrows the **Epson EcoTank ET-M1170** ($415.50) to just **$9.83** below a compatible-toner **Brother HL-L2460DW** ($425.33)—and **$30.17 more expensive** than a compatible **Canon LBP122dw** ($385.33). Meanwhile, in a **90% B&W / 10% color** seasonal firm, a **Canon MAXIFY GX4020** ($517.49 OEM) or **EcoTank ET-3850** ($534.49) still beats even compatible color lasers ($632.73–$832.73), provided you run a weekly nozzle check from May through November."
+    },
+    {
+      "type": "h2",
+      "text": "Peak-Month Queue Throughput: 1,000 Pages in March"
+    },
+    {
+      "type": "p",
+      "text": "When 1,000 pages pile up across 20 tax-filing days in March (often in 60-to-120-page bursts as clients arrive for signatures), printer speed and inbox longevity determine staff overtime:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Brother HL-L2460DW (36 ppm, 700-pg Starter)**: Exhausts its starter cartridge mid-February during the 800-page ramp-up—requiring a **TN830XL 2-pack** pre-staged in January. Prints 1,000 pages in **28 minutes** of total engine time.",
+        "**Brother HL-L5210DW (50 ppm, 3,000-pg Starter)**: Survives January (80), February (800), March (1,000), and April (700) on the factory inbox cartridge, lasting until **Month 10 (October)** before needing its first **$134.99 TN920XL** (or **$34.99** compatible). Cuts March print queue waits to **20 minutes** total.",
+        "**Epson EcoTank ET-M1170 / ET-3850 (20 / 15 ppm)**: Needs **50 to 67 minutes** of engine time across 1,000 March pages and slows noticeably in double-sided duplex mode while pigment or dye ink dries between passes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "10% Dense Tax Forms: Why Starter Math Changes Again"
+    },
+    {
+      "type": "p",
+      "text": "Tax forms, 1040 schedules, and depreciation tables typically land near **10% dense coverage** (**1.85x** factor). At 10% density, the HL-L2460DW's 700-page starter yields only **378 pages**, dying in the first half of February—while the HL-L5210DW's 3,000-page starter shrinks to **1,622 pages**, running dry mid-March. Stocking high-yield compatible cartridges ahead of February keeps dense-form TCO at **$500.30** on the HL-L2460DW compared with **$948.30** OEM. Test dense-form coverage in our [Break-Even Volume Calculator](/printer-break-even-volume-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Procurement Playbook for 300-Page/Month Average Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Buy Dry Monochrome Laser for 100% B&W Tax & Billing",
+          "text": "Select the **Brother HL-L2460DW** paired with chipped **TN830XL** cartridges (**$425.33** 3-year TCO) to avoid **$50.40** in off-season ink purges and summer nozzle drying."
+        },
+        {
+          "name": "Stock Two Chipped TN830XL Cartridges Before February 1",
+          "text": "Expect the 700-page starter to expire in February. Having a 2-pack (6,000 pages total) on the shelf covers Year 1 and Year 2 tax seasons with zero emergency office-supply trips."
+        },
+        {
+          "name": "Handle 90/10 Seasonal Color Carefully If Using a Supertank",
+          "text": "If you need in-house color covers and pick a **MAXIFY GX4020** or **EcoTank ET-3850**, automate a 1-page CMYK test print every Monday from May through November to protect the printhead."
+        },
+        {
+          "name": "Upgrade to 24 lb Duplex Paper for Signed Client Copies",
+          "text": "Spending **$52.79** extra over 36 months on 24 lb duplex laser stock keeps double-sided client tax copies legible with zero show-through."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your spiky Q1/Q4 monthly page schedule and compatible toner savings inside our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much do quiet summer months penalize an ink tank at a 300-page/month seasonal average?",
+      "a": "With seven months per year falling below 120 pages/month (January, May–September, and November), an ink tank triggers $2.40 per quiet month in head-cleaning purge overhead—totaling $50.40 over 36 months and bringing EcoTank ET-M1170 TCO to $415.50 versus $425.33 on a compatible Brother HL-L2460DW."
+    },
+    {
+      "q": "When does the Brother HL-L2460DW starter toner run out in a seasonal tax firm?",
+      "a": "With 80 pages in January and 800 pages in February, the 700-page inbox starter expires during Month 2 (February)—and even earlier in February if you print 10% dense tax schedules. Always unbox a spare TN830XL alongside the printer."
+    },
+    {
+      "q": "Is the Brother HL-L5210DW worth upgrading to for 1,000-page March surges?",
+      "a": "For speed and convenience, yes: its 3,000-page starter survives all of Q1 and lasts until Month 10 (October), and 50 ppm clears client packets fast. Financially over 36 months, however, it costs $706.16 OEM ($506.16 compatible) versus $681.33 OEM ($425.33 compatible) on the HL-L2460DW."
+    },
+    {
+      "q": "What if our seasonal firm prints 90% B&W and 10% color during tax season?",
+      "a": "Even after absorbing $50.40 in off-season purge waste, a Canon MAXIFY GX4020 ($517.49 OEM) or Epson EcoTank ET-3850 ($534.49 OEM) still beats a Brother HL-L3280CDW color laser ($1,118.73 OEM / $632.73 compatible)—just set a weekly test-page schedule during summer."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-tn830xl-compatible-2pk",
+    "epson-ecotank-et-3850"
+  ],
+  "related": [
+    "/monthly-print-volume-break-even-guides/",
+    "/monthly-print-volume-break-even-guides/4000-pages-month-70-30-bw-color-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/4000-pages-month-100-percent-monochrome-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/5000-pages-month-50-50-bw-color-printer-break-even-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

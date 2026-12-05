@@ -1,0 +1,256 @@
+{
+  "slug": "epson-ecotank-et-4850-vs-hp-smart-tank-7602-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/epson-ecotank-et-4850-vs-hp-smart-tank-7602-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-4850 vs hp smart tank 7602 cost per page",
+  "title": "Epson EcoTank ET-4850 vs. HP Smart Tank 7602: 3-Year Cost & CPP Comparison",
+  "seoTitle": "Epson ET-4850 vs. HP Smart Tank 7602: 3-Yr TCO ($838 vs $810 OEM)",
+  "metaDescription": "Epson EcoTank ET-4850 vs. HP Smart Tank 7602 3-year TCO: compare 1.28¢ vs 1.29¢ all-in CPP, T04D1 box vs thermal heads, and $28 savings. Run TCO tool.",
+  "excerpt": "Both the $449 Epson EcoTank ET-4850 and $399 HP Smart Tank 7602 pack color touchscreens, fax, duplexing, and 1,500-page monthly duty ratings for small US offices. Our 36-month TCO audit compares their near-identical 1.28¢ vs. 1.29¢ all-in CPP against a critical long-term difference in printhead and waste-ink maintenance.",
+  "quickAnswer": "At 1,000 pages/month (70% B&W, 30% color) on 20 lb duplex US Letter paper, the Epson EcoTank ET-4850 posts 0.57¢ blended OEM supply-plus-maintenance CPP (1.28¢ all-in) vs. 0.59¢ (1.29¢ all-in) for the HP Smart Tank 7602. Because HP starts $50 lower upfront ($399 vs. $449) and bundles 8,000 color inbox pages, Smart Tank 7602 finishes 36 months $28.01 cheaper ($809.94 vs. $837.95)—and $102.99 cheaper on heavy 20% color flyers—though Epson counters with a user-replaceable T04D1 waste ink box.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic eye-level photograph of two sleek white and gray supertank multifunction office printers with color touchscreens and automatic document feeders placed side by side on a modern US clinic reception counter, four sealed ink refill bottles and crisp US Letter duplex paperwork nearby, soft daylight, zero text, zero words, zero brand logos, zero watermarks",
+    "alt": "Two supertank multifunction printers with color touchscreens and ink bottles side by side on a US office reception counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Feature Parity: Two 1,500-Page/Month Supertank MFPs Built for Front Desks"
+    },
+    {
+      "type": "p",
+      "text": "Small medical clinics, real estate offices, and property managers requiring a **color touchscreen, fax, Ethernet, auto-duplexing, and an ADF** without moving into $550+ commercial hardware typically narrow down to the **Epson EcoTank ET-4850** (**$449** modeled upfront) and **HP Smart Tank 7602** (**$399** modeled upfront). Both models top out at a **1,500-page/month recommended maximum** and run **15 ppm monochrome** (**8 ppm color** on Epson vs. **9 ppm color** on HP)."
+    },
+    {
+      "type": "p",
+      "text": "Their ink chemistry is identical in role too: both pair a **pigment black** bottle (for crisp plain-paper text) with **dye cyan, magenta, and yellow** bottles (`Epson 502` vs. `HP 32XL / 31`). Where their economics diverge slightly is in **inbox bottle allocation** and **service architecture**: Epson packs more black ink in the box (**7,500 black / 6,000 color**), whereas HP packs more color capacity (**6,000 black / 8,000 color**)."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-4850 vs. HP Smart Tank 7602: Hardware, Yield & CPP Comparison",
+      "headers": [
+        "Metric / Component",
+        "Epson EcoTank ET-4850 (502)",
+        "HP Smart Tank 7602 (32XL / 31)",
+        "Procurement Edge"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Price",
+          "$449.00",
+          "$399.00",
+          "HP starts $50 lower"
+        ],
+        [
+          "Speed & Duty Ceiling",
+          "15/8 ppm · 1,500/mo max",
+          "15/9 ppm · 1,500/mo max",
+          "Virtual tie (HP +1 ppm color)"
+        ],
+        [
+          "Inbox Yield (BK / CMY)",
+          "7,500 / 6,000 pages",
+          "6,000 / 8,000 pages",
+          "Epson +1.5k BK; HP +2k CMY"
+        ],
+        [
+          "OEM Bottle Refills",
+          "$18.99 (7.5k BK) / $44.99 (6k CMY)",
+          "$18.99 (6k BK) / $47.99 (8k CMY)",
+          "HP lower color CPP (0.92¢ vs 1.06¢)"
+        ],
+        [
+          "Compatible Bottle Refills",
+          "$9.99 (7.5k BK) / $19.99 (6k CMY)",
+          "$9.99 (6k BK) / $21.99 (8k CMY)",
+          "Raw compat: 0.19¢/0.52¢ vs 0.17¢/0.44¢"
+        ],
+        [
+          "Serviceable Wear Component",
+          "T04D1 Maint. Box ($12.99 / 25k)",
+          "User-Swappable Thermal Heads",
+          "Different failure-mode hedges"
+        ],
+        [
+          "Blended 70/30 CPP (OEM / Compat)",
+          "0.57¢ / 0.32¢ (1.28¢ / 1.03¢ All-In)",
+          "0.59¢ / 0.34¢ (1.29¢ / 1.05¢ All-In)",
+          "0.01¢–0.02¢/pg separation"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership: Why HP Holds a $25–$51 Lead"
+    },
+    {
+      "type": "p",
+      "text": "Under our standardized **70% B&W / 30% color mix** at **5% ISO coverage** with **20 lb bulk duplex paper** (**0.707¢/page**) and **$0.0009/page** tank maintenance amortization, the ET-4850 and Smart Tank 7602 post virtually identical blended CPP (**1.28¢ vs. 1.29¢ all-in**). Because HP's black bottle yields 6,000 pages versus Epson's 7,500 pages, the Smart Tank 7602 buys one extra $18.99 black refill at 500, 1,000, and 1,500 pages/month—yet HP's **$50 upfront discount** keeps it **$25.01 to $51.01 cheaper** across every tier."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Matrix: ET-4850 vs. Smart Tank 7602 (70% B&W / 30% Color, 5% ISO)",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "Supply Tier",
+        "Epson ET-4850 3-Yr TCO",
+        "HP Smart Tank 7602 3-Yr TCO",
+        "36-Month Winner"
+      ],
+      "rows": [
+        [
+          "100 / mo (70 / 30) — Idle",
+          "OEM",
+          "$564.10 (0 BK / 0 CMY)",
+          "$514.10 (0 BK / 0 CMY)",
+          "HP Smart Tank 7602 (-$50.00)"
+        ],
+        [
+          "500 / mo (350 / 150)",
+          "OEM",
+          "$611.49 (1 BK / 0 CMY)",
+          "$580.48 (2 BK / 0 CMY)",
+          "HP Smart Tank 7602 (-$31.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (All-In)",
+          "$837.95 (3 BK / 1 CMY)",
+          "$809.94 (4 BK / 1 CMY)",
+          "HP Smart Tank 7602 (-$28.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (Ex-Paper)",
+          "$583.36 ($101.96 ink)",
+          "$555.35 ($123.95 ink)",
+          "HP Smart Tank 7602 (-$28.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "Compatible",
+          "$785.95 ($49.96 ink)",
+          "$747.94 ($61.95 ink)",
+          "HP Smart Tank 7602 (-$38.01)"
+        ],
+        [
+          "1,500 / mo (1,050 / 450)",
+          "OEM",
+          "$1,064.42 (5 BK / 2 CMY)",
+          "$1,039.41 (6 BK / 2 CMY)",
+          "HP Smart Tank 7602 (-$25.01)"
+        ],
+        [
+          "2,000 / mo (1,400 / 600)",
+          "OEM (Over Duty)",
+          "$1,271.89 (6 BK / 3 CMY)",
+          "$1,220.88 (8 BK / 2 CMY)",
+          "HP Smart Tank 7602 (-$51.01)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month** (36,000 pages), the ET-4850 spends **$101.96** on 3 black and 1 CMY OEM refill (**$837.95** all-in), while the Smart Tank 7602 spends **$123.95** on 4 black and 1 CMY OEM refill (**$809.94** all-in)—a **$28.01** win for HP, or **$38.01** when buying compatible bottles ($747.94 vs. $785.95). Notice there is **no practical break-even crossover** inside 36 months at 70/30."
+    },
+    {
+      "type": "h2",
+      "text": "Piezo + Replaceable T04D1 Box vs. Swappable Thermal Printheads"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Two Opposite Maintenance Philosophies Behind Similar TCO",
+      "text": "The **HP Smart Tank 7602** uses **user-replaceable thermal printheads**—if a nozzle clogs badly after a two-week holiday shutdown, staff can snap in a replacement head without calling a technician, though its internal ink absorber is not user-serviceable. The **Epson ET-4850** uses a **permanent PrecisionCore piezo printhead** (no routine head replacements) paired with a **$12.99 user-replaceable T04D1 maintenance box** rated for ~25,000 pages."
+    },
+    {
+      "type": "p",
+      "text": "Equally important for budgeting: both models face the **under-120-page/month idle penalty** (**$2.40/month** or **$86.40 over 3 years**) to keep nozzles hydrated. If your office prints intermittently, compare both tanks against a monochrome laser in our [Brother HL-L2460DW vs. ET-3850 breakdown](/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-epson-ecotank-et-3850-3-year-cost/) or our [Brother MFC-L2820DW vs. ET-4850 audit](/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-epson-ecotank-et-4850-3-year-cost/)."
+    },
+    {
+      "type": "h2",
+      "text": "Heavy-Coverage Color Flyers and 24 lb Duplex Paper Impact"
+    },
+    {
+      "type": "p",
+      "text": "As color coverage rises from 5% ISO to **10% dense packets (1.85x)** and **20% graphics (3.40x)**, HP's **8,000-page color bottle yield** (vs. Epson's 6,000 pages) pulls ahead decisively—requiring fewer CMY refills over 36 months:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1,000/mo at 10% Dense Text + 24 lb Duplex Laser Paper:** Smart Tank 7602 totals **$1,090.87** (7 BK / 2 CMY refills) vs. ET-4850 at **$1,160.87** (6 BK / 3 CMY)—HP saves **$70.00**.",
+        "**1,000/mo at 20% Heavy Graphics + 28 lb Simplex Presentation Stock:** Smart Tank 7602 lands at **$2,185.22** (14 BK / 4 CMY) vs. ET-4850 at **$2,256.23** (11 BK / 6 CMY)—HP saves **$71.01**.",
+        "**600/mo Flyer Workload (200 B&W / 400 Color, 20% Coverage, 28 lb Simplex):** Smart Tank 7602 cuts 3-year TCO by **$102.99** (**$1,559.94** vs. **$1,662.93**), requiring 6 CMY sets vs. Epson's 8 CMY sets."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Magnuson-Moss Refill Rights & 24 lb Duplex Paper Budgeting",
+      "text": "Both Epson 502 and HP 32XL/31 tanks pour from unchipped bottles, avoiding cartridge firmware lockouts and retaining full Magnuson-Moss Warranty Act protections when using quality compatible inks. For double-sided client packets on either printer, upgrading from 20 lb copy paper ($254.59/36k pages) to 24 lb 98-bright duplex stock ($430.56/36k pages) adds $175.97 over three years and eliminates dye show-through."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Verdict: ET-4850 or Smart Tank 7602?"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Choose HP Smart Tank 7602 for Lowest 3-Year TCO & Color Flyers",
+          "text": "If your office prints 300 to 1,500 pages monthly with heavy color graphics, the $399 Smart Tank 7602 saves $25 to $103 over 36 months and lets staff swap thermal printheads themselves."
+        },
+        {
+          "name": "Choose Epson EcoTank ET-4850 for High-Page Longevity Around 1,000–1,500/Mo",
+          "text": "If your team prints consistently every week and expects to exceed 25,000–35,000 total pages, Epson's $12.99 user-replaceable T04D1 maintenance box prevents absorber-pad lockouts."
+        },
+        {
+          "name": "Verify Your Custom Color Mix in the Calculator",
+          "text": "Offices printing >85% monochrome text should test their exact B&W/color split in our [3-Year Cost Per Page Calculator](/printer-cost-per-page-calculator/) before buying."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact monthly B&W and color pages—plus 20 lb vs. 24 lb duplex paper—in our 3-Year TCO Calculator to compare the Epson ET-4850 and HP Smart Tank 7602."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which printer is cheaper over 3 years: Epson EcoTank ET-4850 or HP Smart Tank 7602?",
+      "a": "The HP Smart Tank 7602 finishes $25 to $51 cheaper over 36 months on 5% ISO workloads ($809.94 vs. $837.95 at 1,000 pages/month OEM) because it starts $50 lower upfront ($399 vs. $449) and both machines tie near 1.28¢–1.29¢ all-in CPP."
+    },
+    {
+      "q": "How do the Epson ET-4850 and HP Smart Tank 7602 differ on printhead and maintenance costs?",
+      "a": "The ET-4850 uses a permanent piezo printhead paired with a $12.99 user-replaceable T04D1 maintenance box (~25,000-page life). The Smart Tank 7602 uses user-swappable thermal printheads (easy DIY replacement if clogged) but lacks a user-replaceable waste-ink cartridge."
+    },
+    {
+      "q": "Which tank handles heavy 20% graphics flyers more economically?",
+      "a": "The HP Smart Tank 7602 saves $102.99 over three years at 600 heavy-coverage pages/month (200 B&W / 400 color, 28 lb stock) because HP 31 color bottles yield 8,000 ISO pages compared to 6,000 pages for Epson 502 CMY bottles."
+    },
+    {
+      "q": "Can I use third-party bottled ink in the ET-4850 or Smart Tank 7602 without voiding the warranty?",
+      "a": "Under the Magnuson-Moss Warranty Act, manufacturers cannot void a warranty solely for using third-party supplies unless they prove the ink damaged the machine. Compatible bottles trim 3-year ink spend at 1,000/mo from ~$102–$124 down to ~$50–$62, though OEM pigment black preserves the sharpest plain-paper text."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-4850",
+    "epson-502-oem-bottles",
+    "epson-ecotank-et-3850",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/replacing-cartridge-inkjets-with-laser-or-supertank/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-epson-ecotank-et-3850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-epson-ecotank-et-4850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

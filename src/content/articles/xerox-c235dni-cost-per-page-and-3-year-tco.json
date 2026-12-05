@@ -1,0 +1,314 @@
+{
+  "slug": "xerox-c235dni-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/xerox-c235dni-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "xerox c235/dni cost per page 3 year tco",
+  "title": "Xerox C235/DNI Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Xerox C235/DNI Cost Per Page & 3-Year TCO Audit",
+  "metaDescription": "Xerox C235/DNI CPP & 3-year TCO: 4.50¢ B&W, 20.10¢ color OEM including imaging kit, $1,833–$3,353 at 1,000 pg/mo. Run your print mix in our TCO calculator.",
+  "excerpt": "A 36-month cost audit of the $399 Xerox C235/DNI Color Laser All-in-One factoring in Xerox 006R04387 toner and its separate 30,000-page imaging kit. Learn how hidden drum amortization lifts its 3-year TCO against Brother and ink tanks.",
+  "quickAnswer": "At $399 upfront, the 24 ppm Xerox C235/DNI carries an all-in OEM cost per page of 4.50¢ B&W and 20.10¢ color once you include its separate $149.99 30,000-page Imaging Kit (0.50¢/page)—producing a steep 9.18¢ blended supply+drum CPP on a 70/30 mix (3.97¢ compatible). Over 36 months at 1,000 pages/month with 20 lb duplex paper, total TCO hits $3,353.46 OEM or $1,833.46 compatible.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic top-three-quarter view of a sleek compact blue-and-white color laser all-in-one printer beside a sealed imaging kit box and matte color proof sheets on a creative agency table in an American small business, balanced daylight from tall loft windows, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Compact blue-and-white color laser all-in-one printer beside an imaging drum kit box and color proof sheets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Xerox C235/DNI Hardware & Separate Imaging Kit Trap"
+    },
+    {
+      "type": "p",
+      "text": "The **Xerox C235/DNI** ($399 hardware benchmark) appeals to small US creative teams and remote-friendly offices seeking AirPrint, Wi-Fi Direct, auto-duplex US Letter/Legal output, and an ADF scanner in a tidy **24 ppm** all-in-one rated for up to 2,500 monthly pages. Inbox starter cartridges yield **1,500 B&W** and **1,000 color** pages."
+    },
+    {
+      "type": "p",
+      "text": "Unlike Canon and HP color lasers that integrate the drum inside every cartridge, Xerox separates toner from the drum assembly. Alongside **Xerox 006R04387** toner cartridges (3,000 black / 2,500 color), you must budget for the **Xerox Imaging Kit** ($149.99 rated for **30,000 pages**), which adds a permanent **0.50¢ per page** maintenance drag to every B&W and color sheet."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hidden $149.99 Imaging Kit Adds $449.97 at 2,500 Pages/Month",
+      "text": "Toner-only CPP comparisons understate Xerox C235/DNI expenses. Amortizing the **$149.99 Imaging Kit** across 30,000 pages adds **$45.00** over 36 months at 250/mo, **$179.99** at 1,000/mo, and **$449.97** (three full kits!) at 2,500/mo—raising both OEM and compatible running costs permanently."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Page Math: 006R04387 OEM vs. Compatible + Imaging Kit"
+    },
+    {
+      "type": "p",
+      "text": "Under ISO/IEC 19798 5% coverage, genuine **Xerox 006R04387 black** ($119.99 / 3,000 pages = 4.00¢) plus the **0.50¢ Imaging Kit** totals **4.50¢ per B&W page**. Adding the **Xerox CMY 3-pack** ($389.99 / 2,500 pages = 15.60¢ CMY) brings genuine color output to **20.10¢ per page**—resulting in a **9.18¢ blended supply+drum CPP** on a 70% B&W / 30% color mix."
+    },
+    {
+      "type": "p",
+      "text": "Using chipped compatible **006R04387 toner** ($49.99 black / 3,000 pages = 1.67¢; $149.99 color set / 2,500 pages = 6.00¢ CMY) drops toner expense sharply, but the 0.50¢ Imaging Kit floor still leaves compatible mono at **2.17¢/page**, compatible color at **8.17¢/page**, and blended supply+drum cost at **3.97¢/page**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Genuine Xerox 006R04387 Mono CPP:** 4.50¢/page (4.00¢ toner + 0.50¢ Imaging Kit).",
+        "**Genuine Xerox 006R04387 Color CPP:** 20.10¢/page (4.00¢ BK + 15.60¢ CMY + 0.50¢ Imaging Kit).",
+        "**Compatible 006R04387 Mono CPP:** 2.17¢/page (1.67¢ toner + 0.50¢ Imaging Kit).",
+        "**Compatible 006R04387 Color CPP:** 8.17¢/page (1.67¢ BK + 6.00¢ CMY + 0.50¢ Imaging Kit).",
+        "**20 lb Duplex Copy Paper:** 0.71¢/page ($0.0136/sheet × 0.52 duplex savings factor from a $6.80/ream case)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Cash-Flow & TCO Model (250 / 1,000 / 2,500 Pages/Month)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models discrete 36-month cash flows on a **70% B&W / 30% color** workload at **5% ISO coverage** with **20 lb duplex paper**, showing toner replacements, amortized Imaging Kit charges, and paper totals separately."
+    },
+    {
+      "type": "table",
+      "caption": "Xerox C235/DNI 3-Year TCO Audit (70% B&W / 30% Color, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume (36-Mo Total)",
+        "Supply Tier",
+        "Replacements (BK / CMY)",
+        "Year 1 → Year 2 → Year 3 Spend",
+        "Toner + Drum + Paper",
+        "3-Year TCO (No Paper)"
+      ],
+      "rows": [
+        [
+          "250/mo (9,000 pg)",
+          "Genuine OEM 006R04387",
+          "2 BK / 1 CMY",
+          "$555.21 → $981.41 → $1,137.62",
+          "$629.97 + $45.00 + $63.65",
+          "**$1,137.62** ($1,073.97)"
+        ],
+        [
+          "250/mo (9,000 pg)",
+          "Compatible 006R04387",
+          "2 BK / 1 CMY",
+          "$485.21 → $671.41 → $757.62",
+          "$249.97 + $45.00 + $63.65",
+          "**$757.62** ($693.97)"
+        ],
+        [
+          "1,000/mo (36,000 pg)",
+          "Genuine OEM 006R04387",
+          "8 BK / 4 CMY",
+          "$1,683.81 → $2,578.63 → $3,353.46",
+          "$2,519.88 + $179.99 + $254.59",
+          "**$3,353.46** ($3,098.87)"
+        ],
+        [
+          "1,000/mo (36,000 pg)",
+          "Compatible 006R04387",
+          "8 BK / 4 CMY",
+          "$993.81 → $1,438.63 → $1,833.46",
+          "$999.88 + $179.99 + $254.59",
+          "**$1,833.46** ($1,578.87)"
+        ],
+        [
+          "2,500/mo (90,000 pg)",
+          "Genuine OEM 006R04387",
+          "21 BK / 11 CMY",
+          "$3,161.04 → $5,533.09 → $8,295.13",
+          "$6,809.68 + $449.97 + $636.48",
+          "**$8,295.13** ($7,658.65)"
+        ],
+        [
+          "2,500/mo (90,000 pg)",
+          "Compatible 006R04387",
+          "21 BK / 11 CMY",
+          "$1,711.04 → $2,873.09 → $4,185.13",
+          "$2,699.68 + $449.97 + $636.48",
+          "**$4,185.13** ($3,548.65)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At 1,000 pages/month, compatible 006R04387 toner saves **$1,520.00** ($1,833.46 vs. $3,353.46). At 2,500 pages/month, compatible toner saves **$4,110.00**—yet even compatible 3-year spending reaches **$4,185.13** because 2,500-page yields force 21 black and 11 color cartridge swaps plus $449.97 in Imaging Kits."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Density (5% / 10% / 20%) & 24 lb Duplex Paper Costs"
+    },
+    {
+      "type": "p",
+      "text": "Creative teams proofing color layouts easily cross from 5% ISO into **10% dense** (1.85× toner draw) and **20% heavy graphics** (3.4× toner draw). Notice that the 0.50¢/page Imaging Kit stays fixed per physical sheet, while toner usage scales linearly with coverage."
+    },
+    {
+      "type": "table",
+      "caption": "Coverage Sensitivity at 1,000 Pages/Month (36,000 Pages Over 36 Months)",
+      "headers": [
+        "Page Coverage Density",
+        "OEM Blended Supply+Drum CPP",
+        "OEM 3-Year TCO (20 lb Duplex)",
+        "Compat Blended Supply+Drum CPP",
+        "Compat 3-Year TCO (20 lb Duplex)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard (Proofs / Memos)",
+          "9.18¢/page",
+          "$3,353.46",
+          "3.97¢/page",
+          "$1,833.46"
+        ],
+        [
+          "10% Dense Text (Decks / Charts)",
+          "16.56¢/page",
+          "$5,873.34",
+          "6.91¢/page",
+          "$2,833.34"
+        ],
+        [
+          "20% Heavy Graphics (Brochures)",
+          "30.01¢/page",
+          "$10,163.14",
+          "12.29¢/page",
+          "$4,533.14"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On paper, auto-duplexing 20 lb bulk stock ($6.80/ream) caps 3-year spend at **$254.59** at 1,000 pages/month instead of **$489.60** 1-sided. Creative offices printing double-sided proposals on **Hammermill 24 lb 98-bright laser paper** ($11.50/ream) add **+$43.99** at 250/mo, **+$175.97** at 1,000/mo, or **+$439.92** at 2,500/mo."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Benchmark: Xerox C235/DNI vs. Brother & Ink Tanks"
+    },
+    {
+      "type": "p",
+      "text": "How does the $399 Xerox C235/DNI stack up against the **$499 Brother MFC-L3780CDW** (31 ppm, TN229XL toner + DR229CL drum) and refillable color tanks like the [Canon MAXIFY GX2020](/cost-per-page-and-tco-benchmarks/canon-maxify-gx2020-cost-per-page-and-3-year-tco/), [Canon PIXMA G4270](/cost-per-page-and-tco-benchmarks/canon-pixma-g4270-cost-per-page-and-3-year-tco/), and [Brother InkBenefit Tank DCP-T720DW](/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/)?"
+    },
+    {
+      "type": "table",
+      "caption": "36-Month OEM Break-Even Matrix (70% B&W / 30% Color, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Printer Model",
+        "Upfront",
+        "80/mo Sporadic (2,880 pg)",
+        "250/mo (9,000 pg)",
+        "1,000/mo (36,000 pg)",
+        "2,500/mo (90,000 pg)"
+      ],
+      "rows": [
+        [
+          "**Xerox C235/DNI**",
+          "$399",
+          "$553.76",
+          "$1,137.62",
+          "$3,353.46",
+          "$8,295.13"
+        ],
+        [
+          "Brother MFC-L3780CDW (31 ppm)",
+          "$499",
+          "$519.37",
+          "$1,189.62",
+          "$3,621.45",
+          "$8,230.12"
+        ],
+        [
+          "[Canon MAXIFY GX2020](/cost-per-page-and-tco-benchmarks/canon-maxify-gx2020-cost-per-page-and-3-year-tco/) (Pigment Tank)",
+          "$279",
+          "$388.36",
+          "$396.73",
+          "$920.88",
+          "$1,912.20"
+        ],
+        [
+          "[Canon PIXMA G4270](/cost-per-page-and-tco-benchmarks/canon-pixma-g4270-cost-per-page-and-3-year-tco/) (Budget Tank)",
+          "$229",
+          "**$338.36**",
+          "**$319.74**",
+          "**$634.94**",
+          "**$1,265.35**"
+        ],
+        [
+          "[Brother DCP-T720DW](/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/) (Tank)",
+          "$319",
+          "$428.36",
+          "$390.75",
+          "$737.94",
+          "$1,375.35"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Xerox C235/DNI trades blows closely with the **Brother MFC-L3780CDW**: Brother's blended OEM CPP is 0.35¢ cheaper (8.83¢ vs. 9.18¢), yielding a theoretical **28,489-page break-even**, though discrete cartridge steps keep Xerox slightly lower at 1,000/mo ($3,353.46 vs. $3,621.45) before Brother crosses over in **Month 9 at 2,500/mo** ($8,230.12 vs. $8,295.13). Against ink tanks, however, Xerox has no cost advantage: the [Canon MAXIFY GX2020](/cost-per-page-and-tco-benchmarks/canon-maxify-gx2020-cost-per-page-and-3-year-tco/) ($279) is cheaper upfront and per page across all volumes, saving **$2,432.58** over 36 months at 1,000/mo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Track the 30,000-Page Imaging Kit Meter",
+          "text": "Add **$0.005/page** ($149.99 / 30,000) to every internal Xerox C235/DNI cost quote so your budget isn't blindsided in Year 2."
+        },
+        {
+          "name": "Compare Against 31 ppm Brother MFC-L3780CDW",
+          "text": "If you run compatible toner and want faster 31 ppm duplex output with single-pass ADF scanning, the Brother MFC-L3780CDW saves **$707.00** over Xerox at 2,500/mo compatible ($3,478.12 vs. $4,185.13)."
+        },
+        {
+          "name": "Move High-Coverage Color Proofs to an Ink Tank",
+          "text": "If color proofs exceed 300 pages/month at 10–20% density, offloading them to a [Canon MAXIFY GX2020](/cost-per-page-and-tco-benchmarks/canon-maxify-gx2020-cost-per-page-and-3-year-tco/) or [Brother DCP-T720DW](/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/) cuts color supply spend by over 80%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Warranty Compliance & Procurement Verdict"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Act & Separate Drum Maintenance",
+      "text": "Under the **Magnuson-Moss Warranty Act**, using chipped third-party 006R04387 toner does not void Xerox's US hardware warranty unless proven to cause damage. Always inspect whether a compatible drum/imaging kit is separately priced when comparing **Xerox C235/DNI** quotes against Canon integrated-drum engines."
+    },
+    {
+      "type": "p",
+      "text": "The **Xerox C235/DNI** fits small creative offices that specifically want Xerox security, AirPrint/Chromebook workflow polish, and crisp laser text at **150–400 pages/month**—particularly when paired with **Hammermill 24 lb laser stock**. Above 800 pages/month, Canon 069H color lasers or refillable pigment tanks deliver dramatically lower 3-year TCO."
+    },
+    {
+      "type": "cta",
+      "text": "Factor the $149.99 Imaging Kit into your monthly B&W and color volume using our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is the Xerox C235/DNI cost per page higher than expected?",
+      "a": "In addition to Xerox 006R04387 toner (3,000 black / 2,500 color pages), the C235/DNI uses a separate $149.99 Imaging Kit rated for 30,000 pages. That adds 0.50¢ per page to every print, pushing genuine OEM cost to 4.50¢ B&W, 20.10¢ color, and 9.18¢ blended on a 70/30 mix."
+    },
+    {
+      "q": "How much does compatible toner save on the Xerox C235/DNI?",
+      "a": "Chipped compatible 006R04387 cartridges ($49.99 black / $149.99 color set) cut blended supply+drum CPP from 9.18¢ to 3.97¢, saving $1,520.00 over 36 months at 1,000 pages/month ($1,833.46 vs. $3,353.46)."
+    },
+    {
+      "q": "How does the Xerox C235/DNI compare to the Brother MFC-L3780CDW?",
+      "a": "Both use separate 30,000-page drum/imaging assemblies. At 1,000 pages/month OEM, discrete cartridge steps leave the Xerox slightly cheaper ($3,353.46 vs. $3,621.45), whereas at 2,500 pages/month the faster 31 ppm Brother MFC-L3780CDW wins ($8,230.12 OEM vs. $8,295.13, or $3,478.12 vs. $4,185.13 compatible)."
+    },
+    {
+      "q": "Should a creative team buy the Xerox C235/DNI or a pigment ink tank?",
+      "a": "If you print 250+ pages/month with regular color charts or flyers, a pigment tank like the Canon MAXIFY GX2020 ($279 upfront, $920.88 OEM at 1,000/mo) beats the Xerox C235/DNI from Month 1 and saves $2,432.58 over three years—though note ink tanks run $2.40/month cleaning purges if left under 120 pages/month."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l3780cdw-color-laser",
+    "brother-tn229xl-4pack-compat",
+    "brother-dr229cl-drum-kit",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/canon-maxify-gx2020-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/canon-pixma-g4270-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "slug": "epson-ecotank-et-4850-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-4850-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-4850 cost per page 3 year tco",
+  "title": "Epson EcoTank ET-4850 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Epson EcoTank ET-4850 Cost Per Page & 3-Year TCO (Fax/Touch)",
+  "metaDescription": "Epson EcoTank ET-4850 3-year TCO audit: $449 upfront vs ET-3850, 0.57¢ blended supply CPP, and 606-page color laser break-even. Calculate your office spend.",
+  "excerpt": "A 36-month CFO audit of the Epson EcoTank ET-4850 covering its $449 upfront cost, Epson 502 ink economics, and head-to-head break-even against Brother color lasers and Canon's all-pigment MegaTank. Learn when its touchscreen and fax premium never pays back.",
+  "quickAnswer": "At a modeled $449 upfront price, the Epson EcoTank ET-4850 matches the ET-3850's exact consumable math—0.31¢ monochrome and 1.06¢ color OEM CPP including its T04D1 maintenance box (0.57¢ blended supply-plus-maintenance CPP at a 70/30 B&W/color mix, or 1.28¢ all-in with 20 lb duplex paper). With 7,500 black and 6,000 color inbox pages, 3-year TCO totals $457.10 ex-paper ($520.75 all-in) at 250 pages/month and $583.36 ex-paper ($837.95 all-in) at 1,000 pages/month—breaking even against the Brother MFC-L3720CDW color laser MFP at 606 pages, yet costing $70 more than the ET-3850 with zero ink savings.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angled view of a business color ink tank multifunction printer with a glowing color touchscreen panel, automatic document feeder, and front 250-sheet tray on a reception desk beside four ink bottles and a neat stack of US Letter forms, soft overhead LED office lighting, clean frame with no text, words, logos, or watermarks.",
+    "alt": "Business color ink tank multifunction printer with touchscreen and document feeder on a small-office reception desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ET-4850 Specs & The $70 Touchscreen-and-Fax Premium"
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-4850** sits at the top of Epson's standard **Epson 502** office tier at **$449 modeled upfront cost**. Under the hood, it shares the exact **15 ppm black / 8 ppm color** print engine, automatic duplexer, 250-sheet front cassette, 30-sheet ADF, **7,500 black / 6,000 color inbox bottles**, and **T04D1 maintenance box** ($12.99 / 25,000 pages) found in the $379 ET-3850. What your extra **$70 upfront** buys is a **2.4-inch color touchscreen**, **hardware fax modem** (still required in medical clinics, legal intake, and escrow offices), and a slightly higher **1,500-page recommended monthly maximum**."
+    },
+    {
+      "type": "p",
+      "text": "From a strict print-procurement standpoint, that $70 gap carries **zero consumable payback**. Both printers pour identical **Epson 502** ink—**pigment black** ($18.99 OEM / $9.99 compatible for 7,500 ISO pages) and **dye-based CMY** ($44.99 OEM / $19.99 compatible for 6,000 ISO pages)—yielding **0.31¢ mono / 1.06¢ color** OEM hardware-specific CPP (**0.19¢ / 0.52¢** compatible). Every dollar of that $70 premium passes straight through to 36-month Total Cost of Ownership."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Hardware Cost:** $449 upfront (adds color touchscreen + fax over the $379 ET-3850).",
+        "**Inbox Starter Yield:** Full 7,500 black / 6,000 color ISO/IEC 24711 pages.",
+        "**Print & Scan Specs:** 15/8 ppm, auto-duplex print, 250-sheet front tray, 30-sheet simplex ADF, Ethernet + Wi-Fi.",
+        "**Duty Ceiling:** 1,500 pages/month recommended monthly maximum.",
+        "**Maintenance Architecture:** Snap-in chipped Epson T04D1 waste ink box ($12.99 / 25,000 pages; modeled at $0.0009/page in our 3-Year TCO Calculator)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Volume Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Using the site's [3-Year TCO Calculator](/printer-cost-per-page-calculator/) assumptions—**70% B&W / 30% color mix**, **5% ISO coverage**, **20 lb bulk copy paper** ($0.0136/sheet, or **0.707¢/page** with the 0.52 duplex savings factor), discrete whole-bottle restocking after inbox ink runs out, and a **$2.40/month ($86.40/3-year)** idle head-cleaning purge penalty below 120 pages/month—here is the ET-4850's complete 3-year ledger."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-4850: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Tier",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "100 pages/mo (70/30)",
+          "OEM Epson 502",
+          "2.97¢",
+          "3.68¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$538.64",
+          "$564.10"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$457.10",
+          "$520.75"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$457.10",
+          "$520.75"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "3 BK / 1 CMY ($101.96)",
+          "$583.36",
+          "$837.95"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "3 BK / 1 CMY ($49.96)",
+          "$531.36",
+          "$785.95"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "8 BK / 4 CMY ($331.88)",
+          "$861.88",
+          "$1,498.36"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "8 BK / 4 CMY ($159.88)",
+          "$689.88",
+          "$1,326.36"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **250 pages/month** (9,000 total pages over 3 years), the ET-4850 never purchases a single replacement bottle—hardware ($449) and $8.10 of modeled T04D1 maintenance make up 100% of the **$457.10 ex-paper total** ($520.75 with 20 lb duplex paper). At **1,000 pages/month**, three black bottles and one color set ($101.96 OEM) bring 3-year all-in spend to **$837.95**—still under $24 per month including paper. Exceeding its 1,500-page duty ceiling at **2,500 pages/month** stretches the 8 ppm color engine, making the 25 ppm EcoTank Pro ET-5850 ($849) a far better fit for multi-user queues."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "CFO Check: ET-4850 ($449) vs. Canon MAXIFY GX4020 ($349) & ET-3850 ($379)",
+      "text": "If your office uses cloud e-faxing, buying the ET-3850 saves $70 immediately with identical 3-year ink math ($513.36 vs. $583.36 ex-paper at 1,000/mo). Even if you do require hardware fax and a touchscreen, benchmark the Canon MAXIFY GX4020 ($349 upfront, 18/13 ppm, all-pigment GI-26 bottles): at 1,000 pages/month, the GX4020 hits $509.36 ex-paper—$74 cheaper than the ET-4850 while adding water-resistant color ink."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers: 5% Invoices vs. 10% Tax Forms vs. 20% Brochures"
+    },
+    {
+      "type": "p",
+      "text": "Heavier page coverage compresses inbox longevity quickly. At **10% dense text** (1.85x), the ET-4850's 7,500/6,000 inbox supply lasts roughly 4,054 black and 3,243 color pages; at **20% heavy graphics** (3.40x), inbox coverage drops to 2,206 black and 1,765 color pages. Even so, low bottle pricing limits the 3-year OEM swing at 1,000 pages/month to $376.87 between 5% and 20% coverage."
+    },
+    {
+      "type": "table",
+      "caption": "ET-4850 Coverage Stress Test at 1,000 Pages/Month (700 B&W / 300 Color, OEM 502)",
+      "headers": [
+        "Coverage Tier",
+        "Factor",
+        "OEM Mono CPP",
+        "OEM Color CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard",
+          "1.00x",
+          "0.25¢",
+          "1.00¢",
+          "0.57¢",
+          "3 BK / 1 CMY",
+          "$583.36 / $837.95"
+        ],
+        [
+          "10% Dense Text",
+          "1.85x",
+          "0.47¢",
+          "1.86¢",
+          "0.98¢",
+          "6 BK / 3 CMY",
+          "$730.31 / $984.90"
+        ],
+        [
+          "20% Heavy Graphics",
+          "3.40x",
+          "0.86¢",
+          "3.41¢",
+          "1.72¢",
+          "11 BK / 6 CMY",
+          "$960.23 / $1,214.82"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume vs. Brother MFC-L3720CDW & HP OfficeJet Pro 9125e"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating the $449 ET-4850 against comparable fax-enabled MFPs highlights why upfront sticker price misleads small-office buyers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother MFC-L3720CDW Color Laser MFP ($399 upfront, TN229XL + DR229CL drum):** The Brother costs $50 less upfront, yet its 8.83¢/page blended OEM supply CPP (with DR229CL drum amortization) means the ET-4850 breaks even at **606 pages** on OEM supplies—or **1,936 pages** using third-party compatibles. Over 36 months at 1,000/mo OEM, the ET-4850 saves roughly **$2,783** in hardware-and-supply spend.",
+        "**vs. HP OfficeJet Pro 9125e ($249 upfront, HP 936e cartridges):** Because the 9125e starts $200 cheaper and runs 4.98¢/page OEM supply CPP, break-even extends to **4,532 pages** (OEM, ~4.5 months at 1,000/mo) or **7,847 pages** (compatible). At 1,000/mo over 3 years, the ET-4850 still saves **$1,205.47** ($837.95 vs. $2,043.42 all-in).",
+        "**vs. EcoTank Pro ET-5150 ($549 upfront, Epson 542 all-pigment):** The ET-5150 costs $100 more upfront and runs higher 0.87¢ blended OEM supply CPP, so you only move up to the ET-5150 if you need highlighter-proof pigment color and a 2,500/mo duty cycle."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Act & Paper Selection for Clinic/Legal Desks",
+      "text": "Under the Magnuson-Moss Warranty Act, third-party Epson 502 bottles cannot automatically void your hardware warranty unless Epson proves they caused damage. Still, OEM 502 ink costs just $101.96 over three years at 1,000 pages/month. Meanwhile, switching from 20 lb bulk paper (0.707¢/page duplex) to 24 lb 98-bright duplex stock (1.196¢/page duplex) adds $176.04 over 36 months at 1,000/mo—keep 20 lb in the cassette for faxes and internal filings, and reserve 24 lb for client handouts."
+    },
+    {
+      "type": "h2",
+      "text": "Deployment Decision Framework for Small-Office Managers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify whether analog fax is strictly required",
+          "text": "If your clinic, title office, or brokerage already routes faxes through VoIP or cloud fax, choose the ET-3850 ($379) and save $70 upfront with identical CPP."
+        },
+        {
+          "name": "Compare pigment durability if color pages get marked up",
+          "text": "Epson 502 uses pigment black for crisp contracts, but dye-based CMY inks can smear under highlighters. If color forms are handled heavily, evaluate the Canon MAXIFY GX4020 ($349) or EcoTank Pro ET-5150 ($549)."
+        },
+        {
+          "name": "Enforce weekly nozzle activity and duplex defaults",
+          "text": "Keep monthly volume above 120 pages to avoid $2.40/month purge waste, enable duplex printing by default to save 48% on paper spend, and stock one $12.99 T04D1 box before hitting 25,000 pages."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Testing the ET-4850 against a color laser MFP or checking your exact fax-and-color page split? Run your numbers in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Epson EcoTank ET-4850 print cheaper per page than the ET-3850?",
+      "a": "No. Both printers use identical Epson 502 ink bottles and the T04D1 maintenance box, producing the exact same 0.57¢/page blended OEM supply-plus-maintenance CPP (70/30 mix) and 1.28¢/page all-in CPP with 20 lb duplex paper. The ET-4850's $70 higher upfront price ($449 vs. $379) permanently increases 3-year TCO by $70 in exchange for a color touchscreen and fax modem."
+    },
+    {
+      "q": "How quickly does the ET-4850 break even against a $399 Brother MFC-L3720CDW color laser?",
+      "a": "Even though the Brother MFC-L3720CDW is $50 cheaper upfront, its 8.83¢/page blended OEM supply CPP (TN229XL toner plus DR229CL drum) vs. the ET-4850's 0.57¢/page produces an 8.26¢/page operating savings—paying back the $50 gap in just 606 pages on OEM supplies (or 1,936 pages on compatible supplies)."
+    },
+    {
+      "q": "What happens if an office prints only 80 to 100 pages per month on the ET-4850?",
+      "a": "Printing below 120 pages/month triggers frequent idle printhead cleaning cycles, adding an estimated $2.40/month ($86.40 over 36 months) in purged ink waste. At 100 pages/month, effective supply CPP jumps from 0.57¢ to 2.97¢—making a compact monochrome laser or shared workgroup printer more economical if color faxing is rare."
+    },
+    {
+      "q": "Can Legal (8.5x14) paper and 24 lb duplex stock run through the ET-4850?",
+      "a": "Yes. The ET-4850 supports US Letter (8.5x11) and Legal (8.5x14) paper and automatic two-sided printing. Using 24 lb 98-bright duplex laser paper ($11.50/ream, or 1.196¢/page duplex) prevents dye ink show-through on client packets, while 20 lb bulk copy paper (0.707¢/page duplex) minimizes routine office overhead."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-3850",
+    "epson-ecotank-et-4850",
+    "epson-502-oem-bottles",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/hp-smart-tank-7602-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

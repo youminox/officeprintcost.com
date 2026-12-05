@@ -1,0 +1,161 @@
+{
+  "slug": "resale-value-workgroup-laser-vs-used-inkjet",
+  "pillar": "printer-maintenance-lifespan-and-hidden-costs",
+  "path": "/printer-maintenance-lifespan-and-hidden-costs/resale-value-workgroup-laser-vs-used-inkjet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "used office laser printer resale value",
+  "title": "Resale Value After 3 Years: Workgroup Laser vs. Ink Tank",
+  "seoTitle": "Used Workgroup Laser vs. Ink Tank Resale Value After 3 Years",
+  "metaDescription": "Used office laser printer resale value: why workgroup lasers retain 25-40% after 36 months while ink tanks drop near $0. Run TCO math in our Calculator.",
+  "excerpt": "When a US office downsizes or upgrades after 36 months, a used monochrome workgroup laser still commands $120-$240 on the secondary market, while a used ink tank often sells for under $40—if it sells at all. Here is why residual value matters in net TCO.",
+  "quickAnswer": "After 36 months and 36,000 pages, a well-maintained workgroup laser retains roughly 25% to 40% of its original purchase price ($100 to $240) because dry toner does not dry out during storage or shipping. By contrast, used ink tank printers lose 85% to 95% of their value ($0 to $45 net) because wet ink spills in transit and buyers fear clogged permanent printheads.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a clean gray workgroup laser printer being packed into a cardboard shipping box on a US office supply table beside bubble wrap and a clipboard, natural indoor lighting, zero text or logos",
+    "alt": "Clean workgroup laser printer being prepared for resale on an office supply table"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Secondary Buyers Trust Used Lasers and Avoid Used Inkjets"
+    },
+    {
+      "type": "p",
+      "text": "Most 3-year Total Cost of Ownership (TCO) spreadsheets assume every printer has a $0 salvage value at Month 36. For used inkjets and refillable ink tanks, that assumption is accurate. For commercial-grade monochrome and color workgroup lasers, however, an active US secondary market (local office liquidators, eBay local pickup, and refurbished IT brokers) regularly pays $100 to $240 for clean 3-year-old units with under 50,000 pages on the odometer."
+    },
+    {
+      "type": "p",
+      "text": "The difference comes down to physics and transit risk. Dry laser toner is stable plastic powder sealed inside a removable cartridge; a laser printer can sit unplugged in a storage closet for six months or ride in the back of a delivery van without leaking or clogging. An ink tank printer holds liquid ink in open reservoirs and silicone tubes. Even with transport valves closed, shipping a used ink tank risks internal ink spills, airlocks in the supply lines, or dried nozzles if the previous owner let it sit idle."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Net TCO After Subtracting Residual Resale Value"
+    },
+    {
+      "type": "p",
+      "text": "To see how resale value shifts your net 3-year cost, consider a 1,000 page/month US office (36,000 pages over 36 months at 5% ISO coverage) printing on 20 lb bulk copy paper ($0.0136/sheet = $489.60). We compare a $599 workgroup monochrome laser against a $399 ink tank."
+    },
+    {
+      "type": "table",
+      "caption": "Net 36-Month TCO Including Estimated Year-3 Resale Recovery (36,000 Pages)",
+      "headers": [
+        "Financial Line Item",
+        "$599 Workgroup Mono Laser",
+        "$399 Business Ink Tank"
+      ],
+      "rows": [
+        [
+          "Upfront Hardware Price",
+          "$599.00",
+          "$399.00"
+        ],
+        [
+          "36-Month Ink / Toner Spend",
+          "$720.00 ($0.0200/pg)",
+          "$112.00 ($0.0031/pg)"
+        ],
+        [
+          "Drums / Maintenance Boxes",
+          "$180.00 (2x 15k drums)",
+          "$32.40 ($0.0009/pg)"
+        ],
+        [
+          "20 lb US Letter Paper (36,000 sheets)",
+          "$489.60",
+          "$489.60"
+        ],
+        [
+          "Gross 3-Year TCO",
+          "$1,988.60",
+          "$1,033.00"
+        ],
+        [
+          "Est. Year-3 Resale Recovery",
+          "-$180.00 (30% residual)",
+          "-$25.00 (local liquidator / $0 net)"
+        ],
+        [
+          "Net 3-Year TCO After Resale",
+          "$1,808.60 ($0.0502/pg)",
+          "$1,008.00 ($0.0280/pg)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Resale value does not make a workgroup laser cheaper than an ink tank at 1,000 pages/month—the ink tank's $0.0031/page consumable cost still wins by $800.60 net. However, for offices that require laser speed (35–45 ppm), crisp 10% dense-text contracts, or occasional bursts after weeks of idle time, recovering $180 at Year 3 cuts your effective hardware depreciation from $16.64/month down to $11.64/month."
+    },
+    {
+      "type": "h2",
+      "text": "What Maximizes a Workgroup Laser's Year-3 Resale Price"
+    },
+    {
+      "type": "p",
+      "text": "Commercial IT liquidators and small-office buyers check three things before making an offer on a used laser printer: total page count on the configuration report, remaining drum life (such as a Brother DR830 drum percentage), and clean internal condition."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Print a physical Usage / Configuration Page showing total impressions under 50,000 and healthy fuser/drum percentages.",
+        "Keep the original power cord, second paper tray, and manual bypass guides—missing trays cut resale offers by 40%.",
+        "Protect the fuser board from utility spikes with a Tripp Lite Isobar surge strip so the unit passes power-on self-tests cleanly.",
+        "Sell locally (Facebook Marketplace, Craigslist, or regional office liquidators) to avoid $45–$75 UPS ground shipping fees on a 30-to-45 lb chassis."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Never Ship a Used Ink Tank With Full Reservoirs",
+      "text": "If you ever sell or relocate an EcoTank or MegaTank, keep it upright in a car for local pickup. Parcel carriers tilt boxes upside down, flooding the internal sponge and ruining the mainboard."
+    },
+    {
+      "type": "h2",
+      "text": "When Residual Value Changes the Lease-vs-Buy Math"
+    },
+    {
+      "type": "p",
+      "text": "If your firm is a temporary project office (construction trailer, 24-month political campaign, or seasonal tax practice) expecting to liquidate equipment after 18 to 36 months, buying a $450–$650 workgroup laser outright and reselling it for $180–$240 beats both short-term copier leases and buying a disposable inkjet. Most 36-month small-office copier leases lock you into $65 to $110 monthly base payments plus per-click overages and $200+ end-of-term return shipping fees, whereas owning a workgroup laser lets you exit cleanly whenever the project wraps."
+    },
+    {
+      "type": "p",
+      "text": "Furthermore, if your office runs 24 lb duplex laser paper ($0.023/sheet) with automatic duplexing enabled (0.52 paper savings factor), keeping the paper path clean and free of cheap 20 lb filler dust ensures the pickup rollers still feed reliably at Month 36. A used laser that passes a live 10-page duplex test in front of a local buyer commands top-tier resale pricing without requiring a service tune-up, whereas a neglected ink tank with clogged nozzles or a full T04D1 maintenance box is almost always valued at $0."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact 3-year gross and net TCO—including hardware depreciation and supply costs—in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do used EcoTank or MegaTank printers sell for so little after 3 years?",
+      "a": "Buyers cannot verify whether a used ink tank's permanent printhead is partially clogged or whether aftermarket ink was mixed in the tanks without running a live nozzle check, and shipping wet tanks risks fatal spills."
+    },
+    {
+      "q": "What page count is considered 'low mileage' on a used workgroup laser?",
+      "a": "For a 35–45 ppm small-office workgroup laser rated for 50,000 to 100,000 pages of duty life, anything under 30,000 to 40,000 total impressions commands top resale value."
+    },
+    {
+      "q": "Should I install a brand-new drum or toner cartridge right before selling a used laser?",
+      "a": "Usually no. Spending $95 on a new OEM drum or $90 on a new toner rarely adds $90 to your resale price; instead, clean the corona wire, wipe the rollers, and sell it with whatever usable life remains."
+    },
+    {
+      "q": "Does a factory reset wipe sensitive client data before reselling an office MFP?",
+      "a": "Yes—always perform a full NVRAM / factory network reset to clear stored Wi-Fi passwords, scan-to-email SMTP credentials, and fax logs before handing off any used printer."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-dr830-drum-unit",
+    "tripp-lite-surge-laser-safe",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/printer-maintenance-lifespan-and-hidden-costs/",
+    "/printer-maintenance-lifespan-and-hidden-costs/laser-fuser-1000w-peak-draw-office-circuit-math/",
+    "/printer-maintenance-lifespan-and-hidden-costs/adf-scanner-hinge-and-pad-wear-hidden-costs/",
+    "/printer-maintenance-lifespan-and-hidden-costs/warranty-length-1-year-vs-3-year-canon-brother/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

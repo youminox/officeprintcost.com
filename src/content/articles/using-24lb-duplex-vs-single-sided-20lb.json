@@ -1,0 +1,176 @@
+{
+  "slug": "using-24lb-duplex-vs-single-sided-20lb",
+  "pillar": "office-print-cost-reduction-strategies",
+  "pillarName": "Office Print Cost Reduction Strategies",
+  "path": "/office-print-cost-reduction-strategies/using-24lb-duplex-vs-single-sided-20lb/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "24lb double sided vs 20lb single sided cost",
+  "title": "24 lb Duplex vs. 20 lb Single-Sided Paper: Which Actually Costs Less?",
+  "seoTitle": "24 lb Duplex vs. 20 lb Single-Sided Paper: True Cost Per Page Math",
+  "metaDescription": "Does 24 lb duplex beat 20 lb single-sided? At $0.023 vs $0.0136/sheet, duplexing cuts sheet volume 52% to save $11.40 per 1,000 pages. Run our TCO tool.",
+  "excerpt": "Many US offices avoid 24 lb laser paper because it costs $11.50 per ream instead of $6.80 for 20 lb copy paper. Yet pairing 24 lb stock with automatic duplexing cuts sheet consumption by 52%, making it cheaper per printed document while eliminating show-through.",
+  "quickAnswer": "At 2026 US benchmark pricing, 24 lb duplex laser paper ($0.023/sheet, $11.50/ream) printed double-sided beats 20 lb copy paper ($0.0136/sheet, $6.80/ream) printed single-sided. Using the standard 0.52 duplex sheet factor, 1,000 impressions on 24 lb duplex consume 520 sheets costing $11.96—saving $1.64 per 1,000 pages compared to $13.60 for 1,000 single-sided 20 lb sheets, while delivering 98-bright opacity with zero bleed-through.",
+  "readingMinutes": 6,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small office print station comparing two open reams of bright white US Letter paper next to a monochrome laser printer tray, crisp double-sided printed contracts stacked neatly, natural office lighting, zero text or logos",
+    "alt": "Comparison of 24 lb duplex laser paper and 20 lb copy paper beside a laser printer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Procurement Paradox: Expensive Paper Can Cost Less Per Document"
+    },
+    {
+      "type": "p",
+      "text": "Office supply buyers naturally gravitate toward the lowest price per ream: $6.80 per 500-sheet ream ($0.0136/sheet) for a 10-ream case of 20 lb (75 gsm) copy paper, versus $11.50 per ream ($0.023/sheet) for 24 lb (90 gsm) 98-bright duplex laser paper. On a raw per-sheet basis, 24 lb paper costs 69% more."
+    },
+    {
+      "type": "p",
+      "text": "The catch is what happens in real offices when you load thin 20 lb paper into an auto-duplex printer. Text and dark tables from Side A bleed visibly through to Side B, causing staff to manually override the driver back to single-sided (simplex) printing on client contracts, proposals, and reports. Once staff disable duplexing, your sheet count doubles."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Paper Cost Math: 1,000 to 50,000 Impressions"
+    },
+    {
+      "type": "p",
+      "text": "Because odd-numbered documents (1-page memos, 3-page letters) still consume a full physical sheet on the final page, real-world office duplexing reduces sheet consumption by a 0.52 factor (a 48% sheet reduction, rather than a theoretical 50%). Applying that 0.52 duplex factor to our benchmark paper rates reveals the true cost across three workflows."
+    },
+    {
+      "type": "table",
+      "caption": "Paper Spend Comparison Across 36 Months (1,000 Pages/Month = 36,000 Impressions)",
+      "headers": [
+        "Paper & Print Mode",
+        "Cost Per Sheet",
+        "Physical Sheets Used (36,000 Impr.)",
+        "3-Year Paper Spend"
+      ],
+      "rows": [
+        [
+          "20 lb Case Paper — Single-Sided",
+          "$0.0136",
+          "36,000 sheets",
+          "$489.60"
+        ],
+        [
+          "24 lb Duplex Laser — Auto-Duplex (0.52x)",
+          "$0.0230",
+          "18,720 sheets",
+          "$430.56"
+        ],
+        [
+          "20 lb Case Paper — Auto-Duplex (0.52x)",
+          "$0.0136",
+          "18,720 sheets",
+          "$254.59"
+        ],
+        [
+          "28 lb Presentation — Single-Sided",
+          "$0.0360",
+          "36,000 sheets",
+          "$1,296.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The Two-Tier Paper Rule for Maximum Savings",
+      "text": "Use 20 lb bulk case paper ($0.0136/sheet) with auto-duplex enforced for internal drafts, packing slips, and accounting logs ($254.59 over 36,000 impressions). Reserve 24 lb 98-bright duplex paper ($430.56) for client-facing contracts, dual-sided color charts, and heavy-coverage reports—never 28 lb presentation stock unless printing formal board decks."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Benefits of 24 lb Duplex Beyond Sheet Price"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "50% lower USPS postage on mailed packets: A 10-page contract printed single-sided on 20 lb paper weighs roughly 1.6 oz (extra postage tier), whereas 5 sheets of 24 lb duplex weigh roughly 0.96 oz—staying under the 1 oz First-Class stamp threshold.",
+        "Fewer fuser jams on high-speed lasers: 24 lb (90 gsm) sheet stiffness resists curling after passing through a 350°F laser fuser twice during auto-duplexing.",
+        "Half the filing cabinet footprint: Cutting physical sheet count by 48% halves binder thickness, shred-bin pickups, and storage space."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Does Toner or Ink Cost Change with 24 lb Paper?"
+    },
+    {
+      "type": "p",
+      "text": "Toner and ink consumption per impression stays identical whether you print single-sided or double-sided—1,000 pages of 10% dense text still use 1,000 impressions of toner. However, on pigment ink tank printers, 24 lb paper absorbs duplex ink far more cleanly without cockling (rippling), which prevents costly double-sided reprints caused by smeared pages or head strikes against curled paper edges."
+    },
+    {
+      "type": "p",
+      "text": "Brightness and opacity also matter for client perception and scanning accuracy. Standard 20 lb copy paper typically measures 92 bright with lower opacity, meaning dark bar charts or signature blocks on the reverse side cast faint gray shadows. By contrast, 24 lb 98-bright laser paper is engineered with higher fiber density and surface smoothness so dual-sided proposals look crisp, feed reliably through 50-sheet ADF scanners like the Ricoh ScanSnap iX1600 without double-feeds, and never look like budget drafts."
+    },
+    {
+      "type": "h2",
+      "text": "When Single-Sided 20 lb Paper Still Makes Sense"
+    },
+    {
+      "type": "p",
+      "text": "There are three narrow exceptions where single-sided 20 lb stock remains practical: warehouse packing slips taped to outward shipping cartons, tear-off customer counter receipts, and legal court filings in jurisdictions that explicitly mandate one-sided US Letter or Legal submissions. Outside those exceptions, defaulting every workstation to two-sided printing is the single easiest zero-capex cost cut available to a US small office."
+    },
+    {
+      "type": "h2",
+      "text": "How to Lock In Duplex Savings Across Your Office"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Set Duplex as the Global Print-Driver Default",
+          "text": "Configure every Windows and macOS workstation to default to 'Two-Sided (Long-Edge Binding)' so staff must opt out rather than opt in."
+        },
+        {
+          "name": "Step 2: Buy 20 lb in 10-Ream Cases for Internal Work",
+          "text": "Stock a 5,000-sheet case of Hammermill Copy Plus 20 lb paper on a rolling printer cabinet to lock in $0.0136/sheet."
+        },
+        {
+          "name": "Step 3: Assign 24 lb Paper to Client-Facing Trays",
+          "text": "If your printer has a dual-tray setup, load Tray 1 with 20 lb internal stock and Tray 2 with 24 lb 98-bright stock for client proposals."
+        },
+        {
+          "name": "Step 4: Track Ream Consumption Quarterly",
+          "text": "Count empty ream wrappers every 90 days; a successful duplex rollout should cut case reorders nearly in half."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 20 lb case paper vs. 24 lb duplex laser paper at your exact monthly volume in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 24 lb duplex paper really cheaper than 20 lb single-sided paper?",
+      "a": "Yes. At $0.023/sheet with a 0.52 duplex factor, 1,000 impressions on 24 lb duplex cost $11.96 in paper versus $13.60 for 1,000 single-sided sheets of 20 lb paper ($0.0136/sheet)—saving $1.64 per 1,000 pages."
+    },
+    {
+      "q": "Why does duplexing save 48% of sheets instead of 50%?",
+      "a": "Odd-numbered print jobs (1-page emails, 3-page invoices, 5-page briefs) leave the back of the final sheet blank. Across mixed office print jobs, real-world duplexing averages a 0.52 sheet factor (48% savings)."
+    },
+    {
+      "q": "Can I run 20 lb paper double-sided to save even more?",
+      "a": "Yes, for internal drafts, packing slips, and B&W text-only memos, 20 lb duplex cuts paper cost to $7.07 per 1,000 impressions. For heavy charts or client contracts, 24 lb prevents show-through."
+    },
+    {
+      "q": "Does 24 lb paper jam less in laser printers?",
+      "a": "During automatic two-sided printing, the sheet reverses through the fuser path twice. The added stiffness of 24 lb (90 gsm) paper reduces heat curl and paper jams compared to lightweight 20 lb stock."
+    }
+  ],
+  "amazonProductIds": [
+    "scansnap-ix1600-duplex-scanner",
+    "printer-stand-rolling-cabinet",
+    "hammermill-20lb-copy-10ream-case"
+  ],
+  "related": [
+    "/office-print-cost-reduction-strategies/",
+    "/office-print-cost-reduction-strategies/avoiding-fedex-ups-retail-print-shop-markups/",
+    "/office-print-cost-reduction-strategies/setting-up-scan-to-folder-cuts-copying/",
+    "/office-print-cost-reduction-strategies/scheduling-weekly-printhead-nozzle-health-page/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "cost-per-page-and-tco-benchmarks",
+    "name": "Printer Cost Per Page & 3-Year TCO Benchmarks",
+    "shortName": "3-Year TCO",
+    "group": "informational",
+    "count": 75,
+    "description": "Independent cost-per-page (CPP) and 36-month Total Cost of Ownership (TCO) audits for 75 popular US small-office laser, ink tank, and multifunction printers."
+  },
+  {
+    "slug": "laser-vs-ink-tank-comparisons",
+    "name": "Laser vs. Ink Tank TCO Comparisons",
+    "shortName": "Laser vs. Tank",
+    "group": "informational",
+    "count": 70,
+    "description": "Head-to-head 3-year financial comparisons between monochrome/color laser printers and high-capacity EcoTank, MegaTank, and Smart Tank models."
+  },
+  {
+    "slug": "monthly-print-volume-break-even-guides",
+    "name": "Monthly Print Volume & Break-Even Guides",
+    "shortName": "Break-Even Math",
+    "group": "informational",
+    "count": 65,
+    "description": "Exact page-count break-even thresholds showing when paying more upfront for a lower-CPP printer or XL toner pays off in US small offices."
+  },
+  {
+    "slug": "small-office-printing-costs-by-industry",
+    "name": "Small-Office Printing Costs by US Industry",
+    "shortName": "US Industries",
+    "group": "informational",
+    "count": 65,
+    "description": "Tailored monthly print budgets, paper specs, and laser vs. supertank cost breakdowns for US law firms, CPAs, medical clinics, real estate teams, and contractors."
+  },
+  {
+    "slug": "page-yield-iso-standards-and-coverage-math",
+    "name": "Page Yield, ISO Standards & Coverage Math",
+    "shortName": "ISO & Coverage",
+    "group": "informational",
+    "count": 55,
+    "description": "How ISO/IEC 19752, 19798, and 24711 5% page yields translate to real 10%–35% office contracts, spreadsheets, duplex printing, and ink head cleanings."
+  },
+  {
+    "slug": "oem-vs-compatible-consumable-economics",
+    "name": "OEM vs. Compatible Consumable Economics",
+    "shortName": "OEM vs. Compat",
+    "group": "informational",
+    "count": 55,
+    "description": "3-year dollar impact of OEM vs. third-party compatible and remanufactured toner, HP+ firmware dynamics, Magnuson-Moss warranty rules, and subscription traps."
+  },
+  {
+    "slug": "office-print-cost-reduction-strategies",
+    "name": "Office Print Cost Reduction Strategies",
+    "shortName": "Cost Reduction",
+    "group": "informational",
+    "count": 60,
+    "description": "Actionable policies to cut small-office printing spend by 30%–55%: duplex/grayscale defaults, fleet consolidation, owning vs. copier MPS leases, and ADF digitization."
+  },
+  {
+    "slug": "printer-maintenance-lifespan-and-hidden-costs",
+    "name": "Printer Maintenance, Lifespan & Hidden Costs",
+    "shortName": "Hidden Costs",
+    "group": "informational",
+    "count": 55,
+    "description": "Long-term hidden expenses over 3–5 years: drum units, fusers, transfer belts, ink waste maintenance boxes, printhead drying risks, and repair vs. replace thresholds."
+  },
+  {
+    "slug": "best-small-office-printers",
+    "name": "Best Small-Office Printers (Amazon US)",
+    "shortName": "Office Printers",
+    "group": "transactional",
+    "count": 65,
+    "description": "Amazon US buyer guides and transactional hardware reviews for monochrome lasers, color lasers, EcoTank Pro, MAXIFY MegaTank, and 11x17 small-office printers."
+  },
+  {
+    "slug": "compatible-and-oem-toner-cartridges",
+    "name": "Compatible & OEM Toner Cartridges (Amazon US)",
+    "shortName": "Toner Cartridges",
+    "group": "transactional",
+    "count": 85,
+    "description": "SKU-specific Amazon US buyer guides for high-yield Brother, HP, Canon, Kyocera, and Lexmark OEM and chipped compatible toner cartridges and multi-packs."
+  },
+  {
+    "slug": "ink-tank-bottles-and-high-yield-ink",
+    "name": "Ink Tank Bottles & High-Yield Ink (Amazon US)",
+    "shortName": "Ink Bottles",
+    "group": "transactional",
+    "count": 55,
+    "description": "Amazon US buyer guides for Epson 502/522/542, Canon GI-20/21/26, HP 31/32XL, Brother BTD60BK ink bottles, and ultra-high-yield business ink cartridges."
+  },
+  {
+    "slug": "drum-units-maintenance-boxes-and-parts",
+    "name": "Drum Units, Maintenance Boxes & Parts (Amazon US)",
+    "shortName": "Drums & Parts",
+    "group": "transactional",
+    "count": 45,
+    "description": "Amazon US replacement guides for Brother DR830/DR730/DR229CL drum units, waste toner containers, EcoTank/MegaTank maintenance boxes, rollers, and surge protection."
+  },
+  {
+    "slug": "office-printer-paper-and-print-station-gear",
+    "name": "Office Paper Cases & Print Station Gear (Amazon US)",
+    "shortName": "Paper & Gear",
+    "group": "transactional",
+    "count": 50,
+    "description": "Amazon US buyer guides for 5-ream and 10-ream 20 lb copy paper cases, 24 lb duplex laser paper, legal/ledger stock, printer stands, and duplex ADF scanners."
+  }
+]

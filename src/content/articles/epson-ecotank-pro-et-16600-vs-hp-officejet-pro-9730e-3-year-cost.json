@@ -1,0 +1,246 @@
+{
+  "slug": "epson-ecotank-pro-et-16600-vs-hp-officejet-pro-9730e-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/epson-ecotank-pro-et-16600-vs-hp-officejet-pro-9730e-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank pro et-16600 vs hp officejet pro 9730e cost per page",
+  "title": "Epson EcoTank Pro ET-16600 vs. HP OfficeJet Pro 9730e: 3-Year 11x17 Cost",
+  "seoTitle": "Epson ET-16600 vs. HP 9730e: 3-Yr 11x17 Cost ($1,526 vs $2,163 OEM)",
+  "metaDescription": "Epson ET-16600 vs. HP OfficeJet Pro 9730e 11x17 3-yr TCO: 1.57¢ vs 5.69¢ OEM CPP breaks even at 15,305 pages and saves $637 at 1k/mo. Run our Break-Even tool.",
+  "excerpt": "Comparing the $999 Epson EcoTank Pro ET-16600 against the $369 HP OfficeJet Pro 9730e Wide pits high-capex tank economics against a $630-cheaper 11x17 cartridge inkjet. While HP wins low-volume offices under 500 pages/month, Epson pays back in 15,305 pages and slashes 3-year OEM TCO by $637 to $2,960 on regular tabloid and graphics work.",
+  "quickAnswer": "At 1,000 pages/month (70% B&W, 30% color) at 5% ISO coverage, the Epson EcoTank Pro ET-16600 posts 0.86¢ blended OEM supply-plus-maintenance CPP (1.57¢ all-in) vs. 4.98¢ (5.69¢ all-in) on the HP OfficeJet Pro 9730e. Despite starting $630 higher ($999 vs. $369 modeled retail), the ET-16600 breaks even in 15,305 pages (Month 19 stepped) and saves $637.48 over 36 months OEM ($1,525.94 vs. $2,163.42)—or $2,960.27 on 20% heavy color plans.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-shot office photograph comparing a large dark gray wide-format pigment ink tank multifunction printer with ink bottles on the left and a compact white-and-gray wide-format cartridge inkjet printer with ink cartridges on the right on a US construction estimator table, rolled 11x17 blueprints and spreadsheets, natural daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Wide-format pigment ink tank printer next to a wide-format cartridge inkjet printer on a US construction estimator desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Wide-Format Capex vs. Cartridge Opex: $999 Tank vs. $369 HP 9730e"
+    },
+    {
+      "type": "p",
+      "text": "Construction estimators, civil engineering firms, and real estate brokerages buying an **11x17 wide-format multifunction printer** face a stark **$630 hardware spread** between the **$999 Epson EcoTank Pro ET-16600** and the **$369 HP OfficeJet Pro 9730e**. Both print **all-pigment CMYK ink** (resistant to rain smears and highlighters on jobsite schedules) and support automatic two-sided printing across US Letter, Legal, and 11x17 Ledger."
+    },
+    {
+      "type": "p",
+      "text": "Under the hood, however, they target very different monthly workloads. The ET-16600 runs **25/25 ppm** with a **3,300-page/month duty ceiling**, **4,500/2,800 inbox pigment bottles**, a **50,000-page C9345 maintenance box ($19.99)**, and **$29.99 / $74.99 Epson 542 refills**. The HP 9730e drops to **22/18 ppm** and an **1,800-page/month ceiling**, ships with tiny **600 black / 450 color starter cartridges**, and refills via **HP 936e** cartridges (**$69.99** for 2,500 black; **$119.99** for 1,650 color OEM)—producing **2.80¢ mono and 10.07¢ color raw OEM CPP**."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank Pro ET-16600 vs. HP OfficeJet Pro 9730e: Specs & Supply Economics",
+      "headers": [
+        "Benchmark Attribute",
+        "Epson EcoTank Pro ET-16600 (542)",
+        "HP OfficeJet Pro 9730e (936e)",
+        "Procurement Impact"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Price",
+          "$999.00",
+          "$369.00",
+          "HP saves $630 Day 1"
+        ],
+        [
+          "Speed & Monthly Duty Max",
+          "25/25 ppm · 3,300/mo max",
+          "22/18 ppm · 1,800/mo max",
+          "Epson built for 1.8x higher duty"
+        ],
+        [
+          "Inbox Starter Yield (BK / CMY)",
+          "4,500 / 2,800 pages",
+          "600 / 450 pages",
+          "HP runs dry in ~2–3 weeks at 1k/mo"
+        ],
+        [
+          "OEM Refill Cost & Yield",
+          "$29.99 (7.5k) / $74.99 (6k)",
+          "$69.99 (2.5k) / $119.99 (1.65k)",
+          "Raw OEM: 0.44¢/1.69¢ vs 2.80¢/10.07¢"
+        ],
+        [
+          "Compatible Supply Cost",
+          "$14.99 (7.5k) / $34.99 (6k)",
+          "$39.99 (2.5k) / $69.99 (1.65k)",
+          "Raw Compat: 0.24¢/0.82¢ vs 1.60¢/5.84¢"
+        ],
+        [
+          "Waste Ink / Head Architecture",
+          "Epson C9345 Box ($19.99 / 50k)",
+          "Integrated Cartridges ($0 sep. box)",
+          "C9345 = 0.04¢/pg (0.09¢ modeled)"
+        ],
+        [
+          "Blended 70/30 CPP (OEM / Compat)",
+          "0.86¢ / 0.46¢ (1.57¢ / 1.17¢ All-In)",
+          "4.98¢ / 2.87¢ (5.69¢ / 3.58¢ All-In)",
+          "4.12¢/pg OEM spread"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership & 15,305-Page Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "On our standardized **70% B&W / 30% color mix** at **5% ISO coverage** with **20 lb duplex US Letter paper** (**0.707¢/page**, isolating supply math before scaling to 11x17 Ledger sheets), Epson's **4.12¢/page OEM advantage** recovers its **$630 hardware premium** at **15,305 cumulative pages**—reaching **Month 19 stepped at 1,000 pages/month**, **Month 13 at 1,500/month**, and **Month 10 at 2,000/month**. Below ~500 pages/month, however, HP keeps the 36-month cash crown."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Matrix: ET-16600 vs. OfficeJet Pro 9730e (70% B&W / 30% Color, 5% ISO)",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "Supply Tier",
+        "Epson ET-16600 3-Yr TCO",
+        "HP 9730e 3-Yr TCO (Refills)",
+        "3-Yr Net Winner & Break-Even"
+      ],
+      "rows": [
+        [
+          "100 / mo (70 / 30) — Idle",
+          "OEM",
+          "$1,114.10 (0 BK / 0 CMY)",
+          "$584.44 (1 BK / 1 CMY)",
+          "HP wins (-$529.66)"
+        ],
+        [
+          "500 / mo (350 / 150)",
+          "OEM",
+          "$1,277.47 (2 BK / 1 CMY)",
+          "$1,206.22 (5 BK / 3 CMY)",
+          "HP wins (-$71.25 · 15,305-pg BE)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (All-In)",
+          "$1,525.94 (3 BK / 2 CMY)",
+          "$2,163.42 (10 BK / 7 CMY)",
+          "Epson saves $637.48 (Mo 19)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (Ex-Paper)",
+          "$1,271.35 ($239.95 ink)",
+          "$1,908.83 ($1,539.83 ink)",
+          "Epson saves $637.48"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "Compatible",
+          "$1,400.94 ($114.95 ink)",
+          "$1,513.42 ($889.83 ink)",
+          "Epson saves $112.48 (26,171 pgs)"
+        ],
+        [
+          "1,500 / mo (1,050 / 450)",
+          "OEM",
+          "$1,804.41 (5 BK / 3 CMY)",
+          "$3,000.64 (15 BK / 10 CMY)",
+          "Epson saves $1,196.23 (Mo 13)"
+        ],
+        [
+          "2,000 / mo (1,400 / 600)",
+          "OEM (Over HP Max)",
+          "$2,082.87 (7 BK / 4 CMY)",
+          "$3,837.85 (20 BK / 13 CMY)",
+          "Epson saves $1,754.98 (Mo 10)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month**, the HP 9730e buys **10 black and 7 CMY sets of OEM 936e cartridges ($1,539.83)**, pushing 3-year OEM TCO to **$2,163.42** vs. **$1,525.94** on the ET-16600 (**$637.48 savings**). Switching HP to third-party 936e cartridges trims its total to **$1,513.42**, yet the ET-16600 still pulls ahead at **26,171 pages (Month 30 stepped)** to finish **$112.48 lower** (**$1,400.94** compatible). Check exact crossover months for your ratio in our [Break-Even Volume Solver](/printer-break-even-volume-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "The 20% Blueprint Coverage Explosion & HP Firmware Risks"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Starter Traps, Dynamic Security Chips & 20% Plan Coverage",
+      "text": "HP's **600/450 starter cartridges** empty in Month 1 at 1,000 pages/month, and HP `e`-series Dynamic Security firmware can disable third-party 936e chips despite Magnuson-Moss protections. Worse, on **20% heavy graphics plans (3.40x coverage)**, 936e CMY yield collapses from 1,650 pages down to **485 pages**—turning a $119.99 cartridge set into a **26.00¢/page** ink bill at 200 B&W / 400 color pages/month."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1,000/mo at 10% Dense Text + 24 lb Duplex Laser Paper:** ET-16600 totals **$1,866.87** (2.72¢ all-in) vs. HP 9730e at **$3,569.25** (10.41¢ all-in, 19 BK / 12 CMY)—Epson saves **$1,702.38** and breaks even in **8,191 pages (Month 10 stepped)**.",
+        "**1,000/mo at 20% Heavy Graphics + 28 lb Simplex Stock:** ET-16600 finishes at **$3,107.23** (6.32¢ all-in) vs. HP 9730e at **$6,754.43** (20.54¢ all-in, 35 BK / 22 CMY = **$5,089.43** ink)—Epson saves **$3,647.20** (**4,433-page** break-even, **Month 6** stepped).",
+        "**600/mo Color Plans (200 B&W / 400 Color, 20% Coverage, 28 lb Simplex):** ET-16600 totals **$2,485.93** (7.88¢ all-in) vs. HP 9730e at **$5,446.20** (29.60¢ all-in)—Epson saves **$2,960.27** and breaks even in just **2,901 pages (Month 6)**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Idle Penalties, 11x17 Paper Math, and the Brother MFC-J6955DW Middle Path"
+    },
+    {
+      "type": "p",
+      "text": "For truly occasional wide-format desks printing **100 pages/month**, Epson's **$2.40/month ($86.40) idle purge penalty** and $999 capex let the HP 9730e win by **$529.66** (**$584.44 vs. $1,114.10**). Remember also that actual **11x17 Ledger paper** (~2x Letter surface area) scales sheet cost equally on both printers (~$0.027–$0.046/sheet simplex vs. $0.007072/page for 20 lb Letter duplex). Buyers sitting in the **500 to 1,500 page/month** zone who balk at both Epson's $999 price and HP's 10.07¢ color CPP should also cross-check the **$449 Brother MFC-J6955DW** (`$1,159.53` 3-year OEM TCO at 1k/mo) or review our [ET-5850 vs. MFC-L3780CDW benchmark](/laser-vs-ink-tank-comparisons/brother-mfc-l3780cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/)."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Decision Steps for Wide-Format Teams"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick HP OfficeJet Pro 9730e Only Under 500 Light Pages/Month",
+          "text": "If your office needs rare 11x17 prints (100 to 450 pages/month at 5% ISO), HP's $369 upfront price saves $71 to $530 over three years versus a $999 ET-16600."
+        },
+        {
+          "name": "Pick Epson ET-16600 Above 750/Mo or Any Heavy 11x17 Color Plans",
+          "text": "Above 750–1,000 pages/month—or on 10%–20% construction bids and architectural plots—the ET-16600 pays back its $630 gap in 6 to 19 months and saves $637 to $3,647 over 36 months."
+        },
+        {
+          "name": "Maintain Weekly Nozzle Activity & Stock a C9345 Box",
+          "text": "Schedule one color test sheet weekly during slow seasons to avoid purge waste, and keep a $19.99 C9345 maintenance box on hand as total counts approach 50,000 pages."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact monthly Letter and 11x17 B&W/color page counts in our Laser vs. Ink Tank 3-Year TCO Calculator to confirm your HP 9730e vs. ET-16600 crossover month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does the Epson ET-16600 need to beat the HP OfficeJet Pro 9730e?",
+      "a": "At 5% ISO coverage (70/30 B&W/color OEM), the ET-16600 recoups its $630 higher price ($999 vs. $369 modeled retail) in 15,305 cumulative pages—Month 19 stepped at 1,000 pages/month and Month 13 at 1,500/month. Under 20% heavy color plans, break-even drops to just 2,901–4,433 pages (Month 6)."
+    },
+    {
+      "q": "When is the HP OfficeJet Pro 9730e cheaper over 3 years than the ET-16600?",
+      "a": "At 500 light pages/month or below (under 18,000 total pages over 36 months), the HP 9730e finishes $71.25 to $529.66 cheaper in 3-year cash outlay because its $630 upfront discount outweighs HP 936e ink spend at low volume."
+    },
+    {
+      "q": "Can compatible HP 936e cartridges make the 9730e beat the ET-16600 at 1,000 pages/month?",
+      "a": "No. Even with third-party 936e cartridges ($39.99 black / $69.99 CMY), the HP 9730e costs $1,513.42 over 36 months at 1,000 pages/month—still $112.48 more than the ET-16600 on compatible 542 ink ($1,400.94), and with added Dynamic Security firmware-block risk."
+    },
+    {
+      "q": "How does the ET-16600 handle long-term waste ink compared to the HP 9730e?",
+      "a": "The ET-16600 uses a $19.99 user-replaceable C9345 maintenance box rated for roughly 50,000 pages, letting high-volume 11x17 teams swap the waste box in under a minute without service downtime."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-542-oem-pigment",
+    "hp-936e-4pack-ink",
+    "epson-ecotank-pro-et-5850",
+    "brother-mfc-j6955dw-11x17",
+    "epson-t04d1-maintenance-box",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-hp-smart-tank-7301-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-canon-maxify-gx4020-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l3780cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

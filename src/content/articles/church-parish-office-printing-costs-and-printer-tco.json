@@ -1,0 +1,258 @@
+{
+  "slug": "church-parish-office-printing-costs-and-printer-tco",
+  "pillar": "small-office-printing-costs-by-industry",
+  "path": "/small-office-printing-costs-by-industry/church-parish-office-printing-costs-and-printer-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "church & faith parish office printing costs printer tco",
+  "title": "Church & Faith Parish Office Printing Costs: 3-Year TCO & Setup",
+  "seoTitle": "Church & Parish Office Print Costs: 3-Year TCO & Bulletin Math",
+  "metaDescription": "Church & faith parish office printing costs: compare 2.55¢–35.01¢/page 3-year TCO for Sunday bulletins & flyers. Run our 3-year TCO calculator.",
+  "excerpt": "Compare 36-month printing costs per page and 3-year Total Cost of Ownership for US church and faith parish offices. See how Sunday worship bulletins and seasonal programs turn OEM color lasers into a $14,621 drain, and when dual-tray MegaTanks or 25 ppm EcoTank Pro printers win.",
+  "quickAnswer": "A US church or parish office printing 900 B&W ministry sheets and 600 heavy-coverage color Sunday bulletins per month on 24 lb duplex paper spends $2,269.21 over 36 months (3.97¢/page all-in) on a dual-tray Canon MAXIFY GX7021 MegaTank with OEM GI-26 pigment ink—saving $14,621.92 versus an OEM Brother MFC-L3780CDW color laser ($16,891.13, or 35.01¢/page). The GX7021 breaks even in 162 pages (Month 1) and beats compatible TN229XL toner ($5,587.13) by $3,317.92, while an Epson EcoTank Pro ET-5850 delivers 25 ppm color burst speed at $2,893.17.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial photograph of a quiet US church parish administrative office featuring a dual-tray pigment color ink tank printer beside neatly folded 24 lb and 28 lb US Letter worship bulletin stacks, wooden desk, brass bookmark, and stained-glass window light filtering softly across the room, no text, no logos, no watermarks.",
+    "alt": "Dual-tray pigment MegaTank printer beside folded Sunday bulletin stacks in a US church parish office"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Church & Parish Office Print Profile: Sunday Bulletin Rushes & High Color Coverage"
+    },
+    {
+      "type": "p",
+      "text": "A small-to-mid US church or faith parish office (80 to 250 weekly attendees) faces an unforgiving Thursday-to-Saturday print deadline every week: **folded Sunday worship bulletins, sermon note inserts, youth group flyers, pledge cards, committee packets, and seasonal Christmas or Easter booklets** averaging **900 B&W and 600 color pages per month** (54,000 total pages over 36 months)."
+    },
+    {
+      "type": "p",
+      "text": "Because Sunday bulletin covers, seasonal sermon artwork, and ministry event flyers pack dense photography and colored borders onto folded sheets, parish color jobs hit **20% heavy graphics coverage**—triggering our **3.40x coverage multiplier**. Under that 3.40x load, a 2,300-page Brother TN229XL CMY toner set delivers just **676 effective color pages** before running empty mid-bulletin run. Printed two-sided on **24 lb 98-bright Hammermill duplex paper** ($0.0120/page, or **$645.84 over 3 years**), OEM color laser consumables quickly eclipse church equipment budgets."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The $14,621 Sunday Bulletin Color Laser Trap",
+      "text": "Printing 900 B&W and 600 heavy 20% color pages/month on a Brother MFC-L3780CDW with OEM TN229XL toner consumes **$15,404.31 in toner** and **$341.98 in DR229CL drum units**—reaching **$16,891.13 (35.01¢/page)** over 36 months. Switching that parish workload to a dual-tray Canon MAXIFY GX7021 cuts 3-year TCO to **$2,269.21 (3.97¢/page)**, saving **$14,621.92**."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Benchmark: Parish Office (900 B&W + 600 Heavy Color/Month)"
+    },
+    {
+      "type": "p",
+      "text": "The benchmark table below models **54,000 duplex pages over 36 months** on 24 lb laser paper at 20% heavy coverage across the **Canon MAXIFY GX4020**, dual-tray **GX7021**, 25 ppm **Epson EcoTank Pro ET-5850**, and **Brother MFC-L3780CDW** (OEM and compatible TN229XL) using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Church & Parish Office TCO (900 B&W / 600 Color/Mo, 20% Heavy, 24 lb Duplex)",
+      "headers": [
+        "Hardware & Supply Tier",
+        "Upfront Hardware",
+        "3-Yr Supplies",
+        "Drum / Maint Box",
+        "Year 1 Outlay",
+        "3-Year TCO (With Paper)",
+        "All-In CPP"
+      ],
+      "rows": [
+        [
+          "**Canon MAXIFY GX4020** (Compat GI-26)",
+          "$349.00",
+          "$472.77",
+          "$48.60",
+          "$713.41",
+          "**$1,516.21**",
+          "2.55¢/pg"
+        ],
+        [
+          "**Canon MAXIFY GX7021** (Compat GI-26)",
+          "$549.00",
+          "$472.77",
+          "$48.60",
+          "$913.41",
+          "**$1,716.21**",
+          "2.55¢/pg"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (OEM GI-26)",
+          "$349.00",
+          "$1,025.77",
+          "$48.60",
+          "$862.41",
+          "**$2,069.21**",
+          "3.97¢/pg"
+        ],
+        [
+          "**Canon MAXIFY GX7021** (OEM GI-26)",
+          "$549.00",
+          "$1,025.77",
+          "$48.60",
+          "$1,062.41",
+          "**$2,269.21**",
+          "3.97¢/pg"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5850** (Compat 542)",
+          "$849.00",
+          "$644.73",
+          "$48.60",
+          "$1,295.39",
+          "**$2,188.17**",
+          "2.76¢/pg"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5850** (OEM 542)",
+          "$849.00",
+          "$1,349.73",
+          "$48.60",
+          "$1,530.39",
+          "**$2,893.17**",
+          "4.35¢/pg"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (Compat TN229XL)",
+          "$499.00",
+          "$4,100.31",
+          "$341.98",
+          "$2,214.04",
+          "**$5,587.13**",
+          "10.89¢/pg"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (OEM TN229XL)",
+          "$499.00",
+          "$15,404.31",
+          "$341.98",
+          "$6,048.04",
+          "**$16,891.13**",
+          "35.01¢/pg"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The payback period is measured in days, not years. The [Canon MAXIFY GX7021](/cost-per-page-and-tco-benchmarks/canon-maxify-gx7021-cost-per-page-and-3-year-tco/) ($549 upfront) saves **31.04¢ per page** against the OEM [Brother MFC-L3780CDW](/cost-per-page-and-tco-benchmarks/brother-mfc-l3780cdw-cost-per-page-and-3-year-tco/) ($499), breaking even in **162 pages (Month 1)**—before the parish finishes its second Sunday service! Even if volunteers install chipped compatible TN229XL toner sets ($5,587.13), the OEM GX7021 still wins in **723 pages (Month 1)** and saves **$3,317.92**."
+    },
+    {
+      "type": "p",
+      "text": "If your parish upgrades Sunday bulletin covers to **28 lb Hammermill Color Copy duplex booklets** ($0.0187/page, or $1,078.27 over 36 months) at **1,000 B&W and 600 color pages/month under 10% dense coverage** (1.85x), the GX7021 totals **$2,210.98 (3.39¢/page)** versus **$2,773.95 (3.57¢/page)** on the [Epson EcoTank Pro ET-5850](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-5850-cost-per-page-and-3-year-tco/) and **$10,371.66 (19.84¢/page)** on the OEM Brother MFC-L3780CDW—breaking even in **305 pages (Month 1)** and saving **$8,160.68**."
+    },
+    {
+      "type": "h2",
+      "text": "Saturday Bulletin Deadlines: 25 ppm Speed vs. Dual-Tray Convenience & 11x17 Programs"
+    },
+    {
+      "type": "table",
+      "caption": "Church & Parish Office Hardware, Paper Size & Break-Even Matrix",
+      "headers": [
+        "Parish Office Workload",
+        "Recommended Printer",
+        "Break-Even / Speed Edge",
+        "US Paper Size & Supply Spec"
+      ],
+      "rows": [
+        [
+          "Weekly Sunday bulletins + inserts",
+          "Canon MAXIFY GX7021 (Dual Tray)",
+          "162 pages (Month 1) vs MFC-L3780CDW OEM",
+          "Tray 1: 24 lb Letter; Tray 2: 28 lb covers"
+        ],
+        [
+          "Last-minute 25 ppm Saturday print bursts",
+          "Epson EcoTank Pro ET-5850",
+          "1,142 pages (Month 1) vs MFC-L3780CDW OEM",
+          "25/25 ppm pigment + 50,000-pg C9345 box"
+        ],
+        [
+          "Small chapel (<100 weekly bulletins)",
+          "Canon MAXIFY GX4020 ($349)",
+          "Saves $14,821.92 vs MFC-L3780CDW OEM",
+          "250-sheet cassette + Legal 8.5x14 rear feed"
+        ],
+        [
+          "Folded 11 x 17 Christmas/Easter booklets",
+          "Tabloid tank or local print shop",
+          "Avoids squeezing 4-page layout onto Letter",
+          "11x17 Ledger media (GX7021 maxes at Legal)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Burst Speed, Volunteer Color Controls & Maintenance Box Economics"
+    },
+    {
+      "type": "p",
+      "text": "When Friday afternoon sermon revisions happen every week, print speed matters alongside CPP. While the **GX7021** prints color at **15 ppm** (`24/15 ppm`), the **$849 Epson EcoTank Pro ET-5850** delivers **25 ppm in both monochrome and color**, breaking even against the OEM MFC-L3780CDW at **1,142 pages (Month 1)** and saving **$13,997.96** over three years. Also verify booklet format: Letter 8.5 x 11 half-folds and Legal 8.5 x 14 tri-folds run straight through the GX7021 or ET-5850, whereas **11 x 17 Ledger** folded Easter/Christmas programs require either a wide-format tank or an outside quick-printer."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Stop volunteer print-driver color leaks:** Set office computers to grayscale duplex by default so vestry agendas, finance spreadsheets, and choir rosters don't trigger accidental color charges.",
+        "**Keep 24 lb inside pages separate from 28 lb covers:** On a dual-tray GX7021 or ET-5850, load **24 lb 98-bright Hammermill** ($0.0120/page duplex) in Tray 1 for sermon notes and **28 lb Color Copy** ($0.0187/page duplex) in Tray 2 for folded bulletin covers.",
+        "**Protect ink lines with weekly activity:** Parishes print every single week, keeping MegaTanks well above the 120-page/month threshold and avoiding the **$2.40/month** idle purge penalty while keeping snap-in waste box costs to **$48.60 over 3 years**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Parish Print Stewardship Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit color bulletin costs before your next toner reorder",
+          "text": "Enter weekly bulletin runs in our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) before spending $359.99 on another TN229XL color toner set."
+        },
+        {
+          "name": "Choose between GX7021 value and ET-5850 25 ppm burst speed",
+          "text": "Select the $549 Canon GX7021 for the lowest 3-year TCO ($2,269.21) or the $849 Epson ET-5850 if Saturday morning bulletins need 25 ppm full-color throughput."
+        },
+        {
+          "name": "Split Letter/Legal trays by 24 lb inserts vs. 28 lb covers",
+          "text": "Assign Tray 1 to 24 lb duplex sermon inserts ($0.0120/page) and Tray 2 to 28 lb presentation covers so heavy stock isn't wasted on committee minutes."
+        },
+        {
+          "name": "Default ministry workstations to grayscale duplex",
+          "text": "Lock volunteer workstations to B&W two-sided printing unless a user explicitly selects the color bulletin preset."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your parish's weekly Sunday bulletins, ministry flyers, and 24 lb vs. 28 lb paper split in the 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much can a church parish save switching Sunday bulletins from a color laser to a MegaTank?",
+      "a": "At 900 B&W and 600 heavy 20% color pages/month on 24 lb duplex paper, a Canon MAXIFY GX7021 totals $2,269.21 over 36 months with OEM GI-26 pigment ink versus $16,891.13 on an OEM Brother MFC-L3780CDW color laser—breaking even in 162 pages (Month 1) and saving $14,621.92."
+    },
+    {
+      "q": "Is the Canon MAXIFY GX7021 or Epson EcoTank Pro ET-5850 better for Sunday bulletin deadlines?",
+      "a": "The $549 Canon GX7021 wins on 3-year TCO ($2,269.21 vs. $2,893.17, saving $623.96), while the $849 Epson ET-5850 prints color significantly faster at 25 ppm versus 15 ppm—ideal if volunteers print hundreds of bulletins late Saturday afternoon."
+    },
+    {
+      "q": "Can the Canon MAXIFY GX7021 print 8.5 x 14 Legal and 11 x 17 Ledger church programs?",
+      "a": "The GX7021 supports 8.5 x 11 Letter and 8.5 x 14 Legal booklets cleanly, but caps out at Legal width. Parishes that print folded 11 x 17 Ledger bulletins in-house should evaluate a tabloid pigment tank or outsource 11 x 17 Christmas and Easter covers."
+    },
+    {
+      "q": "Why does 24 lb duplex paper work so well for weekly church bulletins?",
+      "a": "24 lb 98-bright Hammermill Laser Print ($0.0120/page duplex) prevents double-sided ink show-through when printing sermon notes inside folded Letter bulletins while costing $0.0067/page less than 28 lb Color Copy ($0.0187/page duplex)."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l3780cdw-color-laser",
+    "canon-maxify-gx7021-megatank",
+    "hammermill-28lb-color-copy-paper"
+  ],
+  "related": [
+    "/small-office-printing-costs-by-industry/",
+    "/small-office-printing-costs-by-industry/bookkeeping-payroll-office-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/commercial-real-estate-team-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/independent-insurance-agency-printing-costs-and-printer-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

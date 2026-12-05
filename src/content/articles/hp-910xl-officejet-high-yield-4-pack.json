@@ -1,0 +1,181 @@
+{
+  "slug": "hp-910xl-officejet-high-yield-4-pack",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/hp-910xl-officejet-high-yield-4-pack/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "hp 910xl ink cartridges 4 pack amazon",
+  "title": "HP 910XL High-Yield Ink 4-Pack for OfficeJet Pro 8025",
+  "seoTitle": "HP 910XL High-Yield 4-Pack (OfficeJet Pro 8025): Yield & 3-Yr TCO",
+  "metaDescription": "HP 910XL 4-pack buyer guide for OfficeJet Pro 8025/8035: 825-page ISO yields, 3-yr TCO vs Smart Tank bottles, and cost-per-page calculator CTA.",
+  "excerpt": "Offices still running HP OfficeJet Pro 8025, 8028, or 8035 printers rely on HP 910XL high-yield cartridges to keep per-page costs manageable. This procurement guide examines 910XL ISO/IEC 24711 yields, dense-coverage burn rates, and when it makes financial sense to retire an 8025 in favor of a poured-bottle ink tank.",
+  "quickAnswer": "HP 910XL high-yield cartridges yield 825 pages per cartridge (black, cyan, magenta, yellow) under ISO/IEC 24711—nearly triple the 300-page standard HP 910 yield. While 910XL is mandatory for any OfficeJet Pro 8025 printing over 150 pages monthly, its 825-page ceiling means an office printing 500 pages/month burns through roughly 22 sets over 36 months, making a migration to HP Smart Tank (6,000 BK / 8,000 CMY) or Epson EcoTank bottles highly lucrative at refresh.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a compact white and slate small-office inkjet printer on a clean desk next to four high-yield ink cartridge packs and a stack of 24 lb US Letter paper, soft ambient studio lighting, crisp focus, no text or logos",
+    "alt": "Compact small-office inkjet printer beside four ink cartridge packs and US Letter paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "HP 910XL Yield Reality on OfficeJet Pro 8020 & 8030 Series"
+    },
+    {
+      "type": "p",
+      "text": "The HP OfficeJet Pro 8025, 8028, and 8035 remain workhorses in thousands of US medical front desks, insurance agencies, and home offices. Their supply architecture uses HP 910 (standard) and HP 910XL (high-yield) cartridges. Standard 910 cartridges top out at roughly 300 black and 315 color ISO pages—meaning a busy desk can empty a set in less than three weeks."
+    },
+    {
+      "type": "p",
+      "text": "Stepping up to the HP 910XL 4-pack raises ISO/IEC 24711 output to 825 pages in black and 825 pages per color channel (cyan, magenta, yellow). Equally important, HP 910XL uses all-pigment ink, producing smudge-resistant US Letter invoices and sharp legal text on standard 20 lb or 24 lb office stock."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware the 825-Page Ceiling at Higher Volumes",
+      "text": "Even at 910XL high-yield capacity, 825 ISO pages is modest by modern small-office standards. Under 10% dense-text coverage (1.85x multiplier), a 910XL black cartridge delivers roughly 445 real-world pages. At 20% heavy color graphics (3.4x multiplier), real color yield drops to ~242 pages."
+    },
+    {
+      "type": "h2",
+      "text": "HP 910XL vs. Newer Cartridges & Bottled Ink Tanks"
+    },
+    {
+      "type": "p",
+      "text": "When budgeting for the next 36 months, compare what you get from keeping an OfficeJet Pro 8025 fed with 910XL 4-packs versus upgrading to a newer OfficeJet Pro 9125e (HP 936e EvoMore) or a bottled tank system."
+    },
+    {
+      "type": "table",
+      "caption": "HP 910XL vs. High-Yield & Bottled Ink Tank Benchmarks (ISO/IEC 24711)",
+      "headers": [
+        "Supply SKU",
+        "Black Yield (5% ISO)",
+        "Color Yield (5% ISO)",
+        "Dense 10% Text Est.",
+        "Compatible Hardware"
+      ],
+      "rows": [
+        [
+          "HP 910XL 4-Pack",
+          "825 pages",
+          "825 pages",
+          "~445 BK / ~445 CMY",
+          "OfficeJet Pro 8025 / 8028 / 8035"
+        ],
+        [
+          "HP 936e EvoMore 4-Pack",
+          "2,500 pages",
+          "1,650 pages",
+          "~1,351 BK / ~892 CMY",
+          "OfficeJet Pro 9125e / 9730e"
+        ],
+        [
+          "HP 32XL & 31 Bottle 4-Pack",
+          "6,000 pages",
+          "8,000 pages",
+          "~3,243 BK / ~4,324 CMY",
+          "HP Smart Tank 6001 / 7301 / 7602"
+        ],
+        [
+          "Epson 502 EcoTank Bottles",
+          "7,500 pages",
+          "6,000 pages",
+          "~4,054 BK / ~3,243 CMY",
+          "Epson ET-2850 / ET-3850 / ET-4850"
+        ],
+        [
+          "Canon GI-26 Pigment Bottles",
+          "6,000 pages",
+          "14,000 pages",
+          "~3,243 BK / ~7,568 CMY",
+          "Canon MAXIFY GX4020 / GX6021 / GX7021"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The math is stark for growing offices. At 500 pages per month (18,000 pages over 3 years), an 8025 running 910XL cartridges requires nearly 22 cartridge-equivalents of black and color combined. Over that same 18,000-page horizon, 20 lb bulk copy paper ($0.0136/sheet) costs $244.80 single-sided or $127.30 with automatic duplexing (0.52 factor), while normal maintenance overhead adds $16.20 ($0.0009/page)."
+    },
+    {
+      "type": "h2",
+      "text": "Managing Firmware, Idle Purges, and Paper Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Never buy standard HP 910 cartridges for business use; 910XL triples output per shell and drastically lowers cost per page.",
+        "Watch out for low-volume idle purges: printing fewer than 120 pages/month triggers automatic head-cleaning cycles that waste roughly $2.40/month ($86.40 over 3 years) in ink.",
+        "If your OfficeJet Pro 8025e is enrolled in HP+, non-HP compatible cartridges will be rejected by firmware; unenrolled 8025 units still receive Dynamic Security updates.",
+        "Default to 2-sided printing on 20 lb copy paper for internal forms and 24 lb 98-bright paper ($0.023/sheet) for client handouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Decision Guide: Restock 910XL or Upgrade?"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Monthly Page Count",
+          "text": "If your office prints 120–300 pages per month and the 8025 hardware is healthy, stocking HP 910XL 4-packs remains cost-effective."
+        },
+        {
+          "name": "Check for HP+ Lock-In",
+          "text": "Verify in your HP Smart account whether the unit is bound to an Instant Ink plan before purchasing retail 910XL packs on Amazon US."
+        },
+        {
+          "name": "Stock Extra Black Cartridges",
+          "text": "Because 910XL Black is rated at just 825 pages, keep at least two spare 910XL Black cartridges alongside each color 4-pack."
+        },
+        {
+          "name": "Model Refresh Break-Even at 400+ Pages/Mo",
+          "text": "If volume exceeds 400 pages/month, run a 3-year TCO comparison against HP Smart Tank 7602 (32XL/31 bottles) or Canon MAXIFY GX6021 (GI-26 bottles)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact 8025 Volume in the TCO Calculator"
+    },
+    {
+      "type": "p",
+      "text": "Before ordering another year's supply of 910XL 4-packs, check whether your monthly page volume has crossed the break-even point where a bottled ink tank pays for itself within 12 to 18 months."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your monthly B&W and color pages in our 3-Year TCO Calculator or Break-Even Solver to compare HP 910XL operating costs against Smart Tank, EcoTank, and MAXIFY GX printers."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does an HP 910XL 4-pack actually print in a small office?",
+      "a": "HP rates 910XL at 825 pages in black and 825 pages per color cartridge at 5% ISO coverage. In real small-office workflows averaging 10% dense-text coverage, expect roughly 445 black pages per cartridge before replacement."
+    },
+    {
+      "q": "Can I use HP 910XL in a printer that came with standard HP 910 cartridges?",
+      "a": "Yes. HP 910 and 910XL share the exact same physical housing and fit all OfficeJet Pro 8020, 8025, 8028, and 8035 models. Switching to 910XL is the fastest way to lower your cost per page on existing hardware."
+    },
+    {
+      "q": "Why did my starter cartridges run out after only 150 pages?",
+      "a": "Setup cartridges included inside a new printer box hold less ink and spend a significant portion priming the internal ink lines and printhead. Retail HP 910XL packs deliver the full 825-page ISO yield."
+    },
+    {
+      "q": "Does third-party 910XL ink void the OfficeJet Pro 8025 warranty?",
+      "a": "Under the Magnuson-Moss Warranty Act, using third-party supplies cannot void your overall hardware warranty, though damage directly caused by a leaking cartridge is excluded. Note that HP Dynamic Security firmware and HP+ plans actively block most non-HP chips."
+    }
+  ],
+  "amazonProductIds": [
+    "hp-32xl-31-bottles",
+    "hp-936e-4pack-ink",
+    "epson-502-oem-bottles",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-gi20-gi21-compatible-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/hp-smart-tank-6001-ink-bottle-guide/",
+    "/ink-tank-bottles-and-high-yield-ink/epson-542-pigment-ink-bottle-set-et-5850/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

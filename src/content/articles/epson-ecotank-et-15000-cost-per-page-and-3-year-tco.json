@@ -1,0 +1,271 @@
+{
+  "slug": "epson-ecotank-et-15000-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-15000-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-15000 cost per page 3 year tco",
+  "title": "Epson EcoTank ET-15000 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Epson EcoTank ET-15000 Cost Per Page & 3-Year TCO (13x19)",
+  "metaDescription": "Epson EcoTank ET-15000 3-year TCO audit: $599 upfront, 0.57¢ blended Epson 502 CPP, and 11x17 break-even vs MFC-J6955DW. Run the TCO calculator.",
+  "excerpt": "A 36-month CFO audit of the wide-format Epson EcoTank ET-15000 ($599 upfront, Epson 502 ink bottles) comparing OEM and compatible operating costs across 100 to 2,500 monthly pages. Pinpoint the real 11x17 and 13x19 break-even thresholds against the Brother MFC-J6955DW, HP OfficeJet Pro 9730e, and EcoTank Pro ET-16600.",
+  "quickAnswer": "At a modeled $599 upfront price, the wide-format 13x19 Epson EcoTank ET-15000 achieves 0.31¢ monochrome and 1.06¢ color OEM CPP including its T04D1 waste box (0.57¢ blended supply-plus-maintenance CPP at a 70/30 B&W/color mix, or 1.28¢ all-in on 20 lb Letter duplex paper). With 7,500 black and 6,000 color inbox pages, 3-year TCO totals $607.10 ex-paper ($670.75 all-in) at 250 pages/month and $733.36 ex-paper ($987.95 all-in) at 1,000 pages/month—breaking even against the $449 Brother MFC-J6955DW at 14,588 pages on OEM 5% ISO prints while beating the $999 EcoTank Pro ET-16600 by $537.99.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter shot of a wide-format black all-in-one ink tank printer on a sleek oak worktable in a US real estate and design studio beside crisp 11x17 Ledger floor plans, US Letter closing folders, and four sealed refill ink bottles, bright daylight from tall studio windows, clean composition with zero text, words, logos, or watermarks.",
+    "alt": "Wide-format 13x19 ink tank multifunction printer next to 11x17 floor plans and four ink refill bottles in a small design office"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ET-15000 Hardware Architecture: Wide 13x19 Output on Standard Epson 502 Ink"
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-15000** ($599 modeled upfront cost) occupies a rare middle tier in US small-office printing: it pairs **13x19-inch and 11x17 Ledger/Tabloid printing** via a rear paper feed with consumer-priced **Epson 502** ink bottles rather than commercial Epson 542 pigment bottles. Built for real estate brokerages, boutique design studios, and general contractors needing occasional wide-format floor plans alongside everyday **US Letter (8.5x11)** and **Legal (8.5x14)** packets, it runs at **17 ppm black / 9 ppm color** with automatic Letter/Legal duplexing, Ethernet, and a **1,500-page recommended monthly maximum**."
+    },
+    {
+      "type": "p",
+      "text": "Understanding the chassis tradeoff is essential before writing a purchase order. While the ET-15000 prints up to **13x19** from its rear slot and holds 250 Letter/Legal sheets in its front cassette, its **flatbed scanner and 35-sheet ADF max out at Letter/Legal** (not 11x17), and Epson 502 combines **pigment black** ($18.99 OEM / $9.99 compatible for 7,500 ISO pages) with **dye-based cyan, magenta, and yellow** ($44.99 OEM / $19.99 compatible for 6,000 ISO pages). Adding its **Epson T04D1** maintenance box ($12.99 / 25,000 pages, or 0.052¢/page) yields model-specific CPP of **0.31¢ mono / 1.06¢ color OEM** (**0.19¢ / 0.52¢ compatible**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Hardware Cost:** $599 upfront ($400 less than the commercial EcoTank Pro ET-16600).",
+        "**Inbox Starter Supply:** Full 7,500 black / 6,000 color ISO/IEC 24711 pages in the box.",
+        "**Print & Media Specs:** 17/9 ppm, auto-duplex up to Legal (8.5x14), manual rear feed up to 13x19, 250-sheet front cassette, Letter/Legal ADF + flatbed.",
+        "**Duty Ceiling:** 1,500 pages/month recommended monthly maximum (best suited for 1–8 person offices).",
+        "**Waste Ink Maintenance:** User-swappable Epson T04D1 box ($12.99 / 25,000 pages; modeled uniformly at $0.0009/page in the site's 3-Year TCO Calculator)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Volume Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Modeling the ET-15000 in our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) uses a **70% B&W / 30% color mix**, **5% ISO coverage**, **20 lb bulk Letter copy paper** ($0.0136/sheet, or **0.707¢/page** with the 0.52 duplex savings factor), discrete whole-bottle purchases after inbox exhaustion, the standardized **$0.0009/page** maintenance reserve, and a **$2.40/month ($86.40/36 months)** idle head-cleaning purge penalty below 120 pages/month. Because one **11x17 Ledger** sheet has twice the surface area of an 8.5x11 sheet, compare the **Ex-Paper** column when pricing predominantly tabloid jobs."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-15000: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Letter Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Tier",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "100 pages/mo (70/30)",
+          "OEM Epson 502",
+          "2.97¢",
+          "3.68¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$688.64",
+          "$714.10"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$607.10",
+          "$670.75"
+        ],
+        [
+          "250 pages/mo (175/75)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "0 BK / 0 CMY ($0.00)",
+          "$607.10",
+          "$670.75"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "3 BK / 1 CMY ($101.96)",
+          "$733.36",
+          "$987.95"
+        ],
+        [
+          "1,000 pages/mo (700/300)",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "3 BK / 1 CMY ($49.96)",
+          "$681.36",
+          "$935.95"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "OEM Epson 502",
+          "0.57¢",
+          "1.28¢",
+          "8 BK / 4 CMY ($331.88)",
+          "$1,011.88",
+          "$1,648.36"
+        ],
+        [
+          "2,500 pages/mo (1,750/750)*",
+          "Compatible 502",
+          "0.32¢",
+          "1.03¢",
+          "8 BK / 4 CMY ($159.88)",
+          "$839.88",
+          "$1,476.36"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **250 pages/month** (9,000 total pages over three years), the 7,500/6,000 inbox bottles cover 100% of your ink demand—so OEM and compatible TCO tie at **$607.10 ex-paper** (**$670.75 all-in**). At **1,000 pages/month**, cumulative all-in spend climbs steadily from **$713.65 in Year 1** to **$873.30 in Year 2** and **$987.95 in Year 3** after adding just three black bottles and one color set ($101.96 OEM). Pushing **2,500 pages/month** exceeds the ET-15000's 1,500-page monthly duty rating; offices sustaining 2,000+ pages/month with heavy 11x17 duplexing should inspect the faster 25/25 ppm ET-16600 or [Brother MFC-J6955DW](/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/)."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers: 5% ISO vs. 10% Contracts vs. 20% Floor Plans"
+    },
+    {
+      "type": "p",
+      "text": "Wide-format real estate flyers, site elevations, and color zoning maps routinely run 10% to 20% page coverage rather than 5% ISO memos. At **10% dense coverage (1.85x)**, inbox longevity compresses from 7,500/6,000 pages to **4,054 black / 3,243 color pages**; at **20% heavy graphics (3.40x)**, inbox yields drop to **2,206 black / 1,765 color pages**. Even at 20% coverage across 36,000 pages (1,000/month), low Epson 502 refill pricing holds total 3-year OEM ink spend to $478.83, keeping all-in 36-month cost at **$1,364.82**."
+    },
+    {
+      "type": "table",
+      "caption": "ET-15000 Coverage Stress Test at 1,000 Pages/Month (700 B&W / 300 Color, OEM Epson 502)",
+      "headers": [
+        "Coverage Tier",
+        "Multiplier",
+        "OEM Mono CPP",
+        "OEM Color CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard",
+          "1.00x",
+          "0.25¢",
+          "1.00¢",
+          "0.57¢",
+          "3 BK / 1 CMY",
+          "$733.36 / $987.95"
+        ],
+        [
+          "10% Dense Contracts",
+          "1.85x",
+          "0.47¢",
+          "1.86¢",
+          "0.97¢",
+          "6 BK / 3 CMY",
+          "$880.31 / $1,134.90"
+        ],
+        [
+          "20% Heavy Graphics",
+          "3.40x",
+          "0.86¢",
+          "3.41¢",
+          "1.72¢",
+          "11 BK / 6 CMY",
+          "$1,110.23 / $1,364.82"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Coverage Comparison: ET-15000 vs. Brother MFC-J6955DW at 1,000 Pages/Month",
+      "text": "At 5% ISO OEM coverage, the $599 ET-15000 beats the $449 Brother MFC-J6955DW by $171.58 over 3 years ($733.36 vs. $904.94 ex-paper). When graphic coverage jumps to 10% or 20%, that advantage widens sharply to $480.57 ($880.31 vs. $1,360.88) and $1,064.55 ($1,110.23 vs. $2,174.78) because LC406XL cartridge costs scale much faster than Epson 502 bottles."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume vs. Wide-Format Rivals & Laser Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating the $599 ET-15000 against 11x17 cartridge inkjets, the ET-16600, and monochrome laser MFPs clarifies where its break-even curves cross:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother MFC-J6955DW ($449, LC406XL INKvestment, 1.60¢ OEM supply CPP):** On OEM 5% ISO prints, the ET-15000 pays back its $150 hardware premium in **14,588 pages** (14.6 months at 1,000/month) and saves **$171.58** over 36 months ($987.95 vs. $1,159.53 all-in). However, if your office runs third-party compatible supplies (0.32¢ vs. 0.60¢), break-even extends to **53,580 pages**—letting the Brother win at 1,000 pages/month ($873.53 vs. $935.95 all-in) while offering 30 ppm speeds and 11x17 duplexing.",
+        "**vs. HP OfficeJet Pro 9730e ($369, HP 936e, 4.98¢ OEM supply CPP):** The ET-15000 pays back its $230 upfront gap in just **5,212 pages** (5.2 months OEM) or **9,024 pages** (compatible), slashing 3-year OEM all-in spend by **$1,175.47** ($987.95 vs. $2,163.42).",
+        "**vs. Epson EcoTank Pro ET-16600 ($999, Epson 542 all-pigment, 0.86¢ OEM supply CPP):** Because the ET-15000 costs $400 less upfront and runs cheaper Epson 502 ink (0.57¢ vs. 0.86¢), the ET-16600 never breaks even on 5% ISO ink math—the ET-15000 saves **$537.99** over 3 years ($987.95 vs. $1,525.94). Upgrade to the ET-16600 only if you need 25/25 ppm output, 11x17 scanning, or waterproof pigment color.",
+        "**vs. Brother DCP-L2640DW ($219 mono laser MFP @ 1,000 B&W/mo, 3.80¢ OEM CPP):** Comparing 1,000 total monthly pages, the ET-15000 pays back its $380 upfront premium in **11,760 pages** (11.8 months OEM) and saves **$853.50** over 36 months ($987.95 vs. $1,841.45 all-in) while delivering 30% color and 13x19 capability."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules, Dye Color Limits & 24 lb Stock",
+      "text": "Under the US Magnuson-Moss Warranty Act, third-party Epson 502 bottles cannot void your hardware warranty unless Epson demonstrates the ink caused the failure. That said, genuine OEM 502 bottles add only $52 over three full years at 1,000 pages/month ($101.96 vs. $49.96 compatible). Reserve 24 lb 98-bright duplex laser paper ($11.50/ream, or 1.196¢/page duplex) for 11x17 presentations and double-sided color brochures where dye CMY saturation would show through 20 lb bulk stock (0.707¢/page duplex)."
+    },
+    {
+      "type": "h2",
+      "text": "Small-Office Procurement Checklist for the ET-15000"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm 11x17 scanning and waterproof color are not mandatory",
+          "text": "If your office scans Ledger blueprints or marks up wet jobsite sheets with highlighters, step up to the Brother MFC-J6955DW ($449) or Epson EcoTank Pro ET-16600 ($999) for pigment color and tabloid glass."
+        },
+        {
+          "name": "Maintain at least 120 monthly pages to stop purge waste",
+          "text": "Idling below 120 pages/month triggers $2.40/month ($86.40 over 3 years) in head-cleaning ink purges—route daily Letter invoices through the 250-sheet cassette alongside occasional 13x19 rear-feed jobs."
+        },
+        {
+          "name": "Stock one spare T04D1 box and enforce duplex defaults",
+          "text": "Keep a $12.99 Epson T04D1 maintenance box on hand before 25,000 pages to prevent a print halt, and lock auto-duplex on Letter/Legal queues to trim paper costs by 48%."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Weighing the 13x19 Epson EcoTank ET-15000 against the Brother MFC-J6955DW or HP OfficeJet Pro 9730e? Run your exact monthly Letter and tabloid page counts in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the Epson EcoTank ET-15000 compare to the EcoTank Pro ET-16600 on 3-year TCO?",
+      "a": "At 1,000 pages/month (70/30 B&W/color, 5% ISO), the $599 ET-15000 costs $987.95 all-in over 36 months versus $1,525.94 for the $999 ET-16600—saving $537.99. The ET-15000 uses cheaper Epson 502 ink (0.57¢ blended supply CPP vs. 0.86¢ on Epson 542) and costs $400 less upfront, though it sacrifices 25 ppm color speed, 11x17 scanning, and waterproof pigment CMY ink."
+    },
+    {
+      "q": "When does the ET-15000 break even against the $449 Brother MFC-J6955DW?",
+      "a": "On Genuine OEM supplies at 5% ISO coverage, the ET-15000 pays back its $150 higher upfront cost in 14,588 pages (14.6 months at 1,000/month) and saves $171.58 over three years. At 20% heavy graphics coverage (1,000/month), OEM savings surge to $1,064.55 ex-paper. On third-party compatible supplies, break-even stretches to 53,580 pages."
+    },
+    {
+      "q": "Can the Epson EcoTank ET-15000 print automatic duplex on 11x17 Ledger sheets?",
+      "a": "Automatic two-sided printing is supported on US Letter (8.5x11) and Legal (8.5x14) paper from the 250-sheet front tray, while 11x17 Ledger and 13x19 sheets feed through the rear specialty tray and must be flipped manually for two-sided output."
+    },
+    {
+      "q": "Why does printing under 120 pages/month hurt the ET-15000's cost per page?",
+      "a": "Low-volume ink tank fleets running fewer than 120 pages/month experience frequent automatic printhead cleaning cycles, adding an estimated $2.40/month ($86.40 over three years) in purged ink waste and raising effective 100-page/month supply CPP from 0.57¢ to 2.97¢."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-3850",
+    "epson-ecotank-et-4850",
+    "epson-502-oem-bottles",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-officejet-pro-9730e-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-dcp-l2640dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

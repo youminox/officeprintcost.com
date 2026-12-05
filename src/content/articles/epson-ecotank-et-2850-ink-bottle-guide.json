@@ -1,0 +1,171 @@
+{
+  "slug": "epson-ecotank-et-2850-ink-bottle-guide",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/epson-ecotank-et-2850-ink-bottle-guide/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "epson ecotank et 2850 replacement ink bottles",
+  "title": "Epson EcoTank ET-2850 Replacement Ink Bottles: 502 OEM vs. Compatible Cost Guide",
+  "seoTitle": "Epson ET-2850 Ink Bottles (502): OEM vs Compatible CPP Guide",
+  "metaDescription": "Epson EcoTank ET-2850 replacement ink bottles guide: 502 OEM vs compatible 5-pack yields (7,500 BK / 6,000 CMY), idle purge math, and 3-yr TCO. Run calculator.",
+  "excerpt": "The Epson EcoTank ET-2850 is a staple micro-office and home-office printer, and its 502 keyed bottles keep ink costs under half a cent per page. This guide compares genuine Epson 502 combos against 5-pack compatible bottles, models 10% and 20% coverage yields, and explains when to step up to all-pigment 542 or GI-26 systems.",
+  "quickAnswer": "The Epson EcoTank ET-2850 uses keyed Epson 502 ink bottles rated for 7,500 black and 6,000 color ISO pages—yielding roughly 0.24 cents per black page and 0.75 cents per color page at 5% coverage. At 350 pages/month over 36 months (12,600 pages), genuine 502 ink adds only $45 to $65 total, while printing fewer than 120 pages/month triggers roughly $2.40/month in idle head-cleaning purge waste.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic modern US home office or 3-person studio desk with a white compact EcoTank printer featuring front-facing ink level windows next to four keyed ink bottles and US Letter paper stack, soft natural daylight, three-quarter camera perspective, zero text, zero logos, zero watermarks",
+    "alt": "White compact EcoTank printer with front ink windows beside four keyed ink bottles and US Letter paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Which Ink Bottles Fit the Epson EcoTank ET-2850?"
+    },
+    {
+      "type": "p",
+      "text": "The Epson EcoTank ET-2850 (along with the ET-2760, ET-2800, ET-3850, ET-4850, and ET-15000) takes the Epson 502 (T502) EcoFit bottle series. Each bottle features a unique mechanical key at the tip so cyan cannot be inserted into the magenta or black port, and an internal auto-stop valve halts ink flow the moment the tank reaches capacity."
+    },
+    {
+      "type": "p",
+      "text": "Understanding the ET-2850's ink chemistry is essential for office buyers: the 502 Black bottle is pigment-based for sharp, water-resistant text, while the 502 Cyan, Magenta, and Yellow bottles are dye-based for vibrant graphics and photo handouts. For a 1-to-5-person office printing invoices, shipping labels, and occasional color flyers, that hybrid chemistry strikes an ideal balance."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Starter Bottle Trap vs. Full 502 Refill Packs",
+      "text": "Unlike cartridge printers that ship with 200-page starter cartridges, the ET-2850 ships with full-capacity 502 bottles—meaning most 300-page/month micro-offices do not buy their first replacement 502 pack until Year 2. When you do reorder, a single 502 combo pack covers another 7,500 black and 6,000 color ISO pages."
+    },
+    {
+      "type": "h2",
+      "text": "502 OEM vs. Compatible 5-Pack Yields & Coverage Math"
+    },
+    {
+      "type": "p",
+      "text": "When budgeting 36-month supplies for an ET-2850, adjust ISO/IEC 24712 yields (5% coverage) for your actual document mix. Dense 10% text reports draw 1.85x more ink, and 20% color charts draw 3.40x more ink. Paper remains the largest recurring line item: 20 lb bulk copy paper costs $0.0136/sheet ($6.80/ream), whereas 24 lb duplex laser paper costs $0.0230/sheet ($11.50/ream) before applying the 0.52 automatic duplex savings factor."
+    },
+    {
+      "type": "table",
+      "caption": "Epson ET-2850 Bottle Options & Step-Up Office Pigment Alternatives",
+      "headers": [
+        "Ink Bottle Pack",
+        "Ink Chemistry",
+        "ISO Yield (BK / CMY)",
+        "10% Dense Yield (1.85x)",
+        "20% Graphic Yield (3.40x)",
+        "Printer Compatibility"
+      ],
+      "rows": [
+        [
+          "Epson 502 OEM Combo Pack (4 Bottles)",
+          "Pigment BK / Dye CMY",
+          "7,500 BK / 6,000 CMY",
+          "4,054 BK / 3,243 CMY",
+          "2,206 BK / 1,765 CMY",
+          "ET-2850, ET-3850, ET-4850"
+        ],
+        [
+          "502 Compatible 5-Pack (2 BK + CMY)",
+          "Pigment BK / Dye CMY",
+          "15,000 BK / 6,000 CMY",
+          "8,108 BK / 3,243 CMY",
+          "4,412 BK / 1,765 CMY",
+          "ET-2850, ET-3850, ET-4850, ET-15000"
+        ],
+        [
+          "Epson 542 OEM Pigment 4-Pack (Step-Up)",
+          "All-Pigment (4-Color)",
+          "7,500 BK / 6,000 CMY",
+          "4,054 BK / 3,243 CMY",
+          "2,206 BK / 1,765 CMY",
+          "EcoTank Pro ET-5150, ET-5850, ET-16600"
+        ],
+        [
+          "Canon GI-26 OEM Pigment 4-Pack (Step-Up)",
+          "All-Pigment (4-Color)",
+          "6,000 BK / 14,000 CMY",
+          "3,243 BK / 7,568 CMY",
+          "1,765 BK / 4,118 CMY",
+          "MAXIFY GX4020, GX6021, GX7021"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Idle Head-Cleaning Purges & Maintenance Box Reality on the ET-2850"
+    },
+    {
+      "type": "p",
+      "text": "Two hidden costs trip up ET-2850 owners who print infrequently. First, if your monthly volume drops below 120 pages, the printer's automated maintenance cycles consume roughly $2.40 per month in purge ink to prevent dried Piezo nozzles. Printing one quick color test page every week keeps nozzles healthy without triggering deep power-cleans."
+    },
+    {
+      "type": "p",
+      "text": "Second, unlike the ET-3850 or ET-4850 (which feature user-replaceable maintenance boxes), the ET-2850 uses an internal waste-ink pad that amortizes around $0.0009 per page in typical office use. Keeping deep-clean cycles to a minimum preserves that pad life well past 25,000 pages."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose genuine Epson 502 bottles if you print fewer than 500 pages/month: total 3-year savings from compatible ink is under $40, making OEM consistency the smarter bet.",
+        "Choose a 502 compatible 5-pack (2 Black + CMY) if your office prints 800+ black-heavy pages/month on an ET-2850/ET-3850 and wants extra black capacity.",
+        "Never mix dye black ink into the ET-2850 black tank; verify any compatible 502 black bottle specifies pigment ink for crisp text.",
+        "If your business grows past 1,000 pages/month or needs an ADF and waterproof color, step up to an EcoTank Pro (542 bottles) or Canon MAXIFY GX (GI-26 bottles)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Refill Routine for Zero Spills & Long Printhead Life"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Refill before the tank hits the bottom line",
+          "text": "Top up any channel when it reaches the lower 20% mark so air bubbles never enter the ink supply tubes."
+        },
+        {
+          "name": "Let the keyed EcoFit nozzle stop automatically",
+          "text": "Invert the 502 bottle vertically into its matching port without squeezing; the auto-stop valve shuts off flow when full."
+        },
+        {
+          "name": "Reset ink levels in the ET-2850 menu",
+          "text": "Confirm the refill on the printer's LCD screen immediately after filling so firmware counters stay synchronized with physical tank levels."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly black-and-white and color pages through our 3-Year TCO Calculator to compare the ET-2850 against EcoTank Pro, Canon MAXIFY GX, and monochrome laser printers."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use Epson 522 ink bottles in an EcoTank ET-2850?",
+      "a": "No. Epson 522 bottles use a different bottle key and all-dye ink formula designed for the ET-2720/ET-2800/ET-4800. The ET-2850 requires Epson 502 bottles with pigment black and dye CMY ink."
+    },
+    {
+      "q": "Do compatible 502 ink bottles void my Epson ET-2850 warranty?",
+      "a": "Under the US Magnuson-Moss Warranty Act, using compatible 502 bottles does not automatically void your warranty. However, Epson will not cover printhead clogs or leaks directly caused by third-party ink formulations."
+    },
+    {
+      "q": "How often should an ET-2850 print to avoid dried nozzles?",
+      "a": "Print at least 120 pages per month (or one small color document every 5 to 7 days). Below 120 pages/month, idle head-cleaning purges add roughly $2.40/month in wasted ink."
+    },
+    {
+      "q": "What paper weight works best for ET-2850 automatic duplex printing?",
+      "a": "Standard 20 lb copy paper ($0.0136/sheet) is fine for monochrome drafts, while 24 lb duplex laser paper ($0.0230/sheet) eliminates color dye show-through on double-sided reports while still saving 48% on sheet count."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-502-compatible-bottles",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-gi21-megatank-ink-bottles-g4270/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-maxify-gx4020-ink-refill-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/hp-32xl-31-compatible-refill-bottles/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

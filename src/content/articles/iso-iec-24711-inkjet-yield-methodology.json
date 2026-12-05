@@ -1,0 +1,226 @@
+{
+  "slug": "iso-iec-24711-inkjet-yield-methodology",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/iso-iec-24711-inkjet-yield-methodology/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "iso 24711 inkjet page yield explained",
+  "title": "ISO/IEC 24711 Ink Yield vs. Real Small-Office Reality",
+  "seoTitle": "ISO/IEC 24711 Inkjet Yield: Continuous Lab Runs vs. Idle Purge",
+  "metaDescription": "ISO/IEC 24711 runs inkjets continuously until dry. Add $2.40/mo idle purges & T04D1 pad wear to see true EcoTank ET-3850 & MAXIFY CPP in our TCO calculator.",
+  "excerpt": "Learn how ISO/IEC 24711 continuous inkjet testing ignores weekly head-cleaning purges, initial tube priming, and waste ink maintenance boxes—and how to model honest supertank TCO.",
+  "quickAnswer": "ISO/IEC 24711 measures inkjet cartridge and supertank bottle yields by continuously printing the 5-page ISO/IEC 24712 suite (~5% per CMYK channel) with minimal idle gaps. In real small offices printing under 120 pages/month, automatic nozzle-cleaning cycles add roughly $2.40/month ($86.40 over 3 years) plus $0.0009/page for T04D1 or MC-G01 maintenance boxes—though at 600 pages/month, an Epson EcoTank ET-3850 still hits 1.30¢/page all-in ($615.18 over 3 years).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Bright natural-daylight photograph of a US small-office print station featuring a refillable ink tank printer with visible cyan magenta yellow black front ink levels, four sealed spill-free ink refill bottles, and a snap-in ink maintenance waste box on a clean white desk, photorealistic, sharp detail, zero text, no words, no logos, no watermarks.",
+    "alt": "Refillable ink tank office printer beside four CMYK ink bottles and a replaceable ink maintenance waste box"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How ISO/IEC 24711 Testing Differs From Real Office Schedules"
+    },
+    {
+      "type": "p",
+      "text": "**ISO/IEC 24711** defines how inkjet printers—both traditional cartridge models like the **HP OfficeJet Pro 9125e** and bottle-fed supertanks like the **Epson EcoTank ET-3850**, **EcoTank Pro ET-5150**, and **Canon MAXIFY GX4020**—earn their published page-yield ratings. Test labs print the exact same **5-page ISO/IEC 24712** document suite used in color laser testing (~5% coverage per CMYK color channel on US Letter `8.5 x 11` plain paper) across three printers and three ink sets."
+    },
+    {
+      "type": "p",
+      "text": "Here is the catch that skews low-volume office budgets: **ISO/IEC 24711 runs semi-continuously**—printing dozens of pages per hour across consecutive days until nozzles starve or a chip locks. Unlike a real 3-person accounting desk that prints 15 sheets on Monday, sits idle through Thursday, and prints 20 sheets Friday afternoon, lab test printers almost never trigger deep timer-based printhead cleaning cycles or dry-cap evaporation purges."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Hidden Line Items: Idle Purges ($2.40/mo) + Waste Box ($0.0009/pg)",
+      "text": "When an office prints **under 120 pages per month**, our TCO model adds **`$2.40/month`** (`$86.40` over 36 months) to ink tank budgets for non-printing head-cleaning purges, plus **`$0.0009/page`** for replaceable waste ink absorbers like the **Epson T04D1** (`$12.99`, `~25,000–30,000` pages) or **Canon MC-G01/MC-G03** (`$14.99`, `~25,000–35,000` pages)."
+    },
+    {
+      "type": "h2",
+      "text": "Initial Tube Priming: Why 'Included Ink' Yields Vary by Model"
+    },
+    {
+      "type": "p",
+      "text": "Bottle-fed supertank buyers often assume the first set of bottles in the box yields the exact same page count as retail refills. Under **ISO/IEC 24711**, however, initial setup requires pumping liquid ink from external tanks through internal supply lines into the printhead dampers—consuming roughly 20% to 40% of the first fill depending on chassis length:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Epson EcoTank Pro ET-5150 / ET-5850 (`Epson 542`):** Retail 542 pigment bottles rate **7,500 black / 6,000 color** ISO pages, but inbox yields after initial line priming are **4,500 black / 2,800 color** pages.",
+        "**Epson EcoTank ET-3850 / ET-4850 (`Epson 502`):** Ships with enough ink to yield a full **7,500 black / 6,000 color** pages even after initialization, keeping Year-1 supply spend at `$0` for most offices.",
+        "**Canon MAXIFY GX4020 / GX7021 (`Canon GI-26`):** Includes full **6,000 black / 14,000 color** pigment yields out of the box—enough for nearly two years at 600 pages/month before buying a single refill bottle.",
+        "**Power-Strip Purge Trap:** Hard-cutting power to an inkjet via a wall switch or outlet strip at 5:00 PM breaks the automatic printhead capping routine, forcing a heavy startup purge the next morning that wastes ink and fills the `T04D1` pad twice as fast."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Low Volume (80/mo) vs. Active Office (600/mo) TCO Reality"
+    },
+    {
+      "type": "p",
+      "text": "The table below proves why monthly volume determines whether an **ISO/IEC 24711** supertank beats a laser. We compare a very light **80 pages/month** (`50` B&W + `30` Color, `2,880` pages over 36 months) against an active **600 pages/month** (`400` B&W + `200` Color, `21,600` pages) on 20 lb duplex paper (`0.71¢/page`), factoring in `$2.40/mo` idle purge losses below `120` pages/month."
+    },
+    {
+      "type": "table",
+      "caption": "ISO/IEC 24711 Inkjet & Tank 3-Year TCO: 80 Pages/Mo Idle-Heavy vs. 600 Pages/Mo Active Office (OEM)",
+      "headers": [
+        "Printer & Supply Model (Upfront)",
+        "Workload & Coverage",
+        "All-In CPP",
+        "3-Yr Supplies",
+        "3-Yr Maint / Purge",
+        "3-Yr All-In TCO"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L2460DW** (`$159`, Mono Laser)",
+          "80/mo @ 5% ISO",
+          "4.51¢/pg",
+          "$88.99",
+          "$24.00 (DR830)",
+          "**$292.36**"
+        ],
+        [
+          "**Brother HL-L3280CDW** (`$299`, Color Laser)",
+          "80/mo (50/30) @ 5%",
+          "10.71¢/pg",
+          "$464.98",
+          "$18.24 (DR229CL)",
+          "**$802.59**"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (`$349`, `GI-26` Tank)",
+          "80/mo (50/30) @ 5%",
+          "4.57¢/pg",
+          "$0.00 (Inbox)",
+          "$88.99 (Purge+Pad)",
+          "**$458.36**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (`$379`, `502` Tank)",
+          "80/mo (50/30) @ 5%",
+          "4.33¢/pg",
+          "$0.00 (Inbox)",
+          "$88.99 (Purge+Pad)",
+          "**$488.36**"
+        ],
+        [
+          "**HP OfficeJet Pro 9125e** (`$249`, `936e` Cart.)",
+          "80/mo (50/30) @ 5%",
+          "6.23¢/pg",
+          "$189.98",
+          "$0.00",
+          "**$459.35**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (`$379`, `502` Tank)",
+          "600/mo (400/200) @ 5%",
+          "1.30¢/pg",
+          "$63.98",
+          "$19.44 (T04D1)",
+          "**$615.18**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (`$379`, `502` Tank)",
+          "600/mo (400/200) @ 10%",
+          "1.73¢/pg",
+          "$146.95",
+          "$19.44 (T04D1)",
+          "**$698.15**"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (`$349`, `GI-26` Tank)",
+          "600/mo (400/200) @ 10%",
+          "2.18¢/pg",
+          "$127.96",
+          "$19.44 (MC-G03)",
+          "**$649.16**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`$549`, `542`)",
+          "600/mo (400/200) @ 10%",
+          "2.31¢/pg",
+          "$239.95",
+          "$19.44 (T04D1)",
+          "**$961.15**"
+        ],
+        [
+          "**HP OfficeJet Pro 9125e** (`$249`, `936e` Cart.)",
+          "600/mo (400/200) @ 10%",
+          "10.37¢/pg",
+          "$1,729.81",
+          "$0.00",
+          "**$2,131.57**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Maintenance Boxes Matter Past 25,000 Pages"
+    },
+    {
+      "type": "p",
+      "text": "Every cleaning purge, borderless overspray pass, and startup flush sprays ink into an internal sponge tray. Older consumer inkjets soldered or buried those waste pads permanently—turning a `$20` sponge saturation into a bricked printer. Modern office tanks solve this: the **Epson T04D1** (`ET-3850`, `ET-4850`, `ET-5150`), **Epson C9345** (`ET-5850`), and **Canon MC-G01/MC-G03** (`MAXIFY GX4020–GX7021`) are **user-replaceable chipped maintenance boxes** costing roughly `$12.99–$19.99` every `25,000–50,000` pages (`$0.0009/page`). Always keep one spare box in your supply closet so a full-pad warning never stops tax-week printing."
+    },
+    {
+      "type": "h2",
+      "text": "4 Practices to Capture Full ISO/IEC 24711 Bottle Yields"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Leave ink tanks powered on in Sleep Mode",
+          "text": "EcoTank and MAXIFY engines draw minimal standby power (`~4.20/year` total electricity benchmark) and seal their piezo/thermal printheads cleanly in Sleep Mode—avoiding morning startup purges."
+        },
+        {
+          "name": "Print a 1-page color nozzle check every Monday if volume is low",
+          "text": "If a remote office prints under 120 pages/month, a weekly tiny CMYK test strip prevents stubborn dried nozzles that otherwise require ink-hungry deep cleaning cycles."
+        },
+        {
+          "name": "Avoid cartridge inkjets above 200 pages/month",
+          "text": "At 600 pages/month (`10%` dense), the cartridge-based **HP OfficeJet Pro 9125e** spends **`$1,729.81` on `936e` cartridges** (`$2,131.57` TCO)—more than **3x** the `Canon MAXIFY GX4020` (`$649.16`)."
+        },
+        {
+          "name": "Match ink chemistry to paper handling",
+          "text": "Choose **all-pigment bottles** (**Epson 542** or **Canon GI-26**) for contracts and highlighted financial sheets; reserve **Epson 502** dye CMY (`ET-3850`) for internal color and coated flyers."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your true monthly page count—including under-120/mo idle purge overhead and T04D1 maintenance box amortization—in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does an Epson EcoTank ET-3850 look more expensive per page at 80 pages/month than at 600 pages/month?",
+      "a": "At 80 pages/month, non-printing head-cleaning purges ($2.40/month) spread across only 80 sheets add 3.00 cents per page on top of ink and paper. At 600 pages/month, regular daily printing keeps nozzles wet naturally, dropping all-in OEM cost to 1.30 cents per page at 5% ISO coverage."
+    },
+    {
+      "q": "What happens when the Epson T04D1 maintenance box reaches end of life?",
+      "a": "The printer pauses printing with a maintenance box full message until you swap in a new chipped T04D1 module (taking about two minutes with a small Phillips screwdriver). Unlike older non-serviceable inkjets, replacing the $12.99 box resets the waste counter immediately."
+    },
+    {
+      "q": "Are ISO/IEC 24711 yields realistic for all-pigment tanks like Epson 542 and Canon GI-26?",
+      "a": "At 5% ISO coverage and active weekly office volume (250+ pages/month), yes—real yields closely track ISO/IEC 24711 ratings. On 10% dense contracts (1.85x) or 20% flyers (3.40x), divide the 7,500/6,000 Epson 542 or 6,000/14,000 Canon GI-26 rating by the coverage factor just like laser toner."
+    },
+    {
+      "q": "Should an office printing 70 pages/month buy a monochrome laser instead of an ink tank?",
+      "a": "If you rarely need color, yes: a Brother HL-L2460DW ($159) costs $292.36 over 3 years at 80 B&W pages/month versus $488.36 on an EcoTank ET-3850, and laser toner powder never dries out during multi-week idle stretches."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/canon-gi26-6000-black-14000-color-yield-math/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn830-vs-tn830xl-page-yield-math/",
+    "/page-yield-iso-standards-and-coverage-math/canon-067-vs-067h-yield-and-drum-math/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

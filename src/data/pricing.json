@@ -1,0 +1,46 @@
+{
+  "currency": "USD",
+  "horizonMonths": 36,
+  "paperOptions": {
+    "standard20lbCase": {
+      "label": "20 lb Bulk Copy Case (5,000 sheets)",
+      "costPerSheetUsd": 0.0136,
+      "costPerReamUsd": 6.80
+    },
+    "duplex24lbLaser": {
+      "label": "24 lb Duplex Laser Paper (98 Bright)",
+      "costPerSheetUsd": 0.0230,
+      "costPerReamUsd": 11.50
+    },
+    "presentation28lb": {
+      "label": "28 lb Color Presentation Paper",
+      "costPerSheetUsd": 0.0360,
+      "costPerReamUsd": 18.00
+    }
+  },
+  "coverageMultipliers": {
+    "iso5": {
+      "label": "5% ISO Standard (Light Memos / Invoices)",
+      "factor": 1.00
+    },
+    "dense10": {
+      "label": "10% Dense Text (Legal Contracts / Tax Forms)",
+      "factor": 1.85
+    },
+    "heavy20": {
+      "label": "20% Heavy Graphics (Flyers / Charts / Reports)",
+      "factor": 3.40
+    }
+  },
+  "inkTankIdleOverhead": {
+    "lowVolumeMonthlyThreshold": 120,
+    "lowVolumeMonthlyPurgeCostUsd": 2.40,
+    "normalMaintenanceBoxAmortizedPerPageUsd": 0.0009
+  },
+  "duplexPaperSavingsFactor": 0.52,
+  "electricityBenchmarks": {
+    "usCommercialKwhUsd": 0.165,
+    "laserAnnualStandbyAndPrintUsd": 18.50,
+    "inkTankAnnualStandbyAndPrintUsd": 4.20
+  }
+}

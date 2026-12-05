@@ -1,0 +1,197 @@
+{
+  "slug": "hp-smart-tank-6001-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/hp-smart-tank-6001-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hp smart tank 6001 cost per page 3 year tco",
+  "title": "HP Smart Tank 6001 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "HP Smart Tank 6001 Cost Per Page & 3-Year TCO ($279 Tank)",
+  "metaDescription": "HP Smart Tank 6001 3-year TCO audit: $279 upfront, 0.59¢ blended OEM CPP, and 683-page break-even vs OfficeJet Pro 9125e. Try the TCO calculator.",
+  "excerpt": "A 36-month cost-per-page audit of the $279 HP Smart Tank 6001 Duplex Tank (HP 32XL / 31 ink, 6,000 black / 8,000 color inbox yield, flatbed-only scanner) across 100 to 2,500 monthly pages. Pinpoints break-even math against the Epson EcoTank ET-2850, ET-3850, and HP OfficeJet Pro 9125e.",
+  "quickAnswer": "At $279 upfront, the HP Smart Tank 6001 delivers the lowest 3-year TCO in HP's tank lineup: 0.41¢ monochrome and 1.01¢ color OEM including $0.0009/page modeled maintenance overhead—equal to 0.59¢ blended supply-plus-maintenance CPP at a 70/30 B&W/color mix (1.29¢ all-in on 20 lb duplex paper). Over 36 months, total ex-paper cost runs $306.09 ($369.74 all-in) at 250 pages/month and $435.35 ($689.94 all-in) at 1,000 pages/month, breaking even against the $249 HP OfficeJet Pro 9125e in just 683 pages.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-three-quarter view of a compact white and light grey duplex ink tank all-in-one printer with a clean flatbed lid and 250-sheet enclosed front paper tray on a US solo-practitioner home-office desk beside HP-style ink bottles and duplex US Letter reports, soft natural window light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact duplex ink tank printer with flatbed scanner and front paper cassette on a solo-office desk beside refill bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "HP Smart Tank 6001 Positioning: $279 Duplex Tank Without an ADF"
+    },
+    {
+      "type": "p",
+      "text": "The **HP Smart Tank 6001** ($279 modeled upfront price) strips out the 35-sheet automatic document feeder, Ethernet jack, and fax modem found on the $349 Smart Tank 7301 and $399 Smart Tank 7602, while stepping engine speed down slightly to **12 ppm monochrome / 7 ppm color** and a **1,000-page recommended monthly maximum**. Yet HP retains the two features that matter most for solo practitioners, home-office bookkeepers, and micro-agencies: **automatic duplex printing**, a **250-sheet enclosed front paper cassette**, and **user-swappable thermal printheads**."
+    },
+    {
+      "type": "p",
+      "text": "Critically, HP does not penalize buyers on ink yield at the $279 price point. The 6001 ships with the full **6,000 black / 8,000 color** inbox bottles and refills with standard **HP 32XL / 31** ink—meaning every page prints at the exact same **0.59¢ blended OEM CPP** as units costing $70–$120 more."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Upfront Price:** $279 ($70 below Smart Tank 7301; $120 below Smart Tank 7602).",
+        "**Inbox Yield:** Full **6,000 black / 8,000 color** ISO/IEC 24711 pages.",
+        "**Print & Scan Specs:** 12 ppm black / 7 ppm color, auto-duplex print on US Letter (8.5x11) and Legal (8.5x14), 250-sheet front tray, flatbed scanner only (no ADF), dual-band Wi-Fi.",
+        "**Duty Ceiling:** 1,000 pages/month recommended maximum; **HP 32XL / 31** consumables."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "HP 32XL / 31 Cost Per Page Math (OEM vs. Compatible)"
+    },
+    {
+      "type": "p",
+      "text": "Replacing ink with genuine **HP 32XL pigment black** ($18.99 / 6,000 pages = **0.32¢/page**) and **HP 31 dye CMY** ($47.99 / 8,000 pages = **0.60¢/page** color ink) yields raw page costs of **0.32¢ mono / 0.92¢ color** (**0.17¢ / 0.44¢** on $9.99/$21.99 compatibles). Including our **$0.0009/page** modeled absorber maintenance factor puts supply-plus-maintenance costs at **0.41¢ mono / 1.01¢ color OEM** (**0.26¢ / 0.53¢ compatible**), or **0.59¢ blended OEM CPP** (**0.34¢ compatible**) at a 70/30 B&W/color split."
+    },
+    {
+      "type": "p",
+      "text": "With auto-duplexing (`0.52` factor) on **20 lb bulk Letter copy paper** (**0.707¢/page duplex**), all-in CPP lands at **1.29¢/page OEM** (**1.05¢ compatible**). Switching to **24 lb 98-bright duplex laser paper** (**1.196¢/page duplex**) adds **$175.97** across 36,000 pages ($430.56 vs. $254.59)—a worthwhile upgrade for client packets, but avoidable on internal drafts."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Volume Scenarios"
+    },
+    {
+      "type": "p",
+      "text": "Using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) assumptions—discrete whole-bottle restocking after inbox exhaustion plus the **$2.40/month ($86.40/3-year)** idle purge penalty below 120 pages/month—below is the Smart Tank 6001's 3-year cash projection:"
+    },
+    {
+      "type": "table",
+      "caption": "HP Smart Tank 6001: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Mode",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "Year 1 Total (Ex-Paper)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        ["100 / mo (70/30)", "OEM HP 32XL/31", "2.99¢", "3.69¢", "0 BK / 0 CMY ($0.00)", "$308.88", "$368.64", "$394.10"],
+        ["250 / mo (175/75)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "1 BK / 0 CMY ($18.99)", "$281.70", "$306.09", "$369.74"],
+        ["250 / mo (175/75)", "Compatible", "0.34¢", "1.05¢", "1 BK / 0 CMY ($9.99)", "$281.70", "$297.09", "$360.74"],
+        ["1,000 / mo (700/300)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "4 BK / 1 CMY ($123.95)", "$308.79", "$435.35", "$689.94"],
+        ["1,000 / mo (700/300)", "Compatible", "0.34¢", "1.05¢", "4 BK / 1 CMY ($61.95)", "$299.79", "$373.35", "$627.94"],
+        ["2,500 / mo* (1,750/750)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "10 BK / 3 CMY ($333.87)", "$410.96", "$693.87", "$1,330.35"],
+        ["2,500 / mo* (1,750/750)", "Compatible", "0.34¢", "1.05¢", "10 BK / 3 CMY ($165.87)", "$357.96", "$525.87", "$1,162.35"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Warning: **2,500 pages/month** is **2.5x above** the Smart Tank 6001's 1,000-page monthly ceiling; at 7 ppm color, heavy queues will stall workgroups—step up to the $849 **Epson EcoTank Pro ET-5850** (25/25 ppm) instead. At **250 to 1,000 pages/month**, however, the 6001 is remarkably frugal: at 250/mo, a single $18.99 black bottle in Year 3 is the only refill needed over 36 months."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Sensitivity: 5% Memos vs. 10% Contracts vs. 20% Brochures"
+    },
+    {
+      "type": "p",
+      "text": "Even at the 6001's 1,000-page/month ceiling, shifting from light 5% ISO invoices to 20% color charts adds $333.87 in OEM ink over three years (`$435.35` to `$769.22` ex-paper), keeping total print spend far below cartridge inkjets."
+    },
+    {
+      "type": "table",
+      "caption": "HP Smart Tank 6001 Coverage Sensitivity at 1,000 Pages/Month (700 B&W / 300 Color, OEM)",
+      "headers": [
+        "Coverage Scenario",
+        "Multiplier",
+        "OEM Mono+Maint CPP",
+        "OEM Color+Maint CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        ["5% ISO Standard", "1.00x", "0.41¢", "1.01¢", "0.59¢", "4 BK / 1 CMY ($123.95)", "$435.35 / $689.94"],
+        ["10% Dense Text", "1.85x", "0.68¢", "1.79¢", "1.01¢", "7 BK / 2 CMY ($228.91)", "$540.31 / $794.90"],
+        ["20% Heavy Graphics", "3.40x", "1.17¢", "3.21¢", "1.78¢", "14 BK / 4 CMY ($457.82)", "$769.22 / $1,023.81"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Smart Tank 6001 ($279) vs. Epson EcoTank ET-2850 ($279) & ET-3850 ($379)",
+      "text": "Both entry duplex tanks cost $279 upfront, yet the Epson EcoTank ET-2850 wins 36-month TCO by $21.99 ex-paper ($413.36 vs. $435.35 OEM at 1,000/mo) because Epson includes 7,500 inbox black pages (1,500 more than HP). Choose the Smart Tank 6001 over the ET-2850 if you want a 250-sheet enclosed front paper tray (vs. Epson's 100-sheet open rear feed) and swappable printheads—and save $78.01 vs. the $379 ET-3850 if you never batch-scan via an ADF."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Solver: Smart Tank 6001 vs. Cartridge Inkjets & Lasers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. HP OfficeJet Pro 9125e ($249 upfront, 4.98¢ OEM CPP):** Paying just $30 more upfront for the 6001 breaks even in **683 pages** OEM (~3 weeks at 1,000/mo) or **1,185 pages** compatible, saving **$1,353.48** over three years OEM ($435.35 vs. $1,788.83 ex-paper).",
+        "**vs. [Brother HL-L3280CDW Color Laser](/cost-per-page-and-tco-benchmarks/brother-hl-l3280cdw-cost-per-page-and-3-year-tco/) ($299 upfront, 8.83¢ OEM CPP):** The 6001 starts $20 cheaper AND runs 15x cheaper per page OEM, saving **$2,836.50** over 36,000 pages ($435.35 vs. $3,271.85)—or **$900.50** even when the Brother runs compatible TN229XL toner.",
+        "**vs. Compact Mono Lasers ([HP LaserJet M209dw](/cost-per-page-and-tco-benchmarks/hp-laserjet-m209dw-cost-per-page-and-3-year-tco/) & [Brother MFC-L2750DW](/cost-per-page-and-tco-benchmarks/brother-mfc-l2750dw-cost-per-page-and-3-year-tco/)):** Even at 100% black-and-white output, the $159 M209dw ($1,403.85 OEM at 1,000/mo) and $279 MFC-L2750DW ($1,658.85 OEM) burn far more in toner, while the high-duty [Brother HL-L6210DW](/cost-per-page-and-tco-benchmarks/brother-hl-l6210dw-cost-per-page-and-3-year-tco/) ($1,044.96 OEM) earns its keep strictly via 50 ppm speed."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules & Low-Volume Idle Trap",
+      "text": "While the Magnuson-Moss Warranty Act protects your right to use compatible HP 32XL/31 ink without voiding coverage, compatible bottles save only $62 over 36,000 pages ($373.35 vs. $435.35)—most buyers prefer OEM reliability. Watch the low-volume threshold: printing below 120 pages/month incurs ~$2.40/month ($86.40/3 years) in head-cleaning purge ink, raising 100/mo blended CPP from 0.59¢ to 2.99¢."
+    },
+    {
+      "type": "h2",
+      "text": "Deployment Steps for Solo Offices Buying the Smart Tank 6001"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify you can live without an ADF and Ethernet",
+          "text": "If you scan multi-page packets weekly or wire printers over LAN, spend $70 more for the Smart Tank 7301 ($349) rather than feeding sheets one by one on the 6001's flatbed."
+        },
+        {
+          "name": "Cap monthly workloads at 1,000 pages",
+          "text": "Staying inside the 1,000-page ceiling prevents 7 ppm color bottlenecks and keeps thermal printheads running cleanly through Year 3."
+        },
+        {
+          "name": "Load 20 lb Letter cases and set duplex as default",
+          "text": "A 250-sheet front cassette holds half a ream at once; setting duplex default holds paper expense to 0.707¢/page ($254.59 over 36,000 pages)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Deciding between the $279 Smart Tank 6001, Epson ET-2850, or a compact mono laser? Model your exact monthly pages in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the biggest difference between the $279 Smart Tank 6001 and $349 Smart Tank 7301?",
+      "a": "Both use identical HP 32XL / 31 bottles and cost the exact same 0.59¢/page blended OEM CPP. The $279 Smart Tank 6001 removes the 35-sheet ADF, Ethernet port, and drops speeds from 15/9 ppm to 12/7 ppm (1,000 max/month vs. 1,500), saving $70 over 3 years if you rarely batch-scan."
+    },
+    {
+      "q": "Should we buy the $279 HP Smart Tank 6001 or the $279 Epson EcoTank ET-2850?",
+      "a": "At 1,000 pages/month over 36 months, the ET-2850 costs $21.99 less ex-paper ($413.36 vs. $435.35 OEM) because of Epson's 7,500-page inbox black yield. However, the Smart Tank 6001 offers a 250-sheet enclosed front paper cassette (versus Epson's 100-sheet rear tray) and user-swappable thermal printheads."
+    },
+    {
+      "q": "How fast does the Smart Tank 6001 beat the $249 HP OfficeJet Pro 9125e?",
+      "a": "In just 683 pages on OEM ink—less than three weeks at 1,000 pages/month—because the 6001's 0.59¢ blended supply CPP undercuts the 9125e's 4.98¢ cartridge CPP by 4.39¢/page, erasing the $30 upfront gap almost immediately."
+    },
+    {
+      "q": "Why does 20 lb vs. 24 lb paper change 3-year TCO more than OEM vs. compatible ink?",
+      "a": "At 1,000 pages/month (36,000 pages), upgrading from 20 lb duplex paper ($254.59) to 24 lb 98-bright duplex stock ($430.56) adds $175.97—nearly triple the $62.00 difference between genuine HP ink ($123.95) and third-party compatible bottles ($61.95)."
+    }
+  ],
+  "amazonProductIds": [
+    "hp-32xl-31-bottles",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-l2750dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l6210dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-laserjet-m209dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

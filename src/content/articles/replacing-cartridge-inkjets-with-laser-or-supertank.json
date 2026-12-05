@@ -1,0 +1,218 @@
+{
+  "slug": "replacing-cartridge-inkjets-with-laser-or-supertank",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/replacing-cartridge-inkjets-with-laser-or-supertank/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "replacing cartridge inkjet with laser or supertank",
+  "title": "Replacing Cartridge Inkjets: Laser vs. Supertank 3-Year Payback",
+  "seoTitle": "Replacing Cartridge Inkjets: Laser vs. Supertank 3-Yr Payback",
+  "metaDescription": "Replace pricey cartridge inkjets: HP 9125e/WF-4830 ($1,993–$2,278) vs. EcoTank ET-4850 ($838) or Brother MFC-L2820DW laser. Model your payback in our tool.",
+  "excerpt": "Retiring a traditional cartridge inkjet cuts 3-year office printing costs by $1,150 to $1,440—but choosing between a monochrome laser MFP and a refillable supertank depends on your color share and monthly idle gaps. This payback guide models exact break-even volumes against HP OfficeJet Pro and Epson WorkForce baselines.",
+  "quickAnswer": "Replacing a cartridge inkjet like the $249 HP OfficeJet Pro 9125e ($1,993.42 3-year TCO at 1,000 mixed pages/month) or $229 Epson WorkForce Pro WF-4830 ($2,278.26) with a $449 Epson EcoTank ET-4850 supertank ($837.95) cuts 36-month spending by $1,155.47 to $1,440.31—paying back the $200–$220 hardware gap in 4,057 to 4,894 pages (Month 5). However, for 100% B&W workflows or sporadic offices under 120 pages/month, a $249 Brother MFC-L2820DW mono laser ($393.45 at 100/mo; $1,103.45 compatible at 1,000/mo) eliminates dried printheads altogether.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial studio photograph of an older cartridge inkjet office printer being replaced on a US small-business supply counter by a modern compact monochrome laser all-in-one and a sleek refillable color ink tank printer, sealed ink refill bottles and a high-yield black toner box beside US Letter paper reams, soft daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Small-office workstation showing a refillable color supertank printer and monochrome laser MFP replacing a cartridge inkjet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Keeping a Traditional Cartridge Inkjet"
+    },
+    {
+      "type": "p",
+      "text": "Small-office buyers frequently keep a **$229 to $249 cartridge inkjet** on the reception counter because the upfront purchase feels painless and replacement cartridges sit at every local big-box store. Yet when you audit **replacing cartridge inkjet with laser or supertank** across a 36-month office horizon, traditional sponge-and-chip cartridges represent the worst per-page economics in modern office hardware."
+    },
+    {
+      "type": "p",
+      "text": "In our standardized benchmark, the **HP OfficeJet Pro 9125e** ($249 modeled retail) ships with just **500 black and 400 color starter pages** before forcing recurring **HP 936e** purchases ($69.99 black for 2,500 pages = 2.80¢; $119.99 CMY set for 1,650 pages -> 10.07¢ color). Its **Epson WorkForce Pro WF-4830** counterpart ($229 modeled retail) is even harsher, shipping with **350 black / 300 color inbox pages** and consuming **Epson 822XL** cartridges ($42.99 / 1,100 black = 3.91¢; $89.99 / 1,100 CMY -> 12.09¢ color). On a standard **75% B&W / 25% color** small-office print mix at 5% ISO coverage, OEM supplies push all-in CPP (including duplexed 20 lb paper) to **5.32¢/page on the 9125e** and **6.66¢/page on the WF-4830**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The 350-Page Starter Cartridge Trap",
+      "text": "At 1,000 pages per month, a 350-to-500-page starter cartridge runs dry inside the first 10 business days. Worse, cartridge inkjets run aggressive automatic nozzle-cleaning cycles whenever a channel sits idle, burning paid cartridge ink at 4¢ to 12¢ per page equivalence just to keep heads clear."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Upgrade Payback: Cartridge Inkjet vs. Supertank vs. Laser"
+    },
+    {
+      "type": "p",
+      "text": "We modeled three practical replacement paths in our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) across **100, 500, and 1,000 pages/month** using 5% ISO coverage and duplexed 20 lb bulk US Letter paper ($0.00707/page): a color **Epson EcoTank ET-4850** ($449 modeled retail, 15/8 ppm, 7,500 black / 6,000 color inbox), a commercial pigment **Epson EcoTank Pro ET-5850** ($849, 25/25 ppm), and a 36 ppm **Brother MFC-L2820DW** monochrome laser MFP ($249, TN830XL + DR830)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Upgrade TCO: Cartridge Inkjets vs. Supertank vs. Laser MFPs (5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Printer Model (Role)",
+        "Print Mix & Supply Tier",
+        "All-In CPP",
+        "3-Yr TCO @ 100/mo",
+        "3-Yr TCO @ 500/mo",
+        "3-Yr TCO @ 1,000/mo",
+        "Payback vs. HP 9125e"
+      ],
+      "rows": [
+        [
+          "HP OfficeJet Pro 9125e ($249)",
+          "75/25 Mix · OEM 936e",
+          "5.32¢",
+          "$464.44",
+          "$1,156.21",
+          "$1,993.42",
+          "Baseline"
+        ],
+        [
+          "Epson WorkForce Pro WF-4830 ($229)",
+          "75/25 Mix · OEM 822XL",
+          "6.66¢",
+          "$473.42",
+          "$1,232.14",
+          "$2,278.26",
+          "Baseline (+$285 vs 9125e)"
+        ],
+        [
+          "Epson EcoTank ET-4850 ($449)",
+          "75/25 Mix · OEM 502",
+          "1.24¢",
+          "$564.10",
+          "$611.49",
+          "$837.95",
+          "4,894 pgs (Mo 5 @ 1k/mo)"
+        ],
+        [
+          "Epson EcoTank Pro ET-5850 ($849)",
+          "75/25 Mix · OEM 542",
+          "1.51¢",
+          "—",
+          "$1,127.47",
+          "$1,375.94",
+          "15,727 pgs (Mo 18 @ 1k/mo)"
+        ],
+        [
+          "Brother MFC-L2820DW ($249)",
+          "100% B&W · OEM TN830XL",
+          "4.51¢",
+          "$393.45",
+          "$1,060.22",
+          "$1,871.45",
+          "Beats 9125e @ <120/mo"
+        ],
+        [
+          "Brother MFC-L2820DW ($249)",
+          "100% B&W · Compat TN830XL",
+          "2.37¢",
+          "—",
+          "$676.22",
+          "$1,103.45",
+          "Immediate ($0 upfront diff)"
+        ],
+        [
+          "Brother MFC-L3780CDW ($499)",
+          "75/25 Mix · Compat TN229XL",
+          "3.42¢",
+          "$652.25 (OEM)",
+          "$1,052.23",
+          "$1,638.45",
+          "13,115 pgs vs 9125e OEM"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The numbers split cleanly into three operational profiles. First, if your office prints **500 to 1,500 pages/month with color charts or flyers**, upgrading from the HP 9125e to the **$449 Epson EcoTank ET-4850** saves **$544.72 at 500/mo** ($611.49 vs. $1,156.21), **$1,155.47 at 1,000/mo** ($837.95 vs. $1,993.42), and **$1,646.23 at 1,500/mo** ($1,064.42 vs. $2,710.65). Even against a compatible-cartridge 9125e ($826.21 at 500/mo), the ET-4850 still wins by **$223.72** at 500/mo. Upgrading from the WF-4830 pays back even faster—just **4,057 pages** (Month 5 at 1,000/mo or Month 10 at 500/mo), freeing **$1,440.31** over three years at 1,000 pages/month."
+    },
+    {
+      "type": "p",
+      "text": "Second, notice the surprising trap if you swap a cartridge inkjet for an **OEM color laser** like the **$499 Brother MFC-L3780CDW** without approving compatible toner: on genuine TN229XL cartridges (**8.75¢** all-in CPP), 1,000 mixed pages/month costs **$3,366.45** over three years—**$1,373.03 more** than keeping the HP OfficeJet Pro 9125e! A color laser only outperforms a modern high-yield cartridge inkjet on 3-year cash cost when you run chipped compatible toner (**$1,638.45** at 1,000/mo) or need 31 ppm speed and highlighter-proof output."
+    },
+    {
+      "type": "h2",
+      "text": "When Replacing With a Monochrome Laser Beats Every Supertank"
+    },
+    {
+      "type": "p",
+      "text": "Before buying a supertank, audit how many color pages your staff actually needs. If 95%+ of your output is invoices, manifests, tax returns, or legal pleadings, installing a **$249 Brother MFC-L2820DW** monochrome laser MFP gives you **36 ppm speed**, a **50-sheet ADF**, and zero nozzle-clog downtime. At **100 pages/month** (below our 120-page/month idle threshold), any ink tank incurs **$2.40/month ($86.40 over 3 years)** in wasted head-cleaning ink, pushing the EcoTank ET-4850 to **$564.10** while the dry-toner MFC-L2820DW stays at **$393.45**—a **$170.65 win**."
+    },
+    {
+      "type": "p",
+      "text": "Even at **500 to 1,000 B&W pages/month**, the MFC-L2820DW running chipped compatible **TN830XL** toner (**2.37¢** all-in including **DR830** drum amortization) costs **$676.22 at 500/mo** and **$1,103.45 at 1,000/mo**, crushing the WF-4830 ($1,902.26 at 1,000 B&W/mo) by **$798.81** and beating the HP 9125e ($1,553.44 at 1,000 B&W/mo OEM) by **$449.99**—with zero risk of HP Dynamic Security firmware blocking cartridges or ink drying during a slow month. Compare the [Brother MFC-L2820DW TCO audit](/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/) with the [Epson EcoTank ET-4850 TCO audit](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-4850-cost-per-page-and-3-year-tco/) to see each machine's full curve."
+    },
+    {
+      "type": "h2",
+      "text": "The 20% Heavy-Graphics & Dye-vs-Pigment Reality Check"
+    },
+    {
+      "type": "p",
+      "text": "If your office prints real estate flyers, insurance packets, or medical charts at **20% coverage** (**3.40x** ISO factor) on **24 lb duplex paper**, cartridge inkjets collapse financially. At **1,000 pages/month (50/50 mix, 20% coverage)**, the HP OfficeJet Pro 9125e climbs to **23.08¢ all-in CPP** and **$6,868.94 over 36 months**, while the EcoTank ET-4850 holds at **3.42¢ all-in** and **$1,513.78**—saving **$5,355.16**."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Dye Color Bottles vs. All-Pigment Pro Supertanks",
+      "text": "Remember that consumer EcoTank models like the ET-4850 use pigment black paired with dye cyan, magenta, and yellow (Epson 502). Dye color pops on brochure stock but smears under wet fingers or highlighters on plain 20 lb copy paper. If your staff highlights color tables or mails outdoor invoices, step up to an all-pigment tank like the Epson EcoTank Pro ET-5850 ($849) or Canon MAXIFY GX6021/GX7021."
+    },
+    {
+      "type": "h2",
+      "text": "Decision Framework: Which Replacement Should Your Office Buy?"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Last Quarter's Cartridge Receipts and Actual Color Share",
+          "text": "Divide total B&W vs. color pages over the past 90 days. If color accounts for under 5% of volume, stop subsidizing four color channels and move to a 36 ppm monochrome laser MFP."
+        },
+        {
+          "name": "Buy Brother MFC-L2820DW for <120 Pages/Month or High-Speed B&W Contracts",
+          "text": "At $249 upfront with zero drying risk and 1.67¢/page compatible supply CPP (plus DR830 drum), it protects irregular desks and blasts through 50-page scan batches."
+        },
+        {
+          "name": "Buy Epson EcoTank ET-4850 for 250–1,500 Mixed Pages/Month",
+          "text": "With 7,500 black and 6,000 color inbox pages and 1.24¢ all-in CPP, it recovers its $200 price delta over an HP 9125e in Month 5 at 1,000 pages/month."
+        },
+        {
+          "name": "Step Up to EcoTank Pro ET-5850 for 1,500+ Mixed Pages or Highlighter-Safe Pigment",
+          "text": "At 25/25 ppm with dual 250-sheet trays and all-pigment Epson 542 bottles, it pays back against cartridge inkjets in 12 to 18 months while matching laser water resistance."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your current cartridge inkjet volume and color percentage in our Break-Even Volume Calculator to see the exact month a laser or supertank pays for itself."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does it take for an EcoTank supertank to pay back over a cartridge inkjet?",
+      "a": "Compared to a $249 HP OfficeJet Pro 9125e (5.32 cents all-in OEM CPP on a 75/25 mix), a $449 Epson EcoTank ET-4850 (1.24 cents all-in CPP) breaks even in 4,894 cumulative pages—Month 5 at 1,000 pages/month or Month 10 at 500 pages/month—and saves $1,155.47 over three years at 1,000 pages/month."
+    },
+    {
+      "q": "Why would a small office ever pick a monochrome laser over a supertank when replacing an inkjet?",
+      "a": "If your office prints under 120 pages/month or goes two weeks between print runs, ink tank purge cycles add $2.40/month ($86.40 over 3 years) and risk clogged nozzles, whereas a dry-toner Brother MFC-L2820DW sits idle cleanly ($393.45 vs. $564.10 at 100 pages/month) and prints 100% B&W text at 36 ppm instead of 15 ppm."
+    },
+    {
+      "q": "Does switching to a color laser always save money compared to a cartridge inkjet?",
+      "a": "No. On OEM toner, an entry color laser MFP like the Brother MFC-L3780CDW costs 8.75 cents all-in per page ($3,366.45 over 3 years at 1,000 mixed pages/month), which is $1,373 more than an OEM HP OfficeJet Pro 9125e ($1,993.42). Color lasers only undercut cartridge inkjets on 3-year cash spend when running chipped compatible toner ($1,638.45)."
+    },
+    {
+      "q": "Can compatible cartridges or third-party ink void my new printer warranty?",
+      "a": "No. Under the US Magnuson-Moss Warranty Act, manufacturers cannot void a hardware warranty simply because you used third-party toner or ink bottles, unless they prove the third-party supply directly caused physical damage. Still, because OEM EcoTank 502 bottles already yield 0.25 cents black and 1.00 cent color, most offices stay OEM on supertanks."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-et-4850",
+    "brother-mfc-l2820dw-mono-mfp"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l5210dw-vs-hp-laserjet-pro-4001dw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l5210dw-vs-kyocera-ecosys-pa4500x-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l8360cdw-vs-hp-color-laserjet-4201dw-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

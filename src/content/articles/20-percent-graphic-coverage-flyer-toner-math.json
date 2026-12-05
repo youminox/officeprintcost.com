@@ -1,0 +1,211 @@
+{
+  "slug": "20-percent-graphic-coverage-flyer-toner-math",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/20-percent-graphic-coverage-flyer-toner-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "20 percent coverage flyer printing cost",
+  "title": "20%–35% Flyer Coverage: True Cost Per Color Handout",
+  "seoTitle": "20% Flyer Coverage Cost: Color Laser vs. Tank Per-Handout Math",
+  "metaDescription": "20% graphic flyers (3.40x) shrink TN229XL yield to 676 pages, pushing 300/mo 28 lb flyers to $6,516 vs $928 on MAXIFY GX4020. Run our 3-Yr TCO calculator.",
+  "excerpt": "See why 20% to 35% graphic flyers collapse color laser cartridge life by 71% to 85% and push a $299 laser over $6,500 in 36 months—while pigment ink tanks break even in under 130 handouts.",
+  "quickAnswer": "At 20% graphic coverage (3.40x ISO multiplier), a 2,300-page Brother TN229XL color toner set delivers only 676 flyers—and 35% full-bleed designs halve yield yet again. Printing 300 color handouts/month on 28 lb presentation paper costs $6,516.04 over 3 years (69.35¢/flyer) on an OEM Brother HL-L3280CDW versus $927.50 (7.69¢/flyer) on a Canon MAXIFY GX4020, breaking even in 82 flyers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Clean overhead studio photograph of vibrant 20% to 35% color graphic marketing flyers printed on thick 28 lb US Letter 8.5x11 presentation stock fanned out beside four translucent ink tank bottles and a high-yield laser toner set on a bright oak real estate office counter, crisp natural light, photorealistic, zero readable text, no logos, no watermarks.",
+    "alt": "Color marketing flyers on 28 lb US Letter paper beside ink refill bottles and color toner cartridges on an office counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 20%–35% Marketing Flyers Shatter 5% ISO Math"
+    },
+    {
+      "type": "p",
+      "text": "Local US real estate brokerages, dental clinics, financial advisors, and physical therapy offices regularly print short-run promotional handouts in-house so pricing and QR offers stay current. Yet procurement managers routinely underestimate **20 percent coverage flyer printing cost** because every cartridge box bases its yield on **5% coverage per CMYK color channel** under ISO/IEC 19798 and 24711."
+    },
+    {
+      "type": "p",
+      "text": "A single-sided `8.5 x 11` flyer featuring a colored header band, two staff or property photos, a shaded service table, and a tinted footer easily hits **20% to 35% per-channel density**. In our cost model, **20% heavy graphics apply a `3.40x` consumable multiplier**—cutting effective cartridge yield by **70.6%** (`1 / 3.40`). Push into **35% heavy solid-fill banners**, and effective toner or ink consumption climbs near `6.0x`, meaning a `2,300`-page **TN229XL** CMY set yields `676` flyers at 20% or fewer than `400` flyers at 35%."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Even High-Capacity Color Lasers Burn $4,000+ on 20% Flyers",
+      "text": "Stepping up from a compact laser to a workgroup model like the **HP Color LaserJet Pro MFP 4301fdw** (`5,500`-page `HP 210X` CMY at `$679.99` OEM) still yields only **`1,618` flyers** at 20% (`3.40x`). At 500 flyers/month on 28 lb paper, the `4301fdw` consumes **`$8,726.89` over 36 months (`53.57¢/flyer`)**, whereas an all-pigment **Canon MAXIFY GX4020** costs **`$1,373.16` (`7.69¢/flyer`)**."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year Flyer TCO Benchmark: 300 vs. 500 Flyers/Month on 28 lb Stock"
+    },
+    {
+      "type": "p",
+      "text": "Marketing handouts require **28 lb color presentation paper (`$18.00/ream` = `3.60¢/sheet` simplex)** so ink saturation does not curl thin sheets and toner gloss pops cleanly. The table below compares **300 pure color flyers/month** (`10,800` handouts over 36 months) and **500 flyers/month** (`18,000` handouts) at `20%` heavy graphics (`3.40x`) across color lasers, a cartridge inkjet, dye EcoTank, and all-pigment supertanks."
+    },
+    {
+      "type": "table",
+      "caption": "20% Graphic Coverage Flyer 3-Year TCO on 28 lb Presentation Paper (Simplex, 3.40x Multiplier)",
+      "headers": [
+        "Printer & Supply Mode (Upfront)",
+        "OEM All-In CPP",
+        "300/mo OEM 3-Yr TCO",
+        "300/mo Compat 3-Yr TCO",
+        "500/mo OEM 3-Yr TCO"
+      ],
+      "rows": [
+        [
+          "**Brother HL-L3280CDW** (`$299`, `TN229XL`)",
+          "69.35¢/pg",
+          "$6,516.04",
+          "$2,196.04",
+          "—"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (`$499`, `TN229XL`)",
+          "69.35¢/pg",
+          "—",
+          "—",
+          "**$10,980.72**"
+        ],
+        [
+          "**Canon imageCLASS MF656Cdw** (`$429`, `067H`)",
+          "72.52¢/pg",
+          "$7,057.64",
+          "$2,657.64",
+          "**$11,216.74**"
+        ],
+        [
+          "**HP Color LaserJet 4301fdw** (`$599`, `210X`)",
+          "53.57¢/pg",
+          "$5,747.73",
+          "$2,387.73",
+          "**$8,726.89**"
+        ],
+        [
+          "**HP OfficeJet Pro 9125e** (`$249`, `936e` Cart.)",
+          "37.84¢/pg",
+          "—",
+          "—",
+          "**$5,336.63**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (`$379`, `502` Dye CMY)",
+          "7.10¢/pg",
+          "**$1,047.46**",
+          "$897.46",
+          "**$1,493.10**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (`$549`, `542` Pig.)",
+          "9.30¢/pg",
+          "**$1,397.46**",
+          "$1,157.46",
+          "**$1,963.10**"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (`$349`, `GI-26` Pig.)",
+          "7.69¢/pg",
+          "**$927.50**",
+          "$821.50",
+          "**$1,373.16**"
+        ],
+        [
+          "**Canon MAXIFY GX7021** (`$549`, `GI-26` Pig.)",
+          "7.69¢/pg",
+          "**$1,127.50**",
+          "$1,021.50",
+          "**$1,573.16**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "82-Flyer Break-Even: Why Supertanks Crush Lasers on Handouts"
+    },
+    {
+      "type": "p",
+      "text": "Look at the break-even math at **300 flyers/month**. A **Canon MAXIFY GX4020** (`$349` upfront) costs only **`$50` more upfront** than a **Brother HL-L3280CDW** (`$299`), yet slashes 20%-coverage flyer cost from `69.35¢` to `7.69¢/flyer` (`61.66¢/flyer` savings)—breaking even in just **82 flyers (under two weeks!)** and saving **`$5,588.54`** over 36 months. Even the **Epson EcoTank ET-3850 (`$379`)** breaks even against the `HL-L3280CDW` in **129 flyers (0.4 months)**."
+    },
+    {
+      "type": "p",
+      "text": "Notice also that **paper becomes half the budget on ink tanks**: on the `MAXIFY GX4020` at 300/mo, `28 lb` presentation paper accounts for `3.60¢` of the `7.69¢` total (`46.8%` of cost), whereas ink and `MC-G03` maintenance combined cost just `4.09¢/flyer`. Even if you run chipped third-party `TN229XL` toner on the Brother color laser (`21.28¢/flyer`, `$2,196.04` over 3 years), Genuine OEM `Canon GI-26` or `Epson 502` bottles still save **$1,148 to $1,269** with zero firmware-lock risk."
+    },
+    {
+      "type": "h2",
+      "text": "In-House Tank Flyers vs. Local Print-Shop Offset Runs"
+    },
+    {
+      "type": "p",
+      "text": "How do you decide when to print in-house versus sending files to a commercial printer? Use these three operational thresholds:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Short Runs Under 250 Copies (Print In-House):** Weekly open-house sheets, updated clinic rate cards, and seasonal menus cost **`7.1¢–9.3¢`** per sheet on `28 lb` stock in-house with zero setup fees, zero shipping delays, and instant edits.",
+        "**Edge-to-Edge 35%+ Full Bleed on 80 lb Glossy Cover (Outsource):** Color lasers leave ~0.16-inch white margins, and borderless tank printing sprays tiny overspray into the `T04D1`/`MC-G01` pad while slowing speed (`8–15 ppm`). For 1,000+ identical glossy mailers, commercial gang-run printing wins.",
+        "**Weather & Highlighter Handling (`GI-26` / `542` Pigment vs. `502` Dye):** If flyers sit in outdoor brochure boxes or get marked up by clients, pick all-pigment **Canon MAXIFY GX4020/GX7021** or **Epson ET-5150** over dye-color **ET-3850** (`502` CMY smears when damp)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Tactics to Cut Flyer Ink & Paper Spend by 30%"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Replace full-bleed dark backgrounds with white-space framing",
+          "text": "Swapping a solid navy or charcoal 35% page background for white `28 lb` paper with a crisp colored header bar drops toner/ink draw back toward 15%–20%, nearly doubling cartridge life."
+        },
+        {
+          "name": "Print 2-Up half-letter (5.5 x 8.5) handouts where possible",
+          "text": "Cutting an `8.5 x 11` sheet in half on a paper trimmer cuts per-handout `28 lb` paper cost from `3.60¢` down to `1.80¢` while halving effective ink per handout."
+        },
+        {
+          "name": "Run 24 lb duplex stock for multi-page brochures, 28 lb for single sheets",
+          "text": "Use `24 lb` 98-bright duplex laser paper (`1.20¢/page` duplex) for double-sided packets and reserve `28 lb` (`3.60¢/sheet`) for single-sided countertop sell sheets."
+        },
+        {
+          "name": "Verify break-even volume before buying a color laser",
+          "text": "If you print more than 50 heavy color flyers per month, an all-pigment tank pays back its `$50–$80` hardware premium inside Month 1."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Select 20% Heavy Graphics and 28 lb Presentation Paper in our Break-Even Solver and 3-Year TCO Calculator to model your exact monthly flyer run."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many 20% coverage flyers does a standard 2,300-page color toner cartridge actually print?",
+      "a": "Under our 3.40x heavy graphics multiplier, a 2,300-page TN229XL color toner set yields roughly 676 real flyers before Cyan, Magenta, or Yellow runs dry. If your flyer uses 35% dark background fills, expect closer to 380–450 sheets."
+    },
+    {
+      "q": "Why does compatible toner still cost 2x–3x more per flyer than genuine Epson or Canon ink bottles?",
+      "a": "Even chipped compatible TN229XL toner ($89.99 CMY set) yields only 676 flyers at 20% coverage (17.68¢ supplies + 3.60¢ paper = 21.28¢/flyer), whereas Genuine Canon GI-26 bottles ($89.99 CMY) yield 4,118 heavy flyers at 20% (4.09¢ supplies + 3.60¢ paper = 7.69¢/flyer)."
+    },
+    {
+      "q": "Does 20% ink coverage curl standard 20 lb copy paper?",
+      "a": "Yes—liquid inkjet ink saturates lightweight 20 lb fibers during 20%–35% graphic fills, causing edge curl and back-side bleed-through. Always load 24 lb duplex paper or 28 lb 100-bright presentation stock for graphic handouts."
+    },
+    {
+      "q": "What is the break-even point for an ink tank over a color laser on 20% flyers?",
+      "a": "At 69.35¢ OEM per flyer on a Brother HL-L3280CDW ($299) versus 7.69¢ on a Canon MAXIFY GX4020 ($349), the $50 hardware difference breaks even in just 82 flyers—less than two weeks of printing at 300 handouts per month."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/brother-tn830-vs-tn830xl-page-yield-math/",
+    "/page-yield-iso-standards-and-coverage-math/hp-148a-vs-148x-cost-per-page-comparison/",
+    "/page-yield-iso-standards-and-coverage-math/hp-134a-vs-134x-small-laser-yield-math/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

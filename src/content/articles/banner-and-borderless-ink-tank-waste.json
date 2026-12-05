@@ -1,0 +1,180 @@
+{
+  "slug": "banner-and-borderless-ink-tank-waste",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/banner-and-borderless-ink-tank-waste/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "borderless printing extra ink cost",
+  "title": "Borderless Printing on Ink Tanks: Overspray & Pad Wear",
+  "seoTitle": "Borderless Ink Tank Printing: Overspray & Pad Waste Cost",
+  "metaDescription": "Borderless printing wastes 6%–10% extra ink in overspray and fills Epson T04D1 pads faster. See 3-year 20% heavy TCO math and test our CPP calculator.",
+  "excerpt": "Full-bleed borderless flyers and 11x17 banners force ink tank printheads to spray past paper edges into platen absorber sponges. Learn how overspray inflates ink consumption, accelerates Epson T04D1 maintenance box saturation, and alters 3-year TCO.",
+  "quickAnswer": "Borderless printing on EcoTank and MegaTank printers sprays ink 2 to 3 mm beyond all four edges of a US Letter (8.5x11) or Ledger (11x17) sheet, wasting roughly 6% to 10% extra ink in platen overspray while filling the waste ink absorber pad dramatically faster. When combined with real-world 20% heavy graphics (3.40x ISO multiplier) and 28 lb simplex presentation paper ($0.036/sheet), 3-year TCO at 600 pages/month jumps from $534.17 to $1,369.94+ on an EcoTank ET-2850—and from $856.17 to $1,825.94+ on an EcoTank Pro ET-5150.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up eye-level photograph of a refillable color ink tank office printer outputting a vibrant full-bleed color marketing flyer onto a clean white desk beside four translucent cyan magenta yellow black ink refill bottles and a compact replaceable ink maintenance box, soft daylight, photorealistic, zero text, no words, no brand logos, no watermarks.",
+    "alt": "Refillable color ink tank printer printing a full-bleed color flyer beside ink bottles and a maintenance box"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Borderless Overspray on Ink Tank Printers"
+    },
+    {
+      "type": "p",
+      "text": "Most laser printers cannot print edge-to-edge because un-fused toner powder sprayed past a sheet's perimeter would contaminate the fuser rollers and transfer belt. Refillable ink tank printers—such as the Epson EcoTank ET-2850, ET-3850, ET-4850, ET-5150, and wide-format ET-15000—achieve true **borderless full-bleed output** by intentionally overshooting the paper edge."
+    },
+    {
+      "type": "p",
+      "text": "Inside the print zone sit recessed porous sponge channels below the paper path. When you check Borderless in the driver, the printer scales your artwork up by roughly **2% to 4%**, firing Cyan, Magenta, Yellow, and Black nozzles **2 to 3 millimeters past the top, bottom, left, and right edges** of US Letter (8.5 x 11) or Tabloid/Ledger (11 x 17) media. Because every square millimeter outside the sheet lands directly in the platen sponge, **6% to 10% of the fired ink never touches your paper**—and on narrow 4x6 or 5x7 flyers, borderless overspray percentages climb even higher."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hidden Pad Lockout Risk on Entry EcoTanks",
+      "text": "Oversprayed borderless ink drains straight into the printer's internal waste pad or replaceable maintenance box. Models like the EcoTank ET-3850, ET-4850, ET-5150, and ET-15000 use the user-replaceable Epson T04D1 maintenance box ($12.99 modeled benchmark, ~25,000–30,000 normal pages). Entry models like the ET-2850 rely on an internal non-user-replaceable waste pad—meaning heavy borderless printing can trigger an 'Ink Pad at End of Service Life' hardware lockout early."
+    },
+    {
+      "type": "h2",
+      "text": "5% ISO Duplex vs. 20% Heavy Borderless Simplex: 3-Year TCO Math"
+    },
+    {
+      "type": "p",
+      "text": "Small offices—especially real estate brokerages, boutique agencies, restaurants, and contractors printing menus or property sheets—often evaluate EcoTanks using **5% ISO/IEC 24711** figures on 20 lb duplex paper. In practice, borderless marketing sheets and banners carry **20% or higher heavy graphic coverage** (3.40x effective yield reduction), run **single-sided (simplex)**, and require **28 lb presentation paper** ($0.0360/sheet, $18.00/ream) to stop heavy ink from curling."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Shift at 600 Pages/Mo (400 B&W + 200 Color = 21,600 Pages): 5% ISO Duplex vs. 20% Heavy 28 lb Simplex",
+      "headers": [
+        "Ink Tank Model (Supply SKU / Maint Box)",
+        "5% ISO 20 lb Duplex (CPP / 3-Yr TCO)",
+        "20% Heavy 28 lb Simplex (CPP / 3-Yr TCO)",
+        "Added Borderless Overspray (+8% Ink)",
+        "Maint Box Hardware Architecture"
+      ],
+      "rows": [
+        [
+          "**Epson EcoTank ET-2850** (502 / Internal Pad)",
+          "1.30¢ / **$534.17**",
+          "5.40¢ / **$1,369.94**",
+          "+$23.51 ink + faster internal pad fill",
+          "Fixed internal pad (no T04D1)"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (502 / T04D1)",
+          "1.30¢ / **$615.18**",
+          "5.40¢ / **$1,469.94**",
+          "+$23.51 ink + extra T04D1 swap",
+          "User-replaceable **T04D1**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5150** (542 / T04D1)",
+          "1.61¢ / **$856.17**",
+          "6.47¢ / **$1,825.94**",
+          "+$38.39 ink + extra T04D1 swap",
+          "User-replaceable **T04D1**"
+        ],
+        [
+          "**Epson EcoTank ET-15000** (502 / T04D1, 13x19)",
+          "1.30¢ / **$835.18**",
+          "5.40¢ / **$1,689.94**",
+          "+$23.51 ink + faster 11x17 pad wear",
+          "User-replaceable **T04D1**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the cost breakdown on the 20% heavy 28 lb simplex column: on the EcoTank Pro ET-5150 ($549 upfront, Epson 542 all-pigment bottles yielding 7,500 black / 6,000 color ISO), paper spend jumps from **$152.76** (20 lb duplex) to **$777.60** (28 lb simplex), while ink spend climbs from **$134.97** to **$479.90**—and borderless overspray adds another ~$38 in pure wasted pigment while cutting **Epson T04D1** maintenance box intervals well below 25,000 pages. Even with that jump, an ink tank still demolishes a color laser on heavy graphics (recall a Brother MFC-L3780CDW reaches **$6,428.28** at 20% coverage even on cheap 20 lb duplex stock)."
+    },
+    {
+      "type": "h2",
+      "text": "Why Borderless Mode Disables Auto-Duplex and Slows Print Edges"
+    },
+    {
+      "type": "p",
+      "text": "Beyond wasted ink and faster absorber saturation, checking Borderless imposes three workflow penalties inside US small offices:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Forced Simplex or Edge Smearing:** Most ink tank drivers disable automatic 2-sided printing when Borderless is enabled—or warn of edge smudging—because wet ink near the trailing edge rubs against duplex turnaround rollers. Switching to a **0.125-inch or 0.25-inch margin** restores full auto-duplex capability.",
+        "**Trailing-Edge Ink Buildup:** When borderless prints feed continuously on heavy stock, damp ink residue on the platen sponge ribs can transfer black streaks onto the underside of the next sheet, ruining client brochures unless you clean the platen rails.",
+        "**Pigment 542 vs. Dye 502 Chemistry:** **Epson 542** all-pigment bottles (used in ET-5150, ET-5850, and ET-16600) resist water, rain, and highlighter smears immediately on plain 24 lb and 28 lb matte paper, whereas **Epson 502** dye CMY bottles (ET-2850, ET-3850, ET-4850, ET-15000) produce punchier gloss on coated photo paper but smudge if exposed to moisture on plain office stock."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Print Full-Bleed Flyers Without Burning Your Maintenance Box"
+    },
+    {
+      "type": "p",
+      "text": "If your team prints property brochures, table tents, or 11 x 17 banners regularly, **print with clean margins and trim** rather than running the borderless overspray channel. Designing Letter flyers with a 0.25-inch margin and slicing four edges on a tabletop guillotine paper trimmer takes under 60 seconds per 50-sheet stack, saves 6% to 10% of every ink refill, eliminates platen smear marks, and doubles the lifespan of your **Epson T04D1** maintenance box."
+    },
+    {
+      "type": "p",
+      "text": "Always pair heavy graphics workflows with a quick audit of your [spreadsheet shading and background fill habits](/page-yield-iso-standards-and-coverage-math/spreadsheet-gridlines-and-shading-cpp-impact/) and review [glossy brochure ink consumption rates](/page-yield-iso-standards-and-coverage-math/glossy-brochure-mode-ink-consumption-rate/) so internal drafts don't accidentally run in high-saturation full-bleed mode."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Borderless Cost-Control Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify whether your printer has a replaceable T04D1 box",
+          "text": "If your office prints more than 150 borderless pages per month, avoid fixed-pad entry tanks like the ET-2850 and standardize on T04D1-equipped models (ET-3850, ET-4850, ET-5150, ET-15000) or C9345-equipped ET-5850/ET-16600 units."
+        },
+        {
+          "name": "Keep a spare Epson T04D1 maintenance box in the supply closet",
+          "text": "When the T04D1 sensor reads full, printing halts completely until the chip is replaced. Keeping one spare box on hand prevents last-minute project deadlocks."
+        },
+        {
+          "name": "Use a 0.25-inch bleed crop + tabletop trimmer for multi-copy stacks",
+          "text": "Turn off Borderless in the print dialog, print crisp 2-sided or single-sided sheets cleanly onto 28 lb presentation paper, and trim edges cleanly in batches."
+        },
+        {
+          "name": "Model 20% heavy graphics in the TCO Calculator",
+          "text": "Never budget marketing flyers at 5% ISO yield—select 20% Heavy Graphics and 28 lb presentation paper in the Cost Per Page Calculator to project true annual bottle and maintenance spend."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate true 3-year ink bottle, paper, and maintenance box spend for heavy flyers: switch coverage to 20% Heavy Graphics in our Cost Per Page Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much extra ink does borderless printing actually waste?",
+      "a": "Borderless printing typically wastes 6% to 10% extra ink per US Letter page because the driver enlarges the artwork 2% to 4% and fires droplets 2 to 3 mm off every paper edge into the platen absorber sponge."
+    },
+    {
+      "q": "Why does the Epson T04D1 maintenance box fill faster when printing banners and borderless flyers?",
+      "a": "Every droplet sprayed past the sheet edge during borderless jobs drains directly into the T04D1 waste ink absorber alongside normal printhead cleaning purges. Heavy borderless use can cut the T04D1's ~25,000–30,000 normal-page interval substantially."
+    },
+    {
+      "q": "What is the yield difference between Epson 502 and Epson 542 ink bottles?",
+      "a": "Both Epson 502 and Epson 542 bottle sets carry ISO/IEC 24711 ratings of 7,500 black and 6,000 color pages. However, Epson 542 uses all-pigment ink (waterproof, smear-resistant on plain paper for ET-5150/5850/16600), whereas Epson 502 pairs pigment black with dye cyan, magenta, and yellow."
+    },
+    {
+      "q": "Can borderless printing still beat a color laser on 3-year cost per page?",
+      "a": "Yes, easily. Even at 20% heavy graphics on 28 lb simplex paper plus borderless overspray (roughly 5.4 to 6.5 cents/page all-in), an EcoTank costs a fraction of a color laser like the Brother MFC-L3780CDW, whose OEM TN229XL toner reaches 30.27 cents/page (supplies + drum) at 20% coverage."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/spreadsheet-gridlines-and-shading-cpp-impact/",
+    "/page-yield-iso-standards-and-coverage-math/high-yield-xl-vs-standard-toner-cpp-gap/",
+    "/page-yield-iso-standards-and-coverage-math/glossy-brochure-mode-ink-consumption-rate/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

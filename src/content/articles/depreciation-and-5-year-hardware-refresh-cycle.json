@@ -1,0 +1,158 @@
+{
+  "slug": "depreciation-and-5-year-hardware-refresh-cycle",
+  "pillar": "printer-maintenance-lifespan-and-hidden-costs",
+  "path": "/printer-maintenance-lifespan-and-hidden-costs/depreciation-and-5-year-hardware-refresh-cycle/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "office printer 3 vs 5 year replacement cycle",
+  "title": "3-Year vs. 5-Year Printer Refresh Cycles for Small Firms",
+  "seoTitle": "3-Year vs. 5-Year Office Printer Refresh Cycle & Depreciation",
+  "metaDescription": "Office printer 3 vs 5 year replacement cycle: compare Section 179 depreciation, Year 4-5 fuser/head risk, and 3-year TCO in our Calculator.",
+  "excerpt": "Most US small businesses depreciate office equipment over 5 years under IRS MACRS rules, yet many sub-$500 printers hit major fuser or printhead wear in Year 4. We compare the true annual TCO of a 3-year vs. 5-year hardware refresh.",
+  "quickAnswer": "For sub-$500 small-office ink tanks and entry lasers printing 800 to 1,500 pages/month, a 3-year refresh cycle often beats a 5-year hold once Year 4 fuser ($160+), pickup roller ($85), or printhead ($200+) repairs are factored in. Conversely, heavy-duty $600+ workgroup lasers easily survive a 5-year (60-month) cycle and lower annualized hardware amortization from $166/year to $100/year.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic modern US small accounting office showing a workgroup laser printer on a side credenza next to financial binders and a laptop displaying a spreadsheet, warm natural afternoon light, zero readable text or logos",
+    "alt": "Workgroup laser printer on a side credenza in a small US accounting office"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Accounting vs. Engineering Mismatch: 5-Year MACRS vs. 3-Year Wear"
+    },
+    {
+      "type": "p",
+      "text": "Under standard US tax accounting, office printers fall into 5-year MACRS property (though many small firms expense sub-$2,500 hardware immediately under the de minimis safe harbor or Section 179). Because '5-year equipment' sits on the asset schedule for 60 months, procurement managers frequently assume they should keep every $350 EcoTank or $300 Brother laser running for five full years."
+    },
+    {
+      "type": "p",
+      "text": "Engineering reality tells a more nuanced story. At 1,000 US Letter 8.5x11 pages per month, a 3-year horizon equals 36,000 pages, while a 5-year horizon pushes the chassis to 60,000 pages. Sub-$450 consumer-prosumer printers are typically engineered for a 30,000-to-50,000-page practical service life before pickup rollers glaze, fuser sleeves tear, or piezoelectric printheads lose nozzles. Stretching a $350 chassis into Year 4 and Year 5 can cost more in downtime and bench repairs than buying a fresh unit."
+    },
+    {
+      "type": "h2",
+      "text": "5-Year Financial Model: Refreshing at 36 Months vs. Holding to 60 Months"
+    },
+    {
+      "type": "p",
+      "text": "Let us compare a 1,000 page/month US office (60,000 pages over 5 years) using 24 lb duplex laser paper ($0.023/sheet, 0.52 duplex savings factor = $358.80 in paper over 60 months at 31,200 physical sheets). We evaluate three strategies: refreshing a $399 ink tank at Year 3, holding a $399 ink tank for 5 years (with a Year 4 head/roller repair), and holding a $649 workgroup laser for 5 years."
+    },
+    {
+      "type": "table",
+      "caption": "60-Month Total Cost Comparison: 3-Year Refresh vs. 5-Year Hold (60,000 Pages)",
+      "headers": [
+        "60-Month Expense Line",
+        "Strategy A: Refresh $399 Ink Tank @ Yr 3",
+        "Strategy B: Hold $399 Ink Tank 5 Yrs",
+        "Strategy C: Hold $649 Workgroup Laser 5 Yrs"
+      ],
+      "rows": [
+        [
+          "Hardware Purchases (60 mos)",
+          "$798.00 (2x $399 units)",
+          "$399.00 (1 unit)",
+          "$649.00 (1 heavy-duty unit)"
+        ],
+        [
+          "Ink / Toner Supplies (60k pgs)",
+          "$210.00 ($0.0035/pg)",
+          "$210.00 ($0.0035/pg)",
+          "$1,500.00 ($0.0250/pg)"
+        ],
+        [
+          "Drums / Maintenance Boxes",
+          "$54.00 ($0.0009/pg)",
+          "$54.00 ($0.0009/pg)",
+          "$360.00 (4x 15k drums @ $90)"
+        ],
+        [
+          "Year 4-5 Out-of-Warranty Repairs",
+          "$0.00 (covered by refresh)",
+          "$245.00 (rollers + head service)",
+          "$110.00 (1x roller/pad kit)"
+        ],
+        [
+          "24 lb Duplex Paper (31,200 sheets)",
+          "$717.60",
+          "$717.60",
+          "$717.60"
+        ],
+        [
+          "5-Year Total Cost (60,000 Pgs)",
+          "$1,779.60 ($0.0297/pg)",
+          "$1,625.60 ($0.0271/pg + downtime)",
+          "$3,336.60 ($0.0556/pg)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On pure cash outflow, holding a $399 ink tank for 5 years saves $154 over refreshing at Year 3—but only if the printer actually survives a $245 repair without forcing a full replacement. If an out-of-warranty printhead fails at Month 44 and costs $290 to fix, Strategy B loses money and disrupts office workflow for a week."
+    },
+    {
+      "type": "h2",
+      "text": "When a 3-Year Refresh Beats a 5-Year Hold"
+    },
+    {
+      "type": "p",
+      "text": "The decision hinges on hardware class, monthly page volume, and whether your staff can tolerate a 3-to-5 day repair outage. Use these thresholds to set your office procurement policy:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose a 3-Year (36-Month) Refresh if your office buys sub-$450 ink tanks or entry lasers and prints 1,000+ pages/month—by Month 36, hardware depreciation is only $11/month and starter/warranty coverage has expired.",
+        "Choose a 5-Year (60-Month) Refresh if you invest $600+ in a metal-frame workgroup laser (100,000+ page rated duty cycle) or a Pro-series ink tank with user-replaceable maintenance boxes like the Epson C9345 or Canon MC-G01.",
+        "Never pay more than 45% of a printer's current replacement price for an out-of-warranty Year 4 repair; swap the chassis and recycle the old unit instead."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 45% Repair-vs-Replace Rule",
+      "text": "In Year 4 or Year 5, if a technician quote for a fuser, scanner ADF hinge, or printhead exceeds 45% of a brand-new machine's price, retire the asset immediately. You get a fresh 1-year warranty, new pickup rollers, and fresh inbox supplies."
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Year 4-5 Hardware From Preventable Failures"
+    },
+    {
+      "type": "p",
+      "text": "If your firm targets a 5-year refresh cycle, two low-cost habits dramatically improve survival odds past 45,000 pages. First, plug laser printers into a high-joule metal surge protector (like a Tripp Lite Isobar) rather than a battery UPS to shield the fuser power board from brownouts. Second, keep spare maintenance boxes (T04D1 or C9345) or separate DR830 drum units on hand so minor consumable locks never masquerade as fatal hardware failures."
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly page volume through our 3-Year TCO Calculator to see your annualized hardware depreciation and consumable break-even point."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a US small business depreciate a $400 office printer over 5 years or expense it in Year 1?",
+      "a": "Under IRS de minimis safe harbor rules, most US small businesses expense printers under $2,500 immediately in Year 1 rather than depreciating them over 5-year MACRS. Consult your CPA, but tax expensing does not change the physical 3-to-5 year replacement cycle."
+    },
+    {
+      "q": "At how many pages does an entry-level laser or ink tank typically need major service?",
+      "a": "Most sub-$450 small-office printers experience pickup roller glazing or fuser/head fatigue between 30,000 and 50,000 pages. Heavy-duty $600+ workgroup models are built to pass 80,000 to 150,000 pages before major overhauls."
+    },
+    {
+      "q": "Is it worth buying an extended 3-year or 4-year warranty on a $350 printer?",
+      "a": "Usually not if the plan costs $70 to $100 (20%–28% of the printer's price). Self-insuring and refreshing at Year 3 gives you brand-new rollers, printheads, and a fresh starter supply set."
+    },
+    {
+      "q": "How does 20 lb vs. 24 lb paper affect a printer's 5-year lifespan?",
+      "a": "Higher-grade 24 lb duplex laser paper ($0.023/sheet) sheds less filler dust than budget 20 lb copy paper ($0.0136/sheet), reducing paper-feed jams and roller wear over a 60,000-page 5-year run."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-dr830-drum-unit",
+    "epson-t04d1-maintenance-box",
+    "tripp-lite-surge-laser-safe"
+  ],
+  "related": [
+    "/printer-maintenance-lifespan-and-hidden-costs/",
+    "/printer-maintenance-lifespan-and-hidden-costs/why-plugging-laser-printer-into-ups-trips-battery/",
+    "/printer-maintenance-lifespan-and-hidden-costs/roller-wear-paper-dust-jam-repair-economics/",
+    "/printer-maintenance-lifespan-and-hidden-costs/firmware-update-brick-risk-and-disable-guide/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

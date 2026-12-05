@@ -1,0 +1,193 @@
+{
+  "slug": "300-pages-month-90-10-bw-color-printer-break-even-tco",
+  "pillar": "monthly-print-volume-break-even-guides",
+  "path": "/monthly-print-volume-break-even-guides/300-pages-month-90-10-bw-color-printer-break-even-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "300 pages per month 90% b&w / 10% color printer cost break even",
+  "title": "300 Pages/Mo (90% B&W / 10% Color): Printer TCO & Break-Even",
+  "seoTitle": "300 Pages/Mo (90% B&W / 10% Color): Printer TCO & Break-Even",
+  "metaDescription": "300 pages/mo 90/10 B&W-color printer TCO & break-even: EcoTank ET-3850 ($484.09) vs. Brother color laser ($1,118.73) over 36 months. Run our calculator.",
+  "excerpt": "At 300 pages per month with a 90% black-and-white / 10% color split (270 B&W and 30 color pages), buying a color laser adds $634 to $834 in avoidable 3-year OEM toner costs. See the exact break-even crossover against supertank printers and why even outsourcing 30 color pages loses to a single ink tank.",
+  "quickAnswer": "At 300 pages/month (270 B&W / 30 color, 10,800 pages over 3 years), an Epson EcoTank ET-3850 runs 36 months on just one $18.99 black refill for a $484.09 3-year TCO (1.13¢ all-in CPP), breaking even against a $299 Brother HL-L3280CDW color laser ($1,118.73 OEM TCO) in 1,516 pages (Month 4 cash crossover) and saving $634.64 OEM or $157.64 on compatible toners.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Modern US small-office reception counter photograph showing an all-in-one color supertank printer next to a tall neat stack of black-and-white client contracts and a thinner stack of color-accented invoices on US Letter 8.5x11 paper, soft natural morning light, photorealistic editorial style, zero text, zero words, zero logos, zero watermarks",
+    "alt": "All-in-one color supertank printer on a small-office counter beside monochrome contracts and color invoices"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 90% B&W / 10% Color at 300 Pages/Month Trips Up Small-Office Buyers"
+    },
+    {
+      "type": "p",
+      "text": "Most US medical clinics, insurance offices, property managers, and boutique agencies print overwhelmingly black-and-white paperwork—roughly **270 B&W pages/month** of intake forms, leases, and invoices—paired with just **30 color pages/month** of highlighted statements, logos, or client summaries (**10,800 total pages** over 36 months)."
+    },
+    {
+      "type": "p",
+      "text": "Those 30 monthly color pages look trivial, so offices often default to an entry color laser like the **$299 Brother HL-L3280CDW** or **$499 MFC-L3780CDW**—or try keeping a **$159 Brother HL-L2460DW** monochrome laser and taking color jobs to a local print shop. Both paths quietly burn **$410 to $834** over three years compared with a modern supertank. Compare every mix in our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO & Break-Even Table: 270 B&W + 30 Color Pages/Month"
+    },
+    {
+      "type": "p",
+      "text": "All single-device figures below model **9,720 B&W + 1,080 Color = 10,800 pages** over 36 months at **5% ISO/IEC 19798/24711** coverage on **20 lb duplex paper** (**$76.38** paper spend). Because 300 pages/month exceeds the 120-page floor by 2.5x, ink tanks incur **$0.00** in idle purge penalties."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO at 300 Pages/Mo (90% B&W / 10% Color, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Printer Model & Supply Code",
+        "Modeled Retail / Inbox",
+        "Blended All-In CPP (OEM)",
+        "3-Yr OEM Supplies + Maint",
+        "3-Yr OEM TCO",
+        "3-Yr Compat TCO (All-In CPP)"
+      ],
+      "rows": [
+        [
+          "**Canon MAXIFY GX2020** (Pigment, GI-25)",
+          "$279 / 3k BK + 3k Col",
+          "1.75¢",
+          "$68.97 + $9.72 maint",
+          "**$434.07**",
+          "**$404.07** (1.32¢)"
+        ],
+        [
+          "**HP Smart Tank 7301** (Hybrid, 32XL/31)",
+          "$349 / 6k BK + 8k Col",
+          "1.17¢",
+          "$18.99 + $9.72 maint",
+          "**$454.09**",
+          "$445.09 (0.99¢)"
+        ],
+        [
+          "**Canon MAXIFY GX4020** (Pigment, GI-26)",
+          "$349 / 6k BK + 14k Col",
+          "1.39¢",
+          "$31.99 + $9.72 maint",
+          "**$467.09**",
+          "$451.09 (1.09¢)"
+        ],
+        [
+          "**Epson EcoTank ET-3850** (Supertank, 502)",
+          "$379 / 7.5k BK + 6k Col",
+          "**1.13¢**",
+          "$18.99 + $9.72 maint",
+          "**$484.09**",
+          "$475.09 (0.96¢)"
+        ],
+        [
+          "**Brother HL-L3280CDW** (Color Laser, TN229XL)",
+          "$299 / 1k BK + 1k Col",
+          "6.41¢",
+          "$674.96 + $68.40 drum",
+          "**$1,118.73**",
+          "$632.73 (2.83¢)"
+        ],
+        [
+          "**Brother MFC-L3780CDW** (Color MFP, TN229XL)",
+          "$499 / 1.5k BK + 1k Col",
+          "6.41¢",
+          "$674.96 + $68.40 drum",
+          "**$1,318.73**",
+          "$832.73 (2.83¢)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Break-Even Crossover: Epson EcoTank ET-3850 vs. Brother Color Lasers",
+      "text": "Upfront, the **$379 Epson EcoTank ET-3850** costs **$80 more** than the **$299 Brother HL-L3280CDW**—yet its blended OEM all-in CPP is **1.13¢ vs. 6.41¢** (saving **5.28¢/page**). Linear break-even hits at just **1,516 pages (5.1 months)**, and actual cumulative cash crossover strikes in **Month 4** when Brother's 1,000-page starter toners empty, saving **$634.64** over 36 months. Even on compatible TN229XL sets, break-even hits at **4,284 pages (Month 15 cash crossover)**, still saving **$157.64**."
+    },
+    {
+      "type": "h2",
+      "text": "Testing the Hybrid Option: Mono Laser + Print-Shop Color"
+    },
+    {
+      "type": "p",
+      "text": "Before defaulting to a color device, sharp procurement teams ask: why not run a **$159 Brother HL-L2460DW** monochrome laser for the 270 monthly B&W pages and send the 30 monthly color pages to a local print shop? Let us check the math over 36 months:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**B&W Laser Portion (9,720 Pages)**: On genuine **TN830XL** toner ($88.99/3,000 pages) plus **DR830** drum amortization ($80.99) and 20 lb duplex paper ($68.74), the HL-L2460DW costs **$664.69**. Switching to chipped compatible **TN830XL** cartridges lowers that B&W subtotal to **$408.69**.",
+        "**Outsourced Color Portion (1,080 Pages)**: At **$0.45 per single-sided color print**, 30 color pages/month adds **$13.50/month**, or **$486.00** over 36 months—before accounting for staff drive time or rush fees.",
+        "**Combined Hybrid Total**: **$1,150.69 (OEM)** or **$894.69 (compatible B&W)**—meaning a single **$379 Epson EcoTank ET-3850** (**$484.09**) saves **$410.60 to $666.60** over three years while keeping color on demand."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Color Laser Starters and DR229CL Drums Inflate 90/10 Costs"
+    },
+    {
+      "type": "p",
+      "text": "At just 30 color pages/month (1,080 total color pages over three years), you might assume a color laser's starter cyan, magenta, and yellow toners last forever. In reality, **Brother HL-L3280CDW** and **MFC-L3780CDW** printers consume tiny amounts of CMY toner during automatic color registration and calibration cycles, while their **1,000–1,500-page** black inbox cartridges run out inside five months of 270-page B&W printing."
+    },
+    {
+      "type": "p",
+      "text": "Replacing genuine **TN229XL** cyan/magenta/yellow ($359.99 per 2,300-page CMY set) plus black cartridges ($104.99 per 3,000-page black) and amortizing the **$189.99 DR229CL drum** ($68.40 over 10,800 pages) pushes OEM TCO to **$1,118.73–$1,318.73**. Meanwhile, the **Epson EcoTank ET-3850** ships with **7,500 black and 6,000 color** bottle pages—requiring only **one $18.99 black bottle** over 36 months—and the **Canon MAXIFY GX4020** ($349) delivers waterproof **GI-26 pigment** color with **6,000 B&W / 14,000 color** inbox yields for **$467.09** total."
+    },
+    {
+      "type": "h2",
+      "text": "How to Choose Between EcoTank ET-3850 and MAXIFY GX4020 at 300 Pages/Month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match Ink Chemistry to Paper Handling",
+          "text": "Pick the **Canon MAXIFY GX4020** (**$467.09** 3-year OEM TCO) if staff highlight invoices or print shipping labels requiring smear-proof **all-pigment ink**. Pick the **Epson EcoTank ET-3850** (**$484.09** OEM TCO) if you prefer **502 bottle** affordability ($18.99 black refill) and crisp photo-style charts."
+        },
+        {
+          "name": "Keep Color Nozzles Active Every Two Weeks",
+          "text": "Although 300 total pages/month beats the 120-page threshold, printing only 30 color pages/month means a single color-heavy week could leave cyan/magenta idle for 20 days. Schedule one small color logo invoice weekly."
+        },
+        {
+          "name": "Reserve Color Lasers Only for Glossy Toner Finish or Zero-Wait Speed",
+          "text": "Choose the **Brother HL-L3280CDW** (27 ppm) on chipped compatible **TN229XL** toner (**$632.73** TCO) only if your office prints exclusively on dry-toner laser stock or experiences 100-page bursts where 8–13 ppm color ink speed creates a bottleneck."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your 90/10 B&W-to-color split, compatible toner savings, and 24 lb duplex paper upgrade in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At 300 pages per month (90% B&W, 10% color), when does an EcoTank ET-3850 break even against a color laser?",
+      "a": "Compared with a $299 Brother HL-L3280CDW on genuine OEM TN229XL toner, the $379 Epson EcoTank ET-3850 breaks even in 1,516 total pages (5.1 months linear, Month 4 actual cash crossover) and saves $634.64 over 36 months. On compatible TN229XL toner, break-even occurs at 4,284 pages (Month 15 crossover) with $157.64 in 3-year savings."
+    },
+    {
+      "q": "Is it cheaper to buy a Brother HL-L2460DW mono laser and outsource 30 color pages a month?",
+      "a": "No. Running 270 B&W pages/month on an HL-L2460DW costs $664.69 OEM ($408.69 with compatible TN830XL toner) over 36 months, and outsourcing 1,080 color pages at $0.45 each adds $486.00—pushing total spend to $894.69–$1,150.69 versus $484.09 on an EcoTank ET-3850."
+    },
+    {
+      "q": "Will 30 color pages per month clog an ink tank's color nozzles?",
+      "a": "Not if those 30 pages are spread across the month (roughly 7 to 8 pages per week) and total print volume stays above 120 pages/month. Simply avoid batching all 30 color pages onto a single day and leaving color channels dormant for four weeks straight."
+    },
+    {
+      "q": "Why does the Canon MAXIFY GX2020 cost less than the EcoTank ET-3850 at 300 pages/month?",
+      "a": "At $279 modeled upfront, the Canon MAXIFY GX2020 starts $100 lower than the $379 EcoTank ET-3850 and delivers all-pigment GI-25 bottles (3,000 black / 3,000 color inbox), yielding a $434.07 3-year OEM TCO versus $484.09—though the ET-3850 includes a 250-sheet cassette and 7,500-page black starter."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-tn830xl-compatible-2pk",
+    "epson-ecotank-et-3850"
+  ],
+  "related": [
+    "/monthly-print-volume-break-even-guides/",
+    "/monthly-print-volume-break-even-guides/3000-pages-month-50-50-bw-color-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/3000-pages-month-seasonal-tax-peak-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/4000-pages-month-100-percent-monochrome-printer-break-even-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

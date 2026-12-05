@@ -1,0 +1,197 @@
+{
+  "slug": "brother-mfc-j4335dw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-mfc-j4335dw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-j4335dw cost per page 3 year tco",
+  "title": "Brother MFC-J4335DW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother MFC-J4335DW Cost Per Page & 3-Year TCO (LC406XL)",
+  "metaDescription": "Brother MFC-J4335DW 3-year TCO audit: $179 upfront, 1.60¢ blended OEM CPP, and 19,450-page EcoTank break-even math. Run your volume in the TCO calculator.",
+  "excerpt": "A 36-month CFO audit of the $179 Brother MFC-J4335DW INKvestment Tank (LC406XL all-pigment cartridges, 2,500 black / 1,500 color inbox yield, 20/19 ppm). Pinpoints the exact page-volume threshold where its low $179 entry price beats $379–$449 EcoTank printers—and where EcoTank pulls ahead.",
+  "quickAnswer": "At $179 upfront with 2,500 black / 1,500 color inbox yields and LC406XL pigment cartridges, the Brother MFC-J4335DW runs 0.82¢ monochrome and 3.42¢ color OEM—equal to 1.60¢ blended supply CPP at a 70/30 mix (2.30¢ all-in with 20 lb duplex paper), or 0.60¢ compatible (1.31¢ all-in). Over 36 months, total ex-paper cost reaches $357.98 ($421.63 all-in) at 250 pages/month and $634.94 ($889.53 all-in) at 1,000 pages/month—meaning a $379 Epson EcoTank ET-3850 needs 19,450 pages OEM (or 71,440 pages compatible) to pay back its $200 upfront gap.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter photograph of a compact black and dark-grey hybrid ink cartridge office all-in-one printer with an open front cartridge door showing high-yield ink tanks, 20-sheet ADF, and printed color US Letter spreadsheets on a small-business desk, natural window light, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Compact hybrid INKvestment office all-in-one printer with front cartridge bay and printed Letter spreadsheets on a desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother MFC-J4335DW Architecture: Why Hybrid INKvestment Exists"
+    },
+    {
+      "type": "p",
+      "text": "At **$179 upfront**, the **Brother MFC-J4335DW** solves a common small-office dilemma: conventional cartridge inkjets like the $249 HP OfficeJet Pro 9125e burn **4.98¢/page OEM**, while true bottle-fed supertanks like the $379 Epson EcoTank ET-3850 or $449 ET-4850 demand $200–$270 more upfront. Brother's **INKvestment Tank** design bridges the gap with front-loading **all-pigment LC406XL cartridges** that replenish an internal reservoir—delivering **20 ppm black / 19 ppm color** speeds, auto-duplex printing, a **150-sheet tray**, **20-sheet ADF**, and **hardware fax** up to **1,500 pages/month**."
+    },
+    {
+      "type": "p",
+      "text": "One critical detail trips up careless buyers: unlike bottle-fed tanks shipping with 6,000–7,500 inbox pages, the MFC-J4335DW ships with **2,500 black / 1,500 color inbox cartridges** (standard LC406 capacity). Even so, those starter yields comfortably outlast 700-page laser starters and delay first refills past Year 1 at moderate volumes."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Upfront Price:** $179 (lowest upfront entry among high-yield all-pigment office MFPs).",
+        "**Inbox Yield:** **2,500 black / 1,500 color** ISO/IEC 24711 pages.",
+        "**Speed & Paper:** 20/19 ppm, auto-duplex on Letter (8.5x11) and Legal (8.5x14), 150-sheet front cassette, 20-sheet simplex ADF, fax, Wi-Fi.",
+        "**Supply SKU:** **LC406XL** pigment black ($48.99 OEM / $19.99 compatible, 6,000 pages) and **LC406XL** pigment CMY trio ($129.99 OEM / $44.99 compatible, 5,000 pages); `$0.00` modeled maintenance box fee."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "LC406XL Cost Per Page Math (OEM vs. Compatible)"
+    },
+    {
+      "type": "p",
+      "text": "At 5% ISO/IEC 24711 coverage, genuine **LC406XL black** ($48.99 / 6,000 pages) yields **0.82¢/page** (**0.33¢** compatible at $19.99). Adding **LC406XL CMY** ($129.99 / 5,000 pages = **2.60¢/page** color ink) sets a full-color OEM page at **3.42¢/page** (**1.23¢** compatible at $44.99). Weighted across a **70% B&W / 30% color** mix, blended supply CPP equals **1.60¢/page OEM** (**0.60¢ compatible**)."
+    },
+    {
+      "type": "p",
+      "text": "Enabling default auto-duplexing (`0.52` factor) on **20 lb bulk Letter copy paper** (**0.707¢/page duplex**) puts all-in operating cost at **2.30¢/page OEM** (**1.31¢ compatible**). Choosing **24 lb 98-bright duplex laser paper** (**1.196¢/page duplex**) adds **$175.97** over 36,000 pages ($430.56 vs. $254.59)."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Because the MFC-J4335DW uses pressurized cartridge tanks classified under `cartridge-inkjet` in our [3-Year TCO Calculator](/printer-cost-per-page-calculator/), it carries `$0.00` modeled maintenance box fees and `$0.00` low-volume purge surcharges—highlighting why low-volume offices thrive on this chassis:"
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-J4335DW: 36-Month TCO & Cartridge Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Mode",
+        "Blended Supply CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "Year 1 Total (Ex-Paper)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        ["100 / mo (70/30)", "OEM LC406XL", "1.60¢", "2.30¢", "1 BK / 0 CMY ($48.99)", "$179.00", "$227.99", "$253.45"],
+        ["250 / mo (175/75)", "OEM LC406XL", "1.60¢", "2.30¢", "1 BK / 1 CMY ($178.98)", "$179.00", "$357.98", "$421.63"],
+        ["250 / mo (175/75)", "Compatible", "0.60¢", "1.31¢", "1 BK / 1 CMY ($64.98)", "$179.00", "$243.98", "$307.63"],
+        ["1,000 / mo (700/300)", "OEM LC406XL", "1.60¢", "2.30¢", "4 BK / 2 CMY ($455.94)", "$357.98", "$634.94", "$889.53"],
+        ["1,000 / mo (700/300)", "Compatible", "0.60¢", "1.31¢", "4 BK / 2 CMY ($169.94)", "$243.98", "$348.94", "$603.53"],
+        ["2,500 / mo* (1,750/750)", "OEM LC406XL", "1.60¢", "2.30¢", "11 BK / 6 CMY ($1,318.83)", "$634.94", "$1,497.83", "$2,134.31"],
+        ["2,500 / mo* (1,750/750)", "Compatible", "0.60¢", "1.31¢", "11 BK / 6 CMY ($489.83)", "$348.94", "$668.83", "$1,305.31"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Running **2,500 pages/month** exceeds the J4335DW's 1,500-page monthly ceiling; above 1,500 pages/month, step up to the dual-tray **MFC-J4535DW** (2,000 max) or **MFC-J6555DW** (2,500 max). Notice Year 1 at **250 pages/month**: total Year 1 ex-paper spend stays flat at **$179.00** because 2,100 black and 900 color pages stay inside the 2,500/1,500 inbox supply! At **1,000 pages/month**, chipped compatible LC406XL sets slash 3-year supply spend by **$286.00** ($348.94 vs. $634.94 ex-paper)."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Sensitivity: 5% Invoices vs. 10% Contracts vs. 20% Brochures"
+    },
+    {
+      "type": "p",
+      "text": "Because LC406XL cartridges cost more per refill than bottle-fed supertanks, coverage inflation hits cash flow noticeably faster above 10% density."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-J4335DW Coverage Sensitivity at 1,000 Pages/Month (700 B&W / 300 Color, OEM)",
+      "headers": [
+        "Coverage Scenario",
+        "Multiplier",
+        "OEM Mono CPP",
+        "OEM Color CPP",
+        "Blended Supply CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        ["5% ISO Standard", "1.00x", "0.82¢", "3.42¢", "1.60¢", "4 BK / 2 CMY ($455.94)", "$634.94 / $889.53"],
+        ["10% Dense Text", "1.85x", "1.51¢", "6.32¢", "2.95¢", "8 BK / 4 CMY ($911.88)", "$1,090.88 / $1,345.47"],
+        ["20% Heavy Graphics", "3.40x", "2.78¢", "11.62¢", "5.43¢", "14 BK / 8 CMY ($1,725.78)", "$1,904.78 / $2,159.37"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 19,450-Page EcoTank Threshold: Why Low-Volume Desks Win With J4335DW",
+      "text": "Against the $379 Epson EcoTank ET-3850 (0.57¢ OEM), the $179 MFC-J4335DW starts $200 cheaper—requiring 19,450 pages OEM (or 71,440 pages on compatibles!) before the ET-3850 breaks even. Any office printing under ~540 pages/month on OEM ink (or under ~1,980 pages/month on compatibles) achieves a lower 3-year TCO on the J4335DW."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Solver: MFC-J4335DW vs. Inkjets & Office Lasers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. HP OfficeJet Pro 9125e ($249 upfront, 4.98¢ OEM CPP):** The J4335DW starts $70 cheaper AND runs 3.1x cheaper per page OEM, saving **$1,153.89** over 36 months at 1,000/mo ($634.94 vs. $1,788.83 ex-paper)—or **$789.89** compatible.",
+        "**vs. [Epson EcoTank ET-4850](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-4850-cost-per-page-and-3-year-tco/) ($449 upfront, 0.57¢ OEM CPP):** Both offer hardware fax, yet the ET-4850 needs **26,258 pages** OEM (~26.3 months at 1,000/mo) to recover its $270 upfront gap—finishing just $51.58 ahead at 36,000 pages OEM while trailing by **$182.42** on compatibles ($348.94 vs. $531.36).",
+        "**vs. Brother MFC-L3720CDW Color Laser ($399 upfront, 8.83¢ OEM CPP):** Saves $220 upfront and **$2,736.91** over three years OEM ($634.94 vs. $3,371.85), or **$1,024.91** on compatibles.",
+        "**vs. Mono Office Lasers ([Brother HL-L5200DW](/cost-per-page-and-tco-benchmarks/brother-hl-l5200dw-cost-per-page-and-3-year-tco/), [HL-L6210DW](/cost-per-page-and-tco-benchmarks/brother-hl-l6210dw-cost-per-page-and-3-year-tco/), [HP LaserJet Pro 4001dw](/cost-per-page-and-tco-benchmarks/hp-laserjet-pro-4001dw-cost-per-page-and-3-year-tco/)):** Dedicated 42–50 ppm mono lasers run **$888.96**, **$1,044.96**, and **$1,148.96** OEM at 1,000/mo—buy those for heavy B&W text speed rather than lower cost per page."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Act & All-Pigment Ink Advantage",
+      "text": "Unlike dye-color EcoTank (ET-3850/4850) and Smart Tank (7301/7602) models, LC406XL cartridges use all-pigment ink across all four channels—so colored charts and signed contracts resist water smears and highlighter smudging. Under the Magnuson-Moss Warranty Act, using third-party chipped LC406XL cartridges cannot void your hardware warranty unless Brother proves cartridge damage."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Steps for Small Offices Considering the MFC-J4335DW"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match monthly print volume to the 19,450-page break-even",
+          "text": "If your team prints 250–600 pages/month or plans to use compatible LC406XL cartridges, the $179 MFC-J4335DW beats $379+ bottle tanks over 36 months."
+        },
+        {
+          "name": "Check whether you need a second paper tray",
+          "text": "If staff constantly swap between US Letter (8.5x11) and Legal (8.5x14) paper, spend $70 more upfront for the 400-sheet dual-tray Brother MFC-J4535DW ($249)."
+        },
+        {
+          "name": "Standardize on LC406XL (not LC406 standard) refills",
+          "text": "Always reorder 6,000-black / 5,000-color LC406XL cartridges rather than standard-yield LC406 packs to lock in 1.60¢ OEM (0.60¢ compatible) supply CPP."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Testing whether the $179 Brother MFC-J4335DW beats an EcoTank at your office's exact monthly volume? Run the break-even math in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the $179 MFC-J4335DW beat a $379 EcoTank at 250–500 pages/month?",
+      "a": "Even though EcoTank OEM ink costs 0.57¢/page versus 1.60¢ on LC406XL, the $200 upfront savings takes 19,450 pages (about 540 pages/month over 36 months) to pay back on OEM ink—and 71,440 pages if running compatible cartridges."
+    },
+    {
+      "q": "What is the starter cartridge trap on the Brother MFC-J4335DW?",
+      "a": "Replacement LC406XL cartridges yield 6,000 black and 5,000 color pages, but the inbox cartridges inside the MFC-J4335DW box yield 2,500 black and 1,500 color pages. That still lasts well over a year at 250 pages/month, though heavier offices hit their first color purchase around Month 5."
+    },
+    {
+      "q": "Is Brother LC406XL ink pigment-based like laser toner?",
+      "a": "Yes, all four LC406XL channels use pigment ink rather than dye ink, delivering water-resistant text and highlighter-safe color charts without fuser warm-up delays."
+    },
+    {
+      "q": "Does compatible LC406XL toner/ink work without voiding Brother's warranty?",
+      "a": "Yes. Under the US Magnuson-Moss Warranty Act, manufacturers cannot void hardware warranties solely for installing third-party chipped LC406XL cartridges—which cut 1,000/mo 3-year ex-paper TCO from $634.94 down to $348.94."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-lc406xl-4pack",
+    "brother-mfc-j6955dw-11x17",
+    "hammermill-20lb-copy-10ream-case",
+    "epson-ecotank-et-4850"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l6210dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l5200dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-laserjet-pro-4001dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

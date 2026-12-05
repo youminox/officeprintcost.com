@@ -1,0 +1,262 @@
+{
+  "slug": "canon-pixma-g7020-vs-epson-ecotank-et-3850-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/canon-pixma-g7020-vs-epson-ecotank-et-3850-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "canon pixma g7020 vs epson ecotank et-3850 cost per page",
+  "title": "Canon PIXMA G7020 vs. Epson EcoTank ET-3850: 3-Year Cost & CPP Audit",
+  "seoTitle": "Canon PIXMA G7020 vs. Epson ET-3850: 3-Yr Cost & CPP ($675 vs $768)",
+  "metaDescription": "Canon PIXMA G7020 vs. Epson EcoTank ET-3850 3-year TCO: both hit 1.28¢ all-in CPP, while Canon saves $93 over 36 mo ($675 vs $768). Run our TCO Calculator.",
+  "excerpt": "Comparing the $269 Canon PIXMA G7020 MegaTank against the $379 Epson EcoTank ET-3850 across a 36-month US small-office horizon shows virtually identical per-page ink math. The real procurement decision comes down to Canon's $110 upfront savings versus Epson's faster 15 ppm print engine and user-replaceable T04D1 maintenance box.",
+  "quickAnswer": "At 1,000 pages per month (70% B&W, 30% color) on 20 lb duplex US Letter paper, both the Canon PIXMA G7020 and Epson EcoTank ET-3850 tie at 0.57¢ blended OEM supply-plus-maintenance CPP (1.28¢ all-in with paper). Because the Canon G7020 starts $110 cheaper upfront ($269 vs. $379 modeled retail), it never gets caught on 3-year cash TCO—finishing at $674.94 vs. $767.95 for the ET-3850 ($93.01 net savings)—though the ET-3850 protects longevity with a replaceable $12.99 T04D1 waste ink box.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter angle photograph of two compact refillable ink tank all-in-one printers side by side on a light oak US small-office credenza, transparent front ink windows visible, stacks of crisp US Letter invoices and color spreadsheets beside a bulk copy paper ream, bright natural window daylight, zero text, zero words, zero brand logos, zero watermarks",
+    "alt": "Two compact refillable ink tank all-in-one printers side by side on a light oak US small-office credenza with US Letter documents"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Hardware Footprint, Speed, and Bottle Yield Baseline"
+    },
+    {
+      "type": "p",
+      "text": "For 1-to-5-person US offices shopping sub-$400 supertanks with an automatic document feeder (ADF) and auto-duplexing, the **Canon PIXMA G7020 MegaTank Office** (**$269** modeled upfront) and **Epson EcoTank ET-3850** (**$379** modeled upfront) sit at the top of the shortlist. Both machines pair a **pigment black** channel (for sharp invoices and contracts on plain 20 lb US Letter paper) with **dye cyan, magenta, and yellow** bottles that deliver vivid internal charts and occasional flyers."
+    },
+    {
+      "type": "p",
+      "text": "On raw hardware specs, Epson justifies part of its **$110 upfront premium** with slightly faster throughput (**15 ppm mono / 8 ppm color** vs. Canon's **13 ppm mono / 7 ppm color**) and a higher **1,200-page/month recommended ceiling** compared to Canon's **1,000 pages/month**. Both ship with full-capacity starter bottles—**6,000 black / 7,700 color** ISO/IEC 24711 pages in the G7020 box (`Canon GI-20`) and **7,500 black / 6,000 color** pages in the ET-3850 box (`Epson 502`)—eliminating the starter-cartridge trap common on traditional inkjets."
+    },
+    {
+      "type": "table",
+      "caption": "Canon PIXMA G7020 vs. Epson EcoTank ET-3850: Verified Specs & Supply CPP (ISO/IEC 24711)",
+      "headers": [
+        "Specification / Cost Metric",
+        "Canon PIXMA G7020 (GI-20)",
+        "Epson EcoTank ET-3850 (502)",
+        "Procurement Takeaway"
+      ],
+      "rows": [
+        [
+          "Modeled Upfront Price",
+          "$269.00",
+          "$379.00",
+          "Canon saves $110 Day 1"
+        ],
+        [
+          "Print Speed (Mono / Color)",
+          "13 / 7 ppm (Duplex + ADF)",
+          "15 / 8 ppm (Duplex + ADF)",
+          "Epson ~15% faster on long runs"
+        ],
+        [
+          "Recommended Monthly Max",
+          "1,000 pages / month",
+          "1,200 pages / month",
+          "Both built for micro-offices"
+        ],
+        [
+          "Inbox Bottle Yield (BK / CMY)",
+          "6,000 / 7,700 pages",
+          "7,500 / 6,000 pages",
+          "Canon leads color; Epson leads B&W"
+        ],
+        [
+          "OEM Refill Bottles (BK / CMY)",
+          "$18.99 (6k) / $42.99 (7.7k)",
+          "$18.99 (7.5k) / $44.99 (6k)",
+          "Raw OEM: 0.32¢/0.88¢ vs 0.31¢/1.06¢"
+        ],
+        [
+          "Compatible Bottles (BK / CMY)",
+          "$9.99 (6k) / $19.99 (7.7k)",
+          "$9.99 (7.5k) / $19.99 (6k)",
+          "Raw Compat: 0.17¢/0.43¢ vs 0.19¢/0.52¢"
+        ],
+        [
+          "Waste Ink Maintenance Part",
+          "Internal Maint. Pad (Non-User)",
+          "Epson T04D1 Box ($12.99 / 25k)",
+          "Epson swaps in 60 seconds"
+        ],
+        [
+          "Blended 70/30 CPP (OEM / Compat)",
+          "0.57¢ / 0.33¢ (1.28¢ / 1.04¢ All-In)",
+          "0.57¢ / 0.32¢ (1.28¢ / 1.03¢ All-In)",
+          "Functional tie at 5% ISO"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across US Small-Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Using our [Laser vs. Ink Tank TCO Calculator](/laser-vs-ink-tank-tco-calculator/) engine—which models **70% monochrome / 30% color**, **20 lb bulk copy paper** duplexed at **0.707¢/page** ($0.0136/sheet × 0.52 duplex savings factor), and **$0.0009/page** normalized tank maintenance—there is **no break-even crossover** in favor of the ET-3850. Because both printers post an identical **0.57¢/page blended OEM supply-plus-maintenance CPP** (**1.28¢ all-in**), the G7020 preserves most of its **$110 upfront lead** across every realistic 3-year office workload."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO Matrix: Canon PIXMA G7020 vs. Epson EcoTank ET-3850 (70% B&W / 30% Color, 5% ISO)",
+      "headers": [
+        "Monthly Workload (B&W / Color)",
+        "Supply Tier",
+        "Canon G7020 3-Yr TCO (Refills)",
+        "Epson ET-3850 3-Yr TCO (Refills)",
+        "36-Month Net Winner"
+      ],
+      "rows": [
+        [
+          "100 / mo (70 / 30) — Idle Penalty",
+          "OEM",
+          "$384.10 (0 BK / 0 CMY)",
+          "$494.10 (0 BK / 0 CMY)",
+          "Canon G7020 (-$110.00)"
+        ],
+        [
+          "500 / mo (350 / 150)",
+          "OEM",
+          "$450.48 (2 BK / 0 CMY)",
+          "$541.49 (1 BK / 0 CMY)",
+          "Canon G7020 (-$91.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (All-In)",
+          "$674.94 (4 BK / 1 CMY)",
+          "$767.95 (3 BK / 1 CMY)",
+          "Canon G7020 (-$93.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "OEM (Ex-Paper)",
+          "$420.35 ($118.95 ink)",
+          "$513.36 ($101.96 ink)",
+          "Canon G7020 (-$93.01)"
+        ],
+        [
+          "1,000 / mo (700 / 300)",
+          "Compatible",
+          "$615.94 ($59.95 ink)",
+          "$715.95 ($49.96 ink)",
+          "Canon G7020 (-$100.01)"
+        ],
+        [
+          "1,500 / mo (1,050 / 450)",
+          "OEM",
+          "$899.41 (6 BK / 2 CMY)",
+          "$994.42 (5 BK / 2 CMY)",
+          "Canon G7020 (-$95.01)"
+        ],
+        [
+          "2,000 / mo (1,400 / 600)",
+          "OEM (Over Duty)",
+          "$1,080.88 (8 BK / 2 CMY)",
+          "$1,201.89 (6 BK / 3 CMY)",
+          "Canon G7020 (-$121.01)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **1,000 pages/month** line (36,000 cumulative pages: 25,200 B&W and 10,800 color). Canon's 6,000-page GI-20 black bottle forces **4 replacement black bottles** plus 1 CMY set (**$118.95** OEM ink), whereas Epson's 7,500-page 502 black bottle requires only **3 black bottles** plus 1 CMY set (**$101.96** OEM ink). That **$16.99** supply advantage narrows Canon's $110 hardware discount to **$93.01** over three years—still keeping the G7020 under **$675 all-in** including paper."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Durability Catch: Replaceable T04D1 Box vs. Fixed Absorber Pad"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why the $93 Canon TCO Advantage Carries End-of-Life Pad Risk",
+      "text": "The biggest unmodeled risk on the **Canon PIXMA G7020** is its non-user-replaceable internal waste ink absorber pad. Every startup check and nozzle purge pumps ink into that sponge; heavy cleanings or 25,000+ pages can trigger a `5B00` pad-full error requiring service. The **Epson EcoTank ET-3850** uses a **$12.99 user-replaceable T04D1 maintenance box** rated for ~25,000–30,000 pages that snaps into the back in under a minute."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, offices printing fewer than **120 pages per month** trigger our benchmark idle-purge penalty on both machines (**$2.40/month** or **$86.40 over 36 months**). At 100 pages/month, wasted purge ink pushes blended supply CPP up to **2.97¢/page** (**3.68¢ all-in**)—a reminder that intermittent micro-offices should read our [laser vs. ink tank electricity and idle guide](/laser-vs-ink-tank-comparisons/laser-vs-ink-tank-electricity-and-heat-cost-3-years/) or choose a compact monochrome laser."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers and Paper Weight Stress Tests"
+    },
+    {
+      "type": "p",
+      "text": "When your team steps up from 5% ISO invoices to **10% dense tax/legal packets (1.85x)** on **24 lb duplex laser paper** ($0.01196/page duplexed) or **20% heavy color flyers (3.40x)** on **28 lb presentation stock** ($0.036/sheet simplex), Canon's higher **7,700-page CMY bottle yield** widens its lead over Epson's 6,000-page CMY bottles:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1,000/mo at 10% Dense Coverage + 24 lb Duplex:** G7020 buys 7 BK / 2 CMY refills (**$950.87** 3-yr TCO, 2.18¢ all-in) vs. ET-3850 at 6 BK / 3 CMY (**$1,090.87**, 2.17¢ all-in)—Canon saves **$140.00**.",
+        "**1,000/mo at 20% Heavy Graphics + 28 lb Simplex:** G7020 buys 14 BK / 4 CMY refills (**$2,035.22** 3-yr TCO) vs. ET-3850 at 11 BK / 6 CMY (**$2,186.23**)—Canon saves **$151.01**, with paper accounting for **$1,296.00** of both totals.",
+        "**600/mo Color Flyer Workload (200 B&W / 400 Color, 20% Coverage, 28 lb Simplex):** G7020 totals **$1,399.94** (2.43¢ supply CPP) vs. ET-3850 at **$1,592.93** (2.65¢ supply CPP), saving **$192.99**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Checklist: Choosing Between the G7020 and ET-3850"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules & Paper Weight Selection",
+      "text": "Under the federal Magnuson-Moss Warranty Act, neither Canon nor Epson can void your hardware warranty solely for running third-party GI-20 or 502 refill bottles unless the manufacturer proves the ink caused the defect. Stick to OEM pigment black if crisp plain-paper highlight resistance matters, and move duplex reports to 24 lb 98-bright stock ($430.56 vs. $254.59 over 36,000 pages) to prevent dye color bleed-through."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick Canon PIXMA G7020 for Budget 300–800 Page/Month Micro-Offices",
+          "text": "If your 36-month volume stays around 10,000 to 25,000 pages and you print color flyers occasionally, the G7020 saves $91 to $193 with higher 7,700-page color bottle yields."
+        },
+        {
+          "name": "Pick Epson EcoTank ET-3850 for 800–1,200 Pages/Month & Multi-Year Serviceability",
+          "text": "When your team prints 25,000+ pages over three years, Epson's $12.99 user-replaceable T04D1 maintenance box and 15/8 ppm print speed protect uptime better than a sealed waste pad."
+        },
+        {
+          "name": "Upgrade to All-Pigment if Waterproof Color Matters",
+          "text": "Both units use dye CMY ink; clinics or contractors needing smear-proof color highlights should step up to all-pigment GI-26 or Epson 542 commercial tanks—or check our [Brother HL-L2460DW vs. MAXIFY GX4020 analysis](/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-canon-maxify-gx4020-3-year-cost/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your office's exact monthly B&W and color page counts into our 3-Year Cost Per Page Calculator to verify whether the Canon PIXMA G7020 or Epson EcoTank ET-3850 wins at your workload."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which printer has a lower cost per page: Canon PIXMA G7020 or Epson EcoTank ET-3850?",
+      "a": "They tie functionally at 5% ISO coverage: both post a 0.57¢ blended OEM supply-plus-maintenance CPP (1.28¢ all-in including 20 lb duplex paper) at a 70/30 B&W-to-color split. Canon's GI-20 has a slight edge on color-heavy pages (0.88¢ vs. 1.06¢ raw OEM color CPP), while Epson 502 edges out black yield (7,500 vs. 6,000 pages)."
+    },
+    {
+      "q": "Does the Epson EcoTank ET-3850 ever break even against the cheaper Canon G7020?",
+      "a": "No—not on pure supply math at 5% ISO coverage. Because the ET-3850 costs $110 more upfront ($379 vs. $269 modeled retail) and matches the G7020's 0.57¢ blended CPP, the Canon remains $91 to $121 cheaper over 36 months from 500 to 2,000 pages/month."
+    },
+    {
+      "q": "Why does the Epson T04D1 maintenance box matter for 3-year reliability?",
+      "a": "Ink tank printers dump purge ink into a waste absorber during nozzle cleanings. The ET-3850 lets staff swap a $12.99 T04D1 maintenance box in seconds around 25,000 pages, whereas the Canon G7020 uses an internal non-user-replaceable pad that can trigger a lockout once saturated."
+    },
+    {
+      "q": "What happens if an office prints fewer than 120 pages per month on a G7020 or ET-3850?",
+      "a": "Irregular use triggers extra automatic head-cleaning purges to keep nozzles clear. Below 120 pages/month, our model adds $2.40/month ($86.40 over 3 years) in purge overhead—raising blended supply CPP to 2.97¢/page and making a compact monochrome laser worth considering instead."
+    }
+  ],
+  "amazonProductIds": [
+    "canon-gi20-gi21-bottles",
+    "epson-ecotank-et-3850",
+    "epson-t04d1-maintenance-box",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/laser-vs-ink-tank-electricity-and-heat-cost-3-years/",
+    "/laser-vs-ink-tank-comparisons/replacing-cartridge-inkjets-with-laser-or-supertank/",
+    "/laser-vs-ink-tank-comparisons/brother-hl-l2460dw-vs-canon-maxify-gx4020-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

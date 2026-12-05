@@ -1,0 +1,161 @@
+{
+  "slug": "brother-mfc-l2820dw-vs-canon-imageclass-mf465dw-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-canon-imageclass-mf465dw-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l2820dw vs canon imageclass mf465dw cost per page",
+  "title": "Brother MFC-L2820DW vs. Canon imageCLASS MF465dw: 3-Year Cost",
+  "seoTitle": "Brother MFC-L2820DW vs. Canon MF465dw: 3-Year Cost & CPP Math",
+  "metaDescription": "Brother MFC-L2820DW vs. Canon imageCLASS MF465dw 3-year cost: 4.51c vs. 2.96c OEM CPP, 12,947-page break-even, and 070H math. Use our TCO Calculator.",
+  "excerpt": "A 36-month TCO and break-even comparison of the $249 Brother MFC-L2820DW (36 ppm) and the $449 Canon imageCLASS MF465dw (42 ppm, single-pass duplex ADF). Analyzes TN830XL plus DR830 separate-drum costs against Canon 070H 10,200-page all-in-one cartridges across 100 to 2,000 monthly US Letter pages.",
+  "quickAnswer": "At 1,000 pages/month on 20 lb duplex US Letter paper (36,000 pages over 3 years), the Canon imageCLASS MF465dw saves $247.90 OEM ($1,623.55 vs. $1,871.45) and $179.90 compatible ($923.55 vs. $1,103.45) compared to the Brother MFC-L2820DW, breaking even at 12,947 OEM pages (17,744 compatible). At 250 pages/month or below, Brother stays $88.03 to $311.00 cheaper over 36 months.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter view of a compact monochrome laser MFP and a taller workgroup monochrome laser MFP with a large touchscreen and single-pass document feeder on a US law office credenza, stacks of US Letter legal briefs and a toner cartridge carton nearby, crisp natural office daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact Brother-class and workgroup Canon-class monochrome laser MFPs on a US law office credenza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother MFC-L2820DW vs. Canon MF465dw: Compact Desk vs. Workgroup MFP"
+    },
+    {
+      "type": "p",
+      "text": "When US law firms, CPA practices, and clinic administrators outgrow entry monochrome printers, the comparison usually narrows to the **$249 Brother MFC-L2820DW** versus the **$449 Canon imageCLASS MF465dw**. Both units deliver automatic two-sided printing, fax, Ethernet, and Wi-Fi, yet Canon commands a **$200 hardware premium** for workgroup mechanics: **42 ppm** print speed (vs. 36 ppm), a **4,000-page** monthly max (vs. 2,500), a 5-inch touchscreen, and a **single-pass duplex ADF** that scans both sides of a document simultaneously."
+    },
+    {
+      "type": "p",
+      "text": "To evaluate whether that $200 upgrade pays for itself in supplies alone—before counting labor savings from faster scanning—we modeled both machines using our [Brother MFC-L2820DW TCO benchmark](/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/) and [Canon imageCLASS MF465dw TCO audit](/cost-per-page-and-tco-benchmarks/canon-imageclass-mf465dw-cost-per-page-and-3-year-tco/)."
+    },
+    {
+      "type": "h2",
+      "text": "Inbox Starter Yields & Canon 070H vs. Brother TN830XL/DR830"
+    },
+    {
+      "type": "p",
+      "text": "Canon neutralizes much of its upfront price gap on day one with a **3,100-page inbox cartridge**, more than four times Brother's **700-page** starter toner. At 1,000 pages/month, a Brother buyer hits empty before Month 1 closes, whereas the Canon buyer prints through Q1 without touching the supply closet."
+    },
+    {
+      "type": "p",
+      "text": "After the starter runs out, Brother relies on **TN830XL** 3,000-page cartridges ($88.99 OEM / $24.99 compatible) plus a separate **$124.99 DR830 drum** replaced every 15,000 pages (**0.833¢/page**), resulting in **3.80¢ OEM** or **1.67¢ compatible** supply CPP. Canon uses integrated-drum **Canon 070H** cartridges rated for **10,200 ISO/IEC 19752 pages** ($229.99 OEM / $54.99 compatible), eliminating separate drum purchases and cutting supply CPP to **2.25¢ OEM** (**0.54¢ compatible**)."
+    },
+    {
+      "type": "table",
+      "caption": "Hardware & Consumable Breakdown: Brother MFC-L2820DW vs. Canon imageCLASS MF465dw",
+      "headers": [
+        "Cost & Performance Metric",
+        "Brother MFC-L2820DW",
+        "Canon imageCLASS MF465dw",
+        "Workgroup Impact"
+      ],
+      "rows": [
+        ["Modeled Upfront Price", "$249.00", "$449.00", "Brother saves $200 upfront"],
+        ["Print Speed / Monthly Max", "36 ppm / 2,500 pgs", "42 ppm / 4,000 pgs", "Canon supports larger teams"],
+        ["ADF Scanner Type", "50-sheet reversing ADF", "50-sheet single-pass DADF", "Canon scans 2-sided 2x faster"],
+        ["Inbox Starter Yield", "700 ISO pages", "3,100 ISO pages", "Canon delays first reorder"],
+        ["High-Yield Supply SKU", "TN830XL (3,000) + DR830 (15k)", "Canon 070H (10,200 pgs)", "Canon swaps 3.4x less often"],
+        ["Supply CPP (OEM / Compat)", "3.80¢ / 1.67¢", "2.25¢ / 0.54¢", "Canon is 41%–68% lower"],
+        ["All-In CPP (20 lb Duplex)", "4.51¢ / 2.37¢", "2.96¢ / 1.25¢", "Includes 0.71¢/pg paper"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Five Monthly Volumes"
+    },
+    {
+      "type": "p",
+      "text": "The matrix below models 36 months of **5% ISO monochrome printing** on **20 lb bulk duplex US Letter paper** (**0.71¢/page** via the `0.52` duplex factor), showing both paper-included and supplies-plus-hardware totals."
+    },
+    {
+      "type": "table",
+      "caption": "3-Year (36-Month) TCO & Break-Even: 5% ISO, 20 lb Duplex Paper",
+      "headers": [
+        "Monthly Volume (36-Mo Total)",
+        "Supply Mode",
+        "MFC-L2820DW 3-Yr TCO",
+        "imageCLASS MF465dw 3-Yr TCO",
+        "3-Yr Net Winner & Savings",
+        "Cash Crossover Month"
+      ],
+      "rows": [
+        ["100 / mo (3,600 pgs)", "OEM", "$393.45 ($367.99 no paper)", "$704.45 ($678.99 no paper)", "Brother saves $311.00", "Never (12,947 pg break-even)"],
+        ["100 / mo (3,600 pgs)", "Compatible", "$329.45 ($303.99 no paper)", "$529.45 ($503.99 no paper)", "Brother saves $200.00", "Never (17,744 pg break-even)"],
+        ["250 / mo (9,000 pgs)", "OEM", "$654.61 ($590.96 no paper)", "$742.64 ($678.99 no paper)", "Brother saves $88.03", "Never in 36 mos (Mo 52)"],
+        ["250 / mo (9,000 pgs)", "Compatible", "$462.61 ($398.96 no paper)", "$567.64 ($503.99 no paper)", "Brother saves $105.03", "Never in 36 mos (Mo 71)"],
+        ["500 / mo (18,000 pgs)", "OEM", "$1,060.22 ($932.93 no paper)", "$1,036.28 ($908.98 no paper)", "Canon saves $23.94", "Month 20 (12,947 pgs CPP)"],
+        ["500 / mo (18,000 pgs)", "Compatible", "$676.22 ($548.93 no paper)", "$686.28 ($558.98 no paper)", "Brother saves $10.06", "Never in 36 mos (Mo 36)"],
+        ["1,000 / mo (36,000 pgs)", "OEM", "$1,871.45 ($1,616.86 no paper)", "$1,623.55 ($1,368.96 no paper)", "Canon saves $247.90", "Month 10 (4 vs. 12 carts)"],
+        ["1,000 / mo (36,000 pgs)", "Compatible", "$1,103.45 ($848.86 no paper)", "$923.55 ($668.96 no paper)", "Canon saves $179.90", "Month 19"],
+        ["2,000 / mo (72,000 pgs)", "OEM", "$3,493.90 ($2,984.71 no paper)", "$2,568.11 ($2,058.93 no paper)", "Canon saves $925.79", "Month 5"],
+        ["2,000 / mo (72,000 pgs)", "Compatible", "$1,957.90 ($1,448.71 no paper)", "$1,343.11 ($833.93 no paper)", "Canon saves $614.79", "Month 10"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the lump-sum step effect on **Canon 070H** cartridges: because a single OEM 070H costs **$229.99** for 10,200 pages, low-volume buyers at **100 or 250 pages/month** buy one full 10,200-page cartridge after page 3,100 and still have 4,300+ unused pages remaining at Month 36—handing Brother an **$88.03 to $311.00** win. By **500 pages/month** (18,000 pages), the two units reach rough parity, and at **1,000 to 2,000 pages/month** Canon pulls away cleanly, saving **$247.90 to $925.79 OEM** (**$179.90 to $614.79 compatible**)."
+    },
+    {
+      "type": "h2",
+      "text": "10% Dense Contracts Stress Test and Cartridge Stewardship"
+    },
+    {
+      "type": "p",
+      "text": "Switching to **10% dense legal or tax forms** (`1.85x` coverage) on **24 lb duplex paper** (**1.20¢/page**) at 1,000 pages/month forces Brother through **22 TN830XL cartridges** (**$2,937.32 OEM / $1,529.32 compatible**, or **7.52¢ / 3.57¢** all-in). Canon drops from 10,200 to **5,514 effective pages** per 070H cartridge (7 replacements), finishing 36 months at **$2,489.49 OEM (5.37¢)** or **$1,264.49 compatible (2.19¢)**—widening Canon's 3-year OEM advantage to **$447.83** (**$264.83 compatible**) and dropping OEM break-even to **9,305 pages** (Month 7 cash crossover)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why Integrated Drums and Canon Warranty Terms Matter at 2,000 Pages/Mo",
+      "text": "At 2,000 pages/month (72,000 pages over 3 years), the Brother MFC-L2820DW requires **5 DR830 drum replacements** ($599.95 in drum spend alone) alongside **24 toner swaps**. Canon's **070H** replaces the drum automatically with each of its **7 toner swaps** while keeping your monthly print volume comfortably inside its **4,000-page** duty ceiling—plus US buyers get Canon's standard 3-year limited warranty."
+    },
+    {
+      "type": "h2",
+      "text": "Selection Matrix for Small-Office Managers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Buy Brother MFC-L2820DW ($249)** for solo desks or 2–3 person offices printing **under 500 pages/month**, especially if keeping initial CapEx under $250 matters or scanning volume is light.",
+        "**Buy Canon imageCLASS MF465dw ($449)** for 4–15 person law, CPA, or medical billing suites printing **1,000+ pages/month** or scanning thick double-sided client packets daily via single-pass DADF."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Brother, Canon, and ink-tank alternatives for your exact monthly page volume in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does the Canon imageCLASS MF465dw pay off its $200 price premium over the Brother MFC-L2820DW?",
+      "a": "On Genuine OEM toner at 5% ISO coverage, Canon breaks even at 12,947 pages (Month 20 at 500 pages/month, Month 10 at 1,000 pages/month, or Month 5 at 2,000 pages/month). On compatible cartridges ($24.99 TN830XL vs. $54.99 Canon 070H), the break-even shifts to 17,744 pages."
+    },
+    {
+      "q": "Why does Brother beat Canon at 250 pages/month even though Canon's CPP is lower?",
+      "a": "At 250 pages/month (9,000 pages in 3 years), Canon's 3,100-page starter cartridge runs out in Month 13, forcing a full $229.99 OEM 070H purchase (10,200-page capacity) that leaves nearly half the toner unused at Month 36. Brother's smaller $88.99 cartridges match low monthly cash flow more closely."
+    },
+    {
+      "q": "What is the practical difference between the MF465dw and MFC-L2820DW document feeders?",
+      "a": "The Canon MF465dw uses a dual-CIS single-pass duplex ADF that captures front and back pages simultaneously in one feed, whereas the Brother MFC-L2820DW physically flips sheets in a reversing feeder—making Canon roughly twice as fast and less jam-prone on 2-sided intake packets."
+    },
+    {
+      "q": "Are compatible Canon 070H cartridges safe to use under US warranty law?",
+      "a": "Yes. Under the US Magnuson-Moss Warranty Act, installing third-party 070H cartridges cannot automatically void your Canon hardware warranty unless Canon proves the cartridge caused a defect. Note that compatible 070H chips drop Canon's 1,000/mo 3-year TCO from $1,623.55 down to $923.55."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l2820dw-mono-mfp",
+    "canon-imageclass-mf465dw",
+    "brother-tn830xl-compatible-2pk",
+    "brother-dr830-drum-unit"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l8905cdw-vs-canon-imageclass-mf753cdw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-epson-ecotank-et-4850-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf753cdw-vs-epson-ecotank-pro-et-5850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

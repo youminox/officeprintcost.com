@@ -1,0 +1,176 @@
+{
+  "slug": "scanner-calibration-streaks-vertical-lines",
+  "pillar": "printer-maintenance-lifespan-and-hidden-costs",
+  "path": "/printer-maintenance-lifespan-and-hidden-costs/scanner-calibration-streaks-vertical-lines/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "vertical line on adf scans cleaning fix",
+  "title": "Fixing ADF Glass Streaks Without Replacing Your MFP",
+  "seoTitle": "Vertical Line on ADF Scans Cleaning Fix: Save $450+ MFP Replacement",
+  "metaDescription": "A vertical line on ADF scans is usually a 1mm speck of correction fluid or toner on the slit glass—not a broken MFP. Fix it in 5 minutes & save $450+.",
+  "excerpt": "A single vertical black or green line down every Automatic Document Feeder scan leads many US offices to prematurely scrap $450–$900 multifunction printers. Learn how to pinpoint the 1-inch ADF slit glass, clean it safely, and avoid wasteful technician dispatches.",
+  "quickAnswer": "A razor-thin vertical line appearing on ADF scans—but absent on flatbed scans—is caused 95% of the time by a pinhead-sized speck of toner, glue, or correction fluid on the narrow 1-inch ADF slit glass. Cleaning that strip with 99% isopropyl alcohol takes 5 minutes and saves a $135 service call or a $450+ premature MFP replacement.",
+  "readingMinutes": 6,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Overhead shot of a US office multifunction printer with its top scanner lid lifted, showing the main flatbed glass and the narrow vertical ADF slit glass beside a lint-free microfiber cloth and small bottle of isopropyl alcohol, crisp natural office lighting, zero text or logos",
+    "alt": "Open multifunction printer scanner lid showing the narrow ADF slit glass and microfiber cleaning cloth"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why ADF Scans Show a Vertical Line While Flatbed Scans Look Clean"
+    },
+    {
+      "type": "p",
+      "text": "When an office multifunction printer (MFP) uses its main flatbed glass, the Contact Image Sensor (CIS) or CCD bar physically travels across the stationary sheet of US Letter or Legal paper. Any speck of dust on the large glass only creates a tiny single-pixel dot on the final PDF. When you feed a 30-page contract through the Automatic Document Feeder (ADF), however, the exact opposite happens: the CIS sensor parks stationary underneath the narrow 1-inch glass strip on the far left of the scanner bed while the paper glides over it at 20 to 40 pages per minute."
+    },
+    {
+      "type": "p",
+      "text": "Because the sheet moves continuously past a fixed optical line, a microscopic 0.5 mm smudge of sticky-note adhesive, wet ink, or correction fluid sitting on that narrow ADF slit glass gets scanned repeatedly across all 11 inches (or 14 inches on Legal) of the page. The result is a continuous vertical black, cyan, or magenta line down every single page in your PDF—and every copy you make through the ADF."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The 10-Second Flatbed Diagnostic Rule",
+      "text": "Before buying a replacement scanner assembly or calling IT support, copy a blank sheet of white 20 lb paper on the main flatbed glass, then copy the same blank sheet through the ADF. If the flatbed copy is spotless and the ADF copy has the vertical line, your scanner sensor is 100% healthy—the issue is purely surface debris on the ADF slit glass."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Cost of Uncleaned ADF Glass: Re-Scans, Toner Waste, and Premature Scrapping"
+    },
+    {
+      "type": "p",
+      "text": "Ignoring a vertical scan streak creates a double financial drag. First, when staff run 2-sided copies through the ADF, the printer faithfully prints that vertical black line onto every copy, burning extra toner and forcing reprints on 24 lb duplex paper ($0.0230/sheet) when client-facing packets fail quality checks. Second, OCR (Optical Character Recognition) accuracy in accounting and legal software plummets when a vertical line slices through invoice numbers or tax IDs, forcing manual data entry."
+    },
+    {
+      "type": "table",
+      "caption": "Cost Comparison: 5-Minute Slit Glass Cleaning vs. Common Office Misdiagnoses",
+      "headers": [
+        "Action Taken",
+        "Direct Outlay ($)",
+        "Labor / Downtime Cost",
+        "Wasted Paper & Toner (36 Mo)",
+        "Total Financial Impact"
+      ],
+      "rows": [
+        [
+          "DIY 99% Isopropyl Cleaning",
+          "$2.00 (cloth + alcohol)",
+          "$4.00 (5 mins)",
+          "$0.00",
+          "$6.00"
+        ],
+        [
+          "Ignore Streak (Copy Reprints)",
+          "$0.00",
+          "$180.00 (re-scans)",
+          "$64.80 (1,400 sheets)",
+          "$244.80"
+        ],
+        [
+          "On-Site Break/Fix Tech Visit",
+          "$135.00 (dispatch fee)",
+          "$45.00 (downtime)",
+          "$0.00",
+          "$180.00"
+        ],
+        [
+          "Premature MFP Replacement",
+          "$450.00–$850.00",
+          "$90.00 (IT setup)",
+          "Stranded inbox toner",
+          "$540.00–$940.00+"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Locate and Clean the ADF Slit Glass (Single-Pass vs. Reversing ADF)"
+    },
+    {
+      "type": "p",
+      "text": "Modern US small-office MFPs use two different ADF architectures. Standard reversing ADFs scan side one over the bottom slit glass, flip the sheet, and scan side two over the same glass. Single-pass duplex ADFs (found on higher-speed Canon MAXIFY, Epson EcoTank Pro, and Brother MFC-L series units) have a *second* hidden CIS sensor and glass strip inside the upper ADF lid. If your vertical line only appears on the back side (even-numbered pages) of duplex scans, you must open the ADF top cover to clean the upper glass strip."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate the Exact Streak Position Using a Ruler",
+          "text": "Hold the streaked printout directly over the narrow ADF slit glass (top-edge aligned) to see the exact millimeter mark where the debris sits—most specks are nearly invisible to the naked eye."
+        },
+        {
+          "name": "Wipe with 99% Isopropyl Alcohol on a Lint-Free Microfiber Cloth",
+          "text": "Dampen the cloth (never spray liquid directly onto the glass, which seeps into the CIS sensor) and scrub the marked spot firmly. Avoid paper towels, which shed fibers and scratch anti-glare coatings."
+        },
+        {
+          "name": "Remove Hardened Correction Fluid or Sticky Glue Safely",
+          "text": "If a speck of dried glue or Wite-Out resists alcohol, gently scrape it at a shallow 15-degree angle with the edge of an old plastic credit card—never use a metal razor blade."
+        },
+        {
+          "name": "Clean the White Mylar Backing Strip and Upper Duplex Glass",
+          "text": "Wipe the white plastic pressure bar directly above the slit glass (on the underside of the lid) and, on single-pass duplex models, open the upper ADF hatch to clean the secondary CIS glass strip."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Vertical Lines Mean a True CIS Sensor or Calibration Failure"
+    },
+    {
+      "type": "p",
+      "text": "Roughly 5% of vertical-line complaints persist even after both the lower and upper ADF glass strips are surgically clean. If you see a wide, 1-inch faded vertical band, a solid rainbow-colored ribbon, or identical vertical lines on *both* flatbed and ADF scans, the white calibration strip under the bezel is dirty or the CIS LED array has a dead pixel cluster."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Run Scanner Calibration Utility: Check the MFP's Maintenance menu for 'CIS Calibration' or 'White Balance Reset' after cleaning the glass.",
+        "Inspect the White Backing Strip: A deep scratch or toner stain on the white backing strip directly above the slit glass can bleed through thin 20 lb copy paper ($0.0136/sheet) during high-brightness scans.",
+        "Check for Ribbon Cable Creep: On heavy-use MFPs past 40,000 ADF scans, the flat flex cable connecting the moving CIS bar can develop hairline cracks—resulting in intermittent colored lines that shift width."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Preventive Habits That Keep ADF Scanners Clean for 50,000+ Pages"
+    },
+    {
+      "type": "p",
+      "text": "Most ADF glass contamination comes from freshly signed wet-ink checks, sticky-note residue on legal exhibits, and un-dried correction fluid fed straight into the hopper. Requiring staff to peel sticky notes off before scanning and letting gel-ink signatures dry for 30 seconds eliminates 90% of slit-glass fouling, keeping your MFP's 3-year TCO free from surprise service dispatches."
+    },
+    {
+      "type": "cta",
+      "text": "Evaluating whether to repair an aging MFP or upgrade to a single-pass duplex laser or ink tank? Compare 36-month hardware, supply, and maintenance box costs in our 3-Year TCO Calculator or Break-Even Solver."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the vertical line only appear on the back side of double-sided ADF scans?",
+      "a": "Single-pass duplex MFPs use two separate scanner bars: one under the main bed for the front side, and a second CIS bar mounted inside the upper ADF lid for the back side. Open the top ADF jam-release cover to locate and clean the upper glass strip with 99% isopropyl alcohol."
+    },
+    {
+      "q": "Can I use Windex or ammonia glass cleaner on my printer's ADF scanner glass?",
+      "a": "No. Ammonia-based household glass cleaners can leave hazy film residues and degrade the anti-reflective coating on CIS glass or the white Mylar backing strip. Use 91%–99% isopropyl alcohol on a lint-free microfiber cloth."
+    },
+    {
+      "q": "Will a vertical scan streak void my Canon or Brother warranty if I clean it myself?",
+      "a": "No. Cleaning the exterior ADF slit glass and white backing strip is standard user maintenance documented in every Brother, Canon, Epson, and HP user manual. Just avoid disassembling the scanner housing or spraying liquid directly into the bezel seam."
+    },
+    {
+      "q": "How do I know if I should replace a 4-year-old MFP instead of fixing a scanner streak?",
+      "a": "If the streak persists on both flatbed and ADF scans after thorough cleaning and calibration, a dead CIS sensor typically costs $180–$260 in parts and labor to replace. At that point, compare the repair cost against the 3-year TCO of a new workgroup laser or EcoTank Pro in our calculator—especially if your current unit's drum or fuser is also near end-of-life."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-dr830-drum-unit",
+    "epson-t04d1-maintenance-box",
+    "tripp-lite-surge-laser-safe"
+  ],
+  "related": [
+    "/printer-maintenance-lifespan-and-hidden-costs/",
+    "/printer-maintenance-lifespan-and-hidden-costs/preventing-ink-waste-during-power-outages/",
+    "/printer-maintenance-lifespan-and-hidden-costs/warranty-length-1-year-vs-3-year-canon-brother/",
+    "/printer-maintenance-lifespan-and-hidden-costs/high-humidity-paper-jam-and-curling-damage/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

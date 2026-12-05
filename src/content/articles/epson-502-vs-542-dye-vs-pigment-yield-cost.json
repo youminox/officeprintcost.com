@@ -1,0 +1,229 @@
+{
+  "slug": "epson-502-vs-542-dye-vs-pigment-yield-cost",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/epson-502-vs-542-dye-vs-pigment-yield-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson 502 vs 542 ink yield cost comparison",
+  "title": "Epson 502 vs. 542 Bottles: Yield, Pigment & 3-Year CPP",
+  "seoTitle": "Epson 502 vs. 542 Ink Bottles: Dye vs. Pigment Yield & 3-Yr TCO",
+  "metaDescription": "Compare Epson 502 (0.57¢ blended) vs. 542 all-pigment (0.87¢): 7,500/6,000 ISO yields, highlighter smudge tests & 3-yr TCO in our calculator.",
+  "excerpt": "Both Epson 502 and Epson 542 ink bottle sets carry identical 7,500-black and 6,000-color ISO yield labels, yet their ink chemistry, starter-bottle volumes, smudge resistance, and 3-year costs differ sharply. Here is the procurement math deciding between EcoTank ET-3850/ET-4850 (502) and EcoTank Pro ET-5150/ET-5850 (542).",
+  "quickAnswer": "Epson 502 (Pigment BK + Dye CMY) and Epson 542 (All-Pigment DURABrite) share identical 7,500 black / 6,000 color ISO yields, but 502 yields a lower blended 70/30 OEM supply CPP (0.57 cents/page vs. 0.87 cents/page for 542) and ships with full inbox bottles on the ET-3850/ET-4850. At 800 pages/month over 3 years, the ET-3850 totals $691.56 versus $943.55 on the ET-5150—a $251.99 premium to gain waterproof, highlighter-safe color pigment and faster EcoTank Pro speeds.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Side-by-side studio product photograph comparing two sets of four ink refill bottles—one compact hybrid bottle pack and one taller all-pigment pro bottle pack—beside two printed US Letter 8.5x11 bar-chart pages showing crisp dry highlighter marks on one sheet and slight color smear on the other, bright clean office table, natural light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Two four-bottle ink refill sets beside US Letter color chart pages comparing highlighter smudge resistance"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Identical 7,500 / 6,000 ISO Labels, Completely Different Ink Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "On paper, **Epson 502** and **Epson 542 (T542)** look interchangeable: both retail in four keyed auto-stop bottles (Black, Cyan, Magenta, Yellow) rated under ISO/IEC 24711 for **7,500 black pages** and **6,000 color pages**. In reality, they power two distinct printer tiers with incompatible chemical formulations and markedly different small-office economics."
+    },
+    {
+      "type": "p",
+      "text": "**Epson 502** (used in the **ET-2850**, **ET-3850**, **ET-4850**, and wide-format **ET-15000**) is a **hybrid ink system**: the black bottle contains **pigment ink** for crisp water-resistant text, while Cyan, Magenta, and Yellow use **water-soluble dye ink**. By contrast, **Epson 542** (built for **EcoTank Pro ET-5150**, **ET-5850**, and **ET-16600**) uses **DURABrite all-pigment ink across all four channels**, suspending solid color particles that bind to paper fibers instantly without bleeding or running."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Cross-Fill Epson 502 Dye and Epson 542 Pigment Tanks",
+      "text": "Epson uses physically keyed bottle nozzles to prevent accidental swaps, and for critical reason: mixing dye-based 502 color ink with pigment-based 542 ink inside the same damper or printhead causes chemical coagulation that permanently clogs PrecisionCore nozzles."
+    },
+    {
+      "type": "h2",
+      "text": "Bottle Pricing, Inbox Yields & Per-Page Cost Comparison"
+    },
+    {
+      "type": "p",
+      "text": "Under our standardized pricing benchmarks, an OEM **Epson 502** Black bottle runs **$18.99** (0.25 cents/page) and the CMY 3-color set runs **$44.99** (1.00 cent/page combined BK+CMY color), plus **$0.0009/page** for the **T04D1** maintenance box ($12.99 / 25,000 pages). Equally important, the ET-3850 ($379) and ET-4850 ($449) ship with **full 7,500 black / 6,000 color** ink bottles right in the box."
+    },
+    {
+      "type": "h2",
+      "text": "Inbox Starter Bottles and Maintenance Box Cost Differences"
+    },
+    {
+      "type": "p",
+      "text": "OEM **Epson 542** all-pigment bottles cost **$29.99** for Black (0.40 cents/page) and **$74.99** for the CMY set (1.65 cents/page combined color), and EcoTank Pro models ship with smaller **4,500 black / 2,800 color** starter bottles—meaning an ET-5150 ($549) or ET-5850 ($849, 25/25 ppm, C9345 50,000-page box) triggers its first bottle reorder sooner than an ET-3850. At a 70% B&W / 30% color mix (5% ISO), blended OEM supply CPP sits at **0.57 cents/page on Epson 502** versus **0.87 cents/page on Epson 542** (or **0.32 cents** vs. **0.47 cents** with compatible refills)."
+    },
+    {
+      "type": "table",
+      "caption": "Epson 502 vs. Epson 542: 36-Month TCO Across Three Office Volumes (70/30 B&W/Color, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Printer & Ink Model (Hardware)",
+        "Monthly Volume (36-Mo)",
+        "Blended Supply CPP (OEM)",
+        "3-Yr Supplies + T04D1/C9345",
+        "3-Year All-In TCO (OEM)",
+        "3-Year TCO (Compatible)"
+      ],
+      "rows": [
+        [
+          "**Epson ET-3850** (502, $379)",
+          "300 / mo (10,800)",
+          "0.57 cents",
+          "$28.71",
+          "**$484.09**",
+          "$475.09"
+        ],
+        [
+          "**Epson ET-4850** (502, $449)",
+          "300 / mo (10,800)",
+          "0.57 cents",
+          "$28.71",
+          "**$554.09**",
+          "$545.09"
+        ],
+        [
+          "**Epson ET-5150** (542, $549)",
+          "300 / mo (10,800)",
+          "0.87 cents",
+          "$114.70",
+          "**$740.08**",
+          "$685.08"
+        ],
+        [
+          "**Epson ET-5850** (542, $849, 25 ppm)",
+          "300 / mo (10,800)",
+          "0.87 cents",
+          "$114.70",
+          "**$1,040.08**",
+          "$985.08"
+        ],
+        [
+          "**Epson ET-3850** (502, $379)",
+          "800 / mo (28,800)",
+          "0.57 cents",
+          "$108.89",
+          "**$691.56**",
+          "$648.56"
+        ],
+        [
+          "**Epson ET-5150** (542, $549)",
+          "800 / mo (28,800)",
+          "0.87 cents",
+          "$190.88",
+          "**$943.55**",
+          "$858.55"
+        ],
+        [
+          "**Epson ET-5850** (542, $849, 25 ppm)",
+          "800 / mo (28,800)",
+          "0.87 cents",
+          "$190.88",
+          "**$1,243.55**",
+          "$1,158.55"
+        ],
+        [
+          "**Epson ET-3850** (502, $379)",
+          "1,500 / mo (54,000)",
+          "0.57 cents",
+          "$233.53",
+          "**$994.42**",
+          "$899.42"
+        ],
+        [
+          "**Epson ET-5150** (542, $549)",
+          "1,500 / mo (54,000)",
+          "0.87 cents",
+          "$423.52",
+          "**$1,354.41**",
+          "$1,159.41"
+        ],
+        [
+          "**Epson ET-5850** (542, $849, 25 ppm)",
+          "1,500 / mo (54,000)",
+          "0.87 cents",
+          "$423.52",
+          "**$1,654.41**",
+          "$1,459.41"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Smudge, Highlighter & UV Fade Performance in Real US Offices"
+    },
+    {
+      "type": "p",
+      "text": "Looking purely at the $251.99 three-year gap at 800 pages/month ($691.56 vs. $943.55), a cost-focused buyer might automatically pick Epson 502. That is a mistake if your documents get **highlighted, stamped, mailed, or exposed to moisture**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Highlighter & Wet-Ink Smearing:** Running a yellow highlighter across a color bar chart or colored invoice header printed with 502 dye CMY ink immediately smears cyan and magenta across the page. Epson 542 pigment color dries instantly on plain 20 lb and 24 lb paper and survives wet highlighters and rain-splattered shipping pouches.",
+        "**Double-Sided Show-Through on 20 lb Stock:** Dye ink penetrates deeper into thin 20 lb wood fibers than surface-binding pigment ink, making duplexed color charts look muddier on 502 unless you step up to 24 lb or 28 lb presentation paper.",
+        "**Color Print Speed & Paper Capacity:** Standard 502 office models (ET-3850 and ET-4850) print at **15 ppm black / 8 ppm color** with a single 250-sheet tray. Stepping into the 542-powered **ET-5850** unlocks **25 ppm in both black and color**, single-pass 2-sided ADF scanning, and dual 250-sheet drawers (500 sheets total)—eliminating queue bottlenecks for 5-to-15 person teams."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When 502 Wins vs. When Paying Extra for 542 Pays Off"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick Epson 502 (ET-3850 / ET-4850) for Internal Admin & Glossy Photos",
+          "text": "If you print 200 to 1,000 pages/month for internal drafts, school handouts, or occasional glossy photo flyers where highlighter durability isn't required, 502 saves $250 to $360 over 3 years."
+        },
+        {
+          "name": "Pick Epson 542 (ET-5150 / ET-5850) for Client-Facing CPA, Legal & Medical Packets",
+          "text": "Any clinic, insurance broker, or accounting office where staff highlight colored charts, mail invoices outdoors, or share a fast 25 ppm duplex queue should pay the 0.30-cent/page pigment premium for 542."
+        },
+        {
+          "name": "Watch Maintenance Box Part Numbers Carefully",
+          "text": "ET-3850, ET-4850, ET-5150, and ET-15000 all share the chipped T04D1 maintenance box (~25,000–30,000 pages), while the high-speed ET-5850 and ET-16600 step up to the larger 50,000-page C9345 module."
+        },
+        {
+          "name": "Verify Compatible Pigment Quality Before Leaving OEM 542",
+          "text": "Third-party 542 refills save ~50%, but always verify the formulation is 100% pigment—never cheap dye repackaged into 542-keyed bottles—to preserve smear resistance and printhead health."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Explore adjacent media and layout optimizations in our guides on [envelope and cardstock wear math](/page-yield-iso-standards-and-coverage-math/envelope-and-cardstock-fuser-wear-math/), [color-accent logo invoices versus monochrome](/page-yield-iso-standards-and-coverage-math/color-accent-logo-invoices-vs-all-black/), and [borderless and banner ink waste](/page-yield-iso-standards-and-coverage-math/banner-and-borderless-ink-tank-waste/)."
+    },
+    {
+      "type": "cta",
+      "text": "Compare Epson ET-3850 (502) and ET-5150/ET-5850 (542) against color lasers at your exact monthly page volume in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I pour Epson 542 pigment ink into an EcoTank ET-3850 or ET-4850 that uses 502?",
+      "a": "No. Epson keys the plastic spouts on 502 and 542 bottles differently so they cannot physically lock into the wrong printer, and mixing dye-based 502 ink with pigment-based 542 ink inside the printhead can coagulate and permanently clog nozzles."
+    },
+    {
+      "q": "Why does Epson 542 cost more per page than Epson 502 if both yield 7,500 black and 6,000 color pages?",
+      "a": "Manufacturing stable, fine-milled DURABrite pigment dispersions for Cyan, Magenta, and Yellow costs more than water-soluble dye inks. That raises 70/30 blended OEM supply CPP from 0.57 cents/page (502) to 0.87 cents/page (542)—still roughly 10x to 20x cheaper than color laser toner."
+    },
+    {
+      "q": "Do Epson EcoTank Pro printers include full-size 542 starter bottles in the box?",
+      "a": "No. Unlike the ET-3850 and ET-4850 (which ship with full 7,500 black / 6,000 color 502 bottles), the ET-5150 and ET-5850 ship with reduced starter volumes rated for roughly 4,500 black and 2,800 color pages before your first refill order."
+    },
+    {
+      "q": "Which Epson EcoTank ink resists highlighters and rain on shipping labels?",
+      "a": "Epson 542 all-pigment ink resists highlighters, smudging, and water across both black and color elements on plain paper. Epson 502 only resists water on black text (pigment black), while its Cyan, Magenta, and Yellow dye colors will smear if dampened or highlighted."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-542-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/envelope-and-cardstock-fuser-wear-math/",
+    "/page-yield-iso-standards-and-coverage-math/color-accent-logo-invoices-vs-all-black/",
+    "/page-yield-iso-standards-and-coverage-math/banner-and-borderless-ink-tank-waste/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

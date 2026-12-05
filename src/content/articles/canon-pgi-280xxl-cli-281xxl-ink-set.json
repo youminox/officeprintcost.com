@@ -1,0 +1,171 @@
+{
+  "slug": "canon-pgi-280xxl-cli-281xxl-ink-set",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/canon-pgi-280xxl-cli-281xxl-ink-set/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "canon pgi 280xxl cli 281xxl ink set",
+  "title": "Canon PGI-280XXL & CLI-281XXL High-Yield Ink Buyer Guide",
+  "seoTitle": "Canon PGI-280XXL & CLI-281XXL Ink Set: 600-Page CPP vs MegaTank",
+  "metaDescription": "Canon PGI-280XXL & CLI-281XXL ink set guide for PIXMA TR8620/TS9120: 600-page yield math, break-even vs MegaTank & 3-yr TCO calculator.",
+  "excerpt": "See the real cost per page of Canon PGI-280XXL and CLI-281XXL cartridge sets on PIXMA TR8620, TS6320, and TS9120 printers. Compare 600-page XXL cartridge math against Canon GI-20/GI-21 and MAXIFY GX7021 MegaTank break-even thresholds.",
+  "quickAnswer": "Canon PGI-280XXL (600-page pigment black) and CLI-281XXL (636-page color) cartridges cut per-page ink costs roughly in half compared to standard-capacity PGI-280 cartridges, yet still run 8 to 14 cents per page in real office use. If your US small office prints more than 250 pages per month (9,000 pages over 36 months), upgrading to a Canon GI-20/GI-21 PIXMA MegaTank or MAXIFY GX7021 (GI-26 bottles at 0.39 cents/page) pays back the hardware cost inside 10 to 14 months.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small office supply counter comparing compact multi-color ink cartridges next to high-capacity pigment MegaTank ink bottles and a modern wireless all-in-one printer, crisp US Letter paper stack, natural daylight, 35-degree angle, zero text, zero logos, zero watermarks",
+    "alt": "High-yield ink cartridges compared beside MegaTank pigment ink bottles on an office counter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Understanding PGI-280XXL & CLI-281XXL Cartridge Economics"
+    },
+    {
+      "type": "p",
+      "text": "Canon's 5-ink and 6-ink PIXMA home-office printers—including the TR8520, TR8620, TR8620a, TS6320, TS8320, and TS9120—rely on the PGI-280 (pigment black) and CLI-281 (dye cyan, magenta, yellow, photo black, and optional photo blue) cartridge family. Buying standard-capacity cartridges yields barely 200 black pages under ISO/IEC 24711 testing, creating a classic starter-cartridge cost trap."
+    },
+    {
+      "type": "p",
+      "text": "Stepping up to the XXL capacity tier triples black capacity to 600 ISO pages (PGI-280XXL) and stretches color cartridges to ~636 ISO pages (CLI-281XXL). For very low-volume desks printing 50 to 100 pages per month, buying the XXL combo pack is the most economical way to keep an existing PIXMA TR8620 running without changing hardware. However, once volume climbs past 250 pages per month, cartridge math breaks down rapidly."
+    },
+    {
+      "type": "h2",
+      "text": "PGI-280XXL Cartridge Math vs. MegaTank Bottle Upgrades"
+    },
+    {
+      "type": "p",
+      "text": "To show the exact break-even point for US small offices, the table below compares running a PGI-280XXL / CLI-281XXL cartridge printer at 400 pages per month (300 black + 100 color = 14,400 pages over 36 months) against switching to Canon GI-20/GI-21 or MAXIFY GX7021 (GI-26) MegaTank bottles."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Cost Comparison: PGI-280XXL Cartridges vs. Canon MegaTank (400 Pages/Month = 14,400 Pages)",
+      "headers": [
+        "Supply / Hardware Path",
+        "ISO Yield (BK / CMY)",
+        "Ink Chemistry",
+        "Compatible Printers",
+        "Modeled Blended CPP",
+        "3-Year Supply + 20 lb Duplex Paper"
+      ],
+      "rows": [
+        [
+          "Canon PGI-280XXL / CLI-281XXL OEM Set",
+          "600 BK / 636 CMY",
+          "Pigment BK / Dye CMYK",
+          "PIXMA TR8620 / TS6320 / TS9120",
+          "~10.5 cents/pg",
+          "$1,613.83 (24+ cartridge swaps)"
+        ],
+        [
+          "Canon GI-20 / GI-21 OEM MegaTank",
+          "6,000 BK / 7,700 CMY",
+          "Pigment BK / Dye CMY",
+          "PIXMA G6020 / G7020 / G4270",
+          "0.35 cents/pg + $0.0009 maint.",
+          "$165.24 (incl. $101.83 duplex paper)"
+        ],
+        [
+          "Canon GI-26 OEM Pigment 4-Pack",
+          "6,000 BK / 14,000 CMY",
+          "All-Pigment",
+          "MAXIFY GX4020 / GX6021 / GX7021",
+          "0.42 cents/pg + $0.0009 maint.",
+          "$175.32 (incl. $101.83 duplex paper)"
+        ],
+        [
+          "GI-26 Compatible Pigment 4-Pack",
+          "6,000 BK / 14,000 CMY",
+          "Pigment Filtered",
+          "MAXIFY GX3020–GX7021",
+          "0.25 cents/pg + $0.0009 maint.",
+          "$150.84 (incl. $101.83 duplex paper)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The 250-Page/Month Break-Even Threshold",
+      "text": "At 400 pages/month, PGI-280XXL cartridges consume roughly $1,448 more in ink over 36 months than a Canon GI-26 MegaTank—enough to buy a brand-new MAXIFY GX7021 (600-sheet dual tray, 24/15.5 ppm, full inbox GI-26 bottles) twice over. Only keep a PGI-280XXL printer if your volume stays below 120–200 pages/month."
+    },
+    {
+      "type": "h2",
+      "text": "How Coverage Density & Head Cleaning Eat Cartridge Yield"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10% Dense Text (1.85x multiplier): Drops a 600-page PGI-280XXL pigment black cartridge to ~324 real-world pages.",
+        "20% Heavy Graphics (3.4x multiplier): Drops CLI-281XXL color cartridges to ~187 pages per set.",
+        "Automatic Cleaning Cycles: Frequent power-off cycles on PIXMA cartridge printers prime all 5–6 ink channels at once, burning expensive CLI-281 dye ink even when you only print black text.",
+        "Paper Optimization: Pairing your printer with 20 lb bulk copy paper ($0.0136/sheet) in automatic duplex mode (0.52 savings factor) keeps 14,400-page paper spend at $101.83 over 3 years."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Smart Buying Checklist for PGI-280XXL & Upgrade Evaluators"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Your Last 90 Days of Page Counts",
+          "text": "Print a status sheet from your TR8620 or TS9120. If you average under 120 pages/month, buy PGI-280XXL/CLI-281XXL multi-packs and keep your current printer."
+        },
+        {
+          "name": "Match the 5-Tank vs. 6-Tank Configuration",
+          "text": "TR8620 and TS6320 take 5 cartridges (PGI-280 + 4 CLI-281), whereas TS8320 and TS9120 require a 6th Photo Blue CLI-281 cartridge."
+        },
+        {
+          "name": "Evaluate the MAXIFY GX7021 Upgrade Above 250 Pages/Month",
+          "text": "If your office prints 250+ pages/month, redirect your next two cartridge reorder budgets toward a Canon MAXIFY GX7021 running GI-26 all-pigment bottles."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Verdict"
+    },
+    {
+      "type": "p",
+      "text": "The Canon PGI-280XXL and CLI-281XXL ink set is the right tactical buy for low-volume desks that already own a PIXMA TR8620 or TS9120 and print occasional photo-grade flyers. For any growing US small office printing 250+ pages per month, transitioning to Canon GI-20/GI-21 or MAXIFY GX7021 (GI-26) bottles cuts ink spend by more than 90%."
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly black and color page counts in our Break-Even Solver and 3-Year TCO Calculator to see the exact month a MegaTank upgrade pays for itself."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many pages does a Canon PGI-280XXL black cartridge actually print in an office?",
+      "a": "Under 5% ISO/IEC 24711 testing, PGI-280XXL yields 600 pages. At realistic 10% dense-text office coverage (1.85x multiplier), expect roughly 324 pages per cartridge."
+    },
+    {
+      "q": "Can I mix PGI-280XXL black with standard CLI-281 color cartridges?",
+      "a": "Yes. Standard, XL, and XXL versions of PGI-280 and CLI-281 share identical physical dimensions and chips, so you can run an XXL pigment black alongside XL or XXL color tanks."
+    },
+    {
+      "q": "Why does my PIXMA consume color ink when I only print black-and-white documents?",
+      "a": "Inkjet printers run periodic printhead maintenance and nozzle-anti-clogging routines across all installed channels. Additionally, selecting glossy or borderless modes mixes CMY dye ink to create composite black."
+    },
+    {
+      "q": "When does upgrading from PGI-280XXL to a Canon MAXIFY GX7021 break even?",
+      "a": "At 400 pages per month, the ink savings alone from switching to GI-26 pigment bottles (~0.42 cents/page vs. ~10.5 cents/page) recover the upfront cost of a MAXIFY GX7021 within roughly 10 to 12 months."
+    }
+  ],
+  "amazonProductIds": [
+    "canon-gi26-oem-pigment",
+    "canon-gi26-compat-pigment",
+    "canon-gi20-gi21-bottles",
+    "canon-maxify-gx7021-megatank"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/epson-ecotank-et-3850-ink-refill-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/epson-ecotank-pro-et-5850-ink-bottles/",
+    "/ink-tank-bottles-and-high-yield-ink/canon-gi26-compatible-pigment-bottles/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

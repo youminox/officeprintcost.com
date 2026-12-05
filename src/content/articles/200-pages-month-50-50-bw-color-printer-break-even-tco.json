@@ -1,0 +1,252 @@
+{
+  "slug": "200-pages-month-50-50-bw-color-printer-break-even-tco",
+  "pillar": "monthly-print-volume-break-even-guides",
+  "path": "/monthly-print-volume-break-even-guides/200-pages-month-50-50-bw-color-printer-break-even-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "200 pages per month 50% b&w / 50% color printer cost break even",
+  "title": "200 Pages/Mo (50% B&W / 50% Color): Heavy Color TCO & Break-Even",
+  "seoTitle": "200 Pages/Mo (50/50 B&W-Color): Heavy Color TCO & Break-Even",
+  "metaDescription": "200 pages/mo (50/50 B&W-color): MAXIFY GX7021 ($606) & ET-5850 ($981) save $439-$814 over Brother MFC-L3780CDW ($1,420 OEM). Run our 3-year calculator.",
+  "excerpt": "Printing 100 color pages and 100 black-and-white pages every month forces two OEM CMY toner sets inside 36 months and turns heavy flyer coverage into a $2,815 expense on color lasers. See the exact Month-11 break-even math for pigment tanks vs. color lasers.",
+  "quickAnswer": "At 200 pages per month split 50/50 (100 B&W + 100 color, or 7,200 pages over 36 months), commercial pigment supertanks crush color lasers. A $549 Canon MAXIFY GX7021 finishes 36 months at $606.40 ($0 bottle purchases), saving $814.09 over a $499 Brother MFC-L3780CDW ($1,420.49 OEM / $808.49 compatible) with a 454-page (2.3-month) linear break-even and Month-11 cash crossover. Even an $849 EcoTank Pro ET-5850 ($981.39) saves $439.10 OEM—and $1,699+ at 20% heavy graphics.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic perspective of a US creative agency or brokerage desk featuring a high-speed pigment ink tank all-in-one printer outputting vivid US Letter marketing brochures next to color presentation folders, sealed spare CMYK ink bottles, and 24 lb duplex laser paper stacks, soft studio daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "High-speed pigment ink tank all-in-one printer outputting US Letter marketing sheets beside presentation folders and ink bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 100 Color Pages/Month Breaks Small-Office Color Laser Budgets"
+    },
+    {
+      "type": "p",
+      "text": "Marketing studios, residential brokerages, dental practices, and event firms printing **200 pages per month at a 50% B&W / 50% color mix** run **3,600 black-and-white sheets and 3,600 color sheets** across 36 months (**7,200 pages total**). At 100 color pages/month, a small office clears the 120-page ink tank idle floor easily while hitting a **double CMY toner wall** on color lasers."
+    },
+    {
+      "type": "p",
+      "text": "Take the **$499 Brother MFC-L3780CDW**: its 1,000-page starter CMY color toner runs dry in **Month 11** ($359.99 OEM for 2,300 pages), its 1,500-page black toner runs out in **Month 16** ($104.99 OEM), and cumulative color hits **3,400 pages in Month 34**—forcing a **second $359.99 OEM CMY toner set** right before Year 3 finishes. That pushes 3-year OEM cost to **$1,420.49** (**12.67 cents/page** blended all-in CPP)."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month TCO & Break-Even Comparison (100 B&W / 100 Color Per Month)"
+    },
+    {
+      "type": "p",
+      "text": "Below is the verified **36-month TCO** at **5% ISO/IEC 19752 & 19798 coverage** on **20 lb duplex US Letter paper** (0.71 cents/page duplex), including **$45.60** in Brother **DR229CL** drum wear and **$6.48** in ink tank maintenance box amortization ($0.0009/page, $0.00 idle purge)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO at 200 Pages/Mo (100 B&W / 100 Color, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Printer & Supply Mode (Modeled Retail)",
+        "Inbox Yield (B&W / Color)",
+        "All-In CPP (OEM / Compat)",
+        "Year 1 Cash",
+        "Year 2 Cash",
+        "3-Yr TCO (OEM / Compat)"
+      ],
+      "rows": [
+        [
+          "**Canon MAXIFY GX7021** Pigment Tank ($549, 24/15.5 ppm)",
+          "6,000 / 14,000",
+          "1.65¢ / 1.20¢",
+          "$568.13",
+          "$587.27",
+          "**$606.40** / **$606.40**"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5850** Pigment Tank ($849, 25/25 ppm)",
+          "4,500 / 2,800",
+          "1.82¢ / 1.29¢",
+          "$868.13",
+          "$887.27",
+          "**$981.39** / **$941.39**"
+        ],
+        [
+          "**Brother MFC-L3780CDW** Color Laser MFP ($499, 31 ppm)",
+          "1,500 / 1,000",
+          "12.67¢ / 4.40¢",
+          "$891.16",
+          "$1,028.32",
+          "**$1,420.49** / **$808.49**"
+        ],
+        [
+          "**Brother HL-L3280CDW** Color Laser ($299, 27 ppm)",
+          "1,000 / 1,000",
+          "12.67¢ / 4.40¢",
+          "$796.15",
+          "$828.32",
+          "**$1,220.49** / **$608.49**"
+        ],
+        [
+          "**Canon imageCLASS MF656Cdw** Color MFP ($429, 22 ppm)",
+          "1,350 / 680",
+          "12.68¢ / 4.34¢",
+          "$835.96",
+          "$1,259.11",
+          "**$1,374.89** / **$746.89**"
+        ],
+        [
+          "**HP Color LaserJet 3201dw** ($329, 26 ppm)",
+          "1,250 / 700",
+          "13.26¢ / 5.27¢",
+          "$785.96",
+          "$1,244.11",
+          "**$1,379.89** / **$729.89**"
+        ],
+        [
+          "**Canon MAXIFY GX4020** Pigment Tank ($349, 18/13 ppm)",
+          "6,000 / 14,000",
+          "1.65¢ / 1.20¢",
+          "$368.13",
+          "$387.27",
+          "**$406.40** / **$406.40**"
+        ],
+        [
+          "**Epson EcoTank ET-3850** Supertank ($379, 15/8 ppm)",
+          "7,500 / 6,000",
+          "1.43¢ / 1.10¢",
+          "$398.13",
+          "$417.27",
+          "**$436.40** / **$436.40**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Month-11 Break-Even: Why Both Pigment Tanks Cross in Year 1"
+    },
+    {
+      "type": "p",
+      "text": "Both commercial pigment tanks beat the **$499 Brother MFC-L3780CDW OEM ($1,420.49)** inside Year 1! Specifically, when the Brother's starter color toner runs dry in **Month 11** ($891.16 cumulative Year 1 spend), BOTH the **$549 Canon MAXIFY GX7021 ($568.13 Year 1)** and the **$849 Epson EcoTank Pro ET-5850 ($868.13 Year 1)** cross beneath the Brother's cumulative cost curve simultaneously."
+    },
+    {
+      "type": "p",
+      "text": "Over the full 36 months, the **Canon MAXIFY GX7021** spends **$0.00 on replacement bottles** (using only 3,600 of its 6,000 black and 3,600 of its 14,000 color inbox pages), finishing at **$606.40**—saving **$814.09 OEM** (linear break-even **454 pages / 2.3 months**) and beating even the **MFC-L3780CDW running compatible TN229XL toner ($808.49)** by **$202.09**. Meanwhile, the **Epson EcoTank Pro ET-5850** buys just one **$74.99 Epson 542 CMY bottle set** in Month 29 (when its 2,800-page inbox color runs out) to end at **$981.39 OEM ($941.39 compatible)**—saving **$439.10 OEM** (linear break-even **3,228 pages / 16.1 months**)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why GX7021 Beats Even the $299 Brother HL-L3280CDW Compatibly",
+      "text": "Notice that even if you give up scanning/copying and drop to the **$299 Brother HL-L3280CDW** with chipped compatible **TN229XL** toner ($32.99 black / $89.99 CMY) plus $45.60 **DR229CL** drum wear, 3-year cost lands at **$608.49**—still **$2.09 more** than the full-featured **$549 Canon MAXIFY GX7021 MFP ($606.40)** using genuine OEM pigment ink!"
+    },
+    {
+      "type": "h2",
+      "text": "20% Flyer Graphics & 24 lb Paper Sensitivity"
+    },
+    {
+      "type": "p",
+      "text": "Few 50/50 color offices print light 5% ISO memos all day. Brochures, listing sheets, and executive dashboards routinely hit **10% dense (1.85x)** or **20% heavy graphics (3.40x)**. Here is how 36-month OEM budgets react:"
+    },
+    {
+      "type": "table",
+      "caption": "36-Month OEM Sensitivity: Heavy Graphics & Paper Grade at 200 Pages/Mo (50/50)",
+      "headers": [
+        "Printer Model (OEM Supplies)",
+        "5% ISO / 20 lb",
+        "10% Dense / 20 lb",
+        "20% Heavy / 20 lb",
+        "5% ISO / 24 lb"
+      ],
+      "rows": [
+        [
+          "**Canon MAXIFY GX7021**",
+          "$606.40",
+          "$638.39",
+          "$670.38",
+          "$641.59"
+        ],
+        [
+          "**Epson EcoTank Pro ET-5850**",
+          "$981.39",
+          "$1,011.38",
+          "$1,116.36",
+          "$1,016.58"
+        ],
+        [
+          "**Brother MFC-L3780CDW**",
+          "$1,420.49",
+          "$1,885.47",
+          "$2,815.43",
+          "$1,455.68"
+        ],
+        [
+          "**Canon MAXIFY GX4020**",
+          "$406.40",
+          "$438.39",
+          "$470.38",
+          "$441.59"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **20% heavy graphics** (equivalent to 12,240 ISO black + 12,240 ISO color pages over 36 months), the **Brother MFC-L3780CDW OEM** explodes to **$2,815.43**—more than four times the cost of a **Canon MAXIFY GX7021 ($670.38)**, which saves an extraordinary **$2,145.05**! Even the **$849 Epson EcoTank Pro ET-5850 ($1,116.36)** saves **$1,699.07** over the Brother color laser."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Compatible Supplies, DR229CL Drum Life & Paper Choices",
+      "text": "If an existing Brother MFC-L3780CDW is already on your desk, switching to chipped compatible **TN229XL** cartridges (legally protected under the US **Magnuson-Moss Warranty Act**) cuts 50/50 TCO from **$1,420.49 to $808.49** at 5% ISO—while its **DR229CL** drum unit (30,000-page rating) handles over 12 years at 200 pages/month. For client-facing brochures, upgrading from 20 lb copy paper to **24 lb duplex laser paper** ($11.50/ream) adds only **$35.19** over 36 months."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Playbook for 200/Mo 50/50 Color Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Default to Canon MAXIFY GX7021 ($606.40) for Heavy Color",
+          "text": "Its **14,000-page color GI-26 pigment starter** covers 36 months of 50/50 color printing—even at **10% dense coverage** ($638.39)—with dual paper drawers and single-pass duplex scanning."
+        },
+        {
+          "name": "Pick EcoTank Pro ET-5850 ($981.39) for 25 PPM Brochure Speed",
+          "text": "When staff batch-print multi-page client packets and want **25 ppm in both black and color**, the ET-5850 crosses the MFC-L3780CDW OEM in **Month 11** and saves **$439 to $1,699** over 3 years."
+        },
+        {
+          "name": "Step Down to GX4020 ($406.40) for Lean Budgets",
+          "text": "If a single 250-sheet cassette and 100-sheet rear feed satisfy your 1–5 person team, the **$349 Canon MAXIFY GX4020** uses the exact same 6,000/14,000 **GI-26** bottles for **$200 less** upfront."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your 50/50 monthly color volume and 10%–20% graphic coverage into our 3-Year TCO Calculator to measure your exact Month-11 savings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast does a Canon MAXIFY GX7021 break even against a Brother MFC-L3780CDW at 200 pages/month (50/50)?",
+      "a": "Linear steady-state break-even between the $549 GX7021 (1.65 cents all-in CPP) and $499 MFC-L3780CDW (12.67 cents OEM CPP) is just 454 pages (2.3 months). In real cash flow, crossover occurs in Month 11 when the Brother buys its first $359.99 OEM CMY toner set, finishing $814.09 ahead at Month 36 ($606.40 vs. $1,420.49)."
+    },
+    {
+      "q": "Why does the EcoTank Pro ET-5850 cost more than the MAXIFY GX7021 over 3 years at 200/month?",
+      "a": "The ET-5850 costs $300 more upfront ($849 vs. $549) and ships with 2,800 starter color pages instead of 14,000, requiring one $74.99 Epson 542 CMY bottle refill in Month 29 ($981.39 total vs. $606.40 on the GX7021). You pay the extra $375 for 25 ppm full-speed color output."
+    },
+    {
+      "q": "What happens to color laser costs if our flyers average 20% heavy graphics instead of 5% ISO?",
+      "a": "At 20% heavy graphics (3.40x ISO multiplier), 100 color pages/month consumes toner like 340 ISO pages/month. Over 36 months, Brother MFC-L3780CDW OEM cost climbs from $1,420.49 to $2,815.43, whereas the Canon MAXIFY GX7021 holds at $670.38."
+    },
+    {
+      "q": "Does 24 lb duplex laser paper or 28 lb presentation paper work in pigment ink tanks?",
+      "a": "Yes. Both the Canon MAXIFY GX7021 and Epson EcoTank Pro ET-5850 handle 24 lb duplex laser paper ($11.50/ream, adding $35.19 over 7,200 pages) cleanly without curl, and pigment ink dries fast enough for automatic two-sided color handouts."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-pro-et-5850",
+    "canon-maxify-gx7021-megatank",
+    "brother-mfc-l3780cdw-color-laser"
+  ],
+  "related": [
+    "/monthly-print-volume-break-even-guides/",
+    "/monthly-print-volume-break-even-guides/2000-pages-month-seasonal-tax-peak-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/3000-pages-month-70-30-bw-color-printer-break-even-tco/",
+    "/monthly-print-volume-break-even-guides/4000-pages-month-90-10-bw-color-printer-break-even-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

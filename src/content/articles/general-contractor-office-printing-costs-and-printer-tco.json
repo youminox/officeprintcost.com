@@ -1,0 +1,267 @@
+{
+  "slug": "general-contractor-office-printing-costs-and-printer-tco",
+  "pillar": "small-office-printing-costs-by-industry",
+  "path": "/small-office-printing-costs-by-industry/general-contractor-office-printing-costs-and-printer-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "general contractor & remodeling office printing costs printer tco",
+  "title": "General Contractor & Remodeling Office Printing Costs: 3-Year TCO & Setup",
+  "seoTitle": "General Contractor & Remodeling Print Costs: 11x17 3-Yr TCO",
+  "metaDescription": "General contractor & remodeling print TCO: compare 2.51c-20.37c/page 3-yr costs for 11x17 plans and AIA packets. Run the TCO calculator.",
+  "excerpt": "A 36-month procurement audit for US general contractors and design-build remodelers printing 11x17 ledger blueprints, 8.5x11 AIA draw requests, and 8.5x14 legal lien waivers. Compare Brother 11x17 INKvestment hardware against Epson pigment EcoTank Pro supertanks and high-CPP color lasers.",
+  "quickAnswer": "For a US general contractor or remodeling office printing 700 B&W and 500 color pages monthly at 10% dense coverage on 24 lb duplex stock, a Brother MFC-J6955DW 11x17 Dual-Tray INKvestment printer costs $2,267.52 over 3 years (4.71 cents per page OEM) or $1,440.52 (2.51 cents per page) compatible—beating an 11x17 HP OfficeJet Pro 9730e ($4,615.28) in Month 1 (1,101 pages). High-coverage 20%-plan offices cross over to an Epson EcoTank Pro ET-16600 ($3,111.27 vs. $3,688.34) at 16,976 pages, while solo subs under 120 pages/month win with a $159 Brother HL-L2460DW ($297.90).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial photograph of a US general contractor and residential remodeling office desk featuring a wide-format 11x17 multifunction printer outputting architectural elevation sheets beside a stacked ream of 11x17 ledger paper, rolled blueprint tubes, and a yellow highlighter on a natural birch drafting table, daylight window illumination, shallow depth of field, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "General contractor office print station with 11x17 wide-format printer beside ledger paper stacks and rolled blueprints"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Multi-Format Volume & Job-Site Demands in US Remodeling Offices"
+    },
+    {
+      "type": "p",
+      "text": "A 5-to-15 person US general contracting or residential remodeling office juggles three paper sizes that break standard desktop printers: **11 x 17 Ledger (Tabloid)** floor plans, kitchen/bath elevations, and MEP markups; **8.5 x 11 Letter** AIA draw requests, subcontractor scopes, OSHA safety logs, and change orders; and **8.5 x 14 Legal** municipal permit packets and mechanic's lien waivers. Active offices routinely print **1,000 to 1,400 pages per month**, skewed heavily toward color (**40%+ color share**) because redlines, electrical callouts, and elevation renderings lose clarity in grayscale."
+    },
+    {
+      "type": "p",
+      "text": "Coverage density also climbs steeply. Line-drawn CAD floor plans and dense bid schedules average **10% dense coverage (`1.85x` ISO multiplier)**, while full-color kitchen 3D renderings and shaded site photos push to **20% heavy graphics (`3.40x`)**. Just as important on a job site: **pigment ink or laser toner is mandatory** because yellow highlighters, damp truck dashboards, and morning dew smear dye-based ink immediately."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Monthly Print Profile for a 5-to-15 Staff US General Contractor & Remodeling Office (1,200 Pages/Mo)",
+      "headers": [
+        "Construction Document Stream",
+        "Monthly Pages",
+        "Color Share",
+        "Coverage Tier",
+        "Required US Paper Size"
+      ],
+      "rows": [
+        [
+          "11x17 Check Sets, Elevations & Redlines",
+          "360",
+          "100% Color",
+          "10%–20% Coverage",
+          "11 x 17 Ledger (20–24 lb)"
+        ],
+        [
+          "AIA Draw Requests, Bids & Change Orders",
+          "420",
+          "75% B&W / 25% Color",
+          "10% Dense (1.85x)",
+          "8.5 x 11 Letter (24 lb Duplex)"
+        ],
+        [
+          "Subcontractor Scopes, POs & OSHA Logs",
+          "260",
+          "100% B&W",
+          "5%–10% Coverage",
+          "8.5 x 11 Letter (20 lb Duplex)"
+        ],
+        [
+          "Permit Apps, Contracts & Lien Waivers",
+          "160",
+          "80% B&W / 20% Color",
+          "10% Dense (1.85x)",
+          "8.5 x 14 Legal / 8.5 x 11"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Year TCO Audit at 1,200 Pages/Month (700 B&W + 500 Color)"
+    },
+    {
+      "type": "p",
+      "text": "Using standardized `officeprintcost.com` TCO math—covering upfront chassis price, inbox starter yields, discrete supply replacements, maintenance-box wear (`$0.0009/page` on EcoTank Pro), and our **24 lb duplex paper** benchmark (`$516.67` over 43,200 pages at `0.52` duplex, or `$993.60` simplex; note that physical **11 x 17 Ledger** sheets carry roughly 2x the paper cost of 8.5 x 11 Letter sheets)—the table below benchmarks five contractor setups at **700 B&W + 500 Color pages per month**."
+    },
+    {
+      "type": "table",
+      "caption": "General Contractor 36-Month TCO at 1,200 Pages/Month (700 B&W + 500 Color, 24 lb Benchmark Paper)",
+      "headers": [
+        "Printer & Supply Mode",
+        "Max Format & Coverage",
+        "Hardware",
+        "Supply CPP",
+        "All-In CPP",
+        "Year 1 Total",
+        "3-Year TCO"
+      ],
+      "rows": [
+        [
+          "[Brother MFC-J6955DW](/cost-per-page-and-tco-benchmarks/brother-mfc-j6955dw-cost-per-page-and-3-year-tco/) (OEM LC406XL)",
+          "11x17 Dual / 10% Dup",
+          "$449.00",
+          "3.51¢",
+          "4.71¢",
+          "$1,028.17",
+          "**$2,267.52**"
+        ],
+        [
+          "Brother MFC-J6955DW (Compat LC406XL)",
+          "11x17 Dual / 10% Dup",
+          "$449.00",
+          "1.31¢",
+          "2.51¢",
+          "$771.17",
+          "**$1,440.52**"
+        ],
+        [
+          "[Epson EcoTank Pro ET-5850](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-5850-cost-per-page-and-3-year-tco/) (OEM 542)",
+          "Letter/Legal / 10% Dup",
+          "$849.00",
+          "1.79¢",
+          "2.99¢",
+          "$1,244.14",
+          "**$2,034.43**"
+        ],
+        [
+          "[Epson EcoTank Pro ET-16600](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-16600-cost-per-page-and-3-year-tco/) (OEM 542)",
+          "11x17 Dual / 10% Dup",
+          "$999.00",
+          "1.79¢",
+          "2.99¢",
+          "$1,394.14",
+          "**$2,184.43**"
+        ],
+        [
+          "HP OfficeJet Pro 9730e (OEM 936e)",
+          "11x17 Dual / 10% Dup",
+          "$369.00",
+          "10.78¢",
+          "11.98¢",
+          "$1,801.09",
+          "**$4,615.28**"
+        ],
+        [
+          "[Brother MFC-L3780CDW](/cost-per-page-and-tco-benchmarks/brother-mfc-l3780cdw-cost-per-page-and-3-year-tco/) (OEM TN229XL)",
+          "Letter Only / 10% Dup",
+          "$499.00",
+          "19.17¢",
+          "20.37¢",
+          "$3,087.32",
+          "**$8,368.95**"
+        ],
+        [
+          "Brother MFC-J6955DW (OEM LC406XL)",
+          "11x17 / 20% Heavy Sim",
+          "$449.00",
+          "6.46¢",
+          "8.76¢",
+          "$1,545.11",
+          "**$3,688.34**"
+        ],
+        [
+          "Epson EcoTank Pro ET-16600 (OEM 542)",
+          "11x17 / 20% Heavy Sim",
+          "$999.00",
+          "3.22¢",
+          "5.52¢",
+          "$1,688.09",
+          "**$3,111.27**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Brother MFC-J6955DW vs. Epson EcoTank Pro & Break-Even Volume"
+    },
+    {
+      "type": "p",
+      "text": "For remodeling offices that need native **11 x 17 Ledger printing and scanning**, the contest comes down to the **$449 Brother MFC-J6955DW** (`30/30 ppm`, dual 250-sheet trays for Letter + 11x17 simultaneously) versus the **$999 Epson EcoTank Pro ET-16600** (`25/25 ppm`, 11x17 dual trays, Epson 542 pigment bottles) and the Letter/Legal **$849 Epson EcoTank Pro ET-5850** (`25/25 ppm`, 500-sheet capacity, paired with outsourced 11x17 sets)."
+    },
+    {
+      "type": "p",
+      "text": "At **10% dense coverage** (`700 B&W + 500 Color` monthly), the Brother MFC-J6955DW beats the high-CPP **HP OfficeJet Pro 9730e** (`$369`) in **Month 1 (just 1,101 pages)** and saves **$2,347.76** over 36 months (`$2,267.52` vs. `$4,615.28`), while crushing a Letter-only **Brother MFC-L3780CDW color laser** (`$8,368.95`) by **$6,101.43**. Comparing the Brother MFC-J6955DW OEM against the Epson EcoTank Pro ET-16600 (`$550` higher upfront), break-even sits at **31,952 pages (`26.6` months, Month 31 series crossover)** at 10% coverage—making the Brother cheaper for Year 1–2 cash flow, especially if you use compatible **LC406XL** cartridges (`$1,440.52` 3-year TCO). However, if your team prints **20% heavy-coverage color elevations** (`$3,688.34` vs. `$3,111.27` simplex), the Epson EcoTank Pro ET-16600 breaks even in **16,976 pages (`14.2` months)** and saves **$577.07** by Year 3."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Solo Trade Contractors Under 120 Pages/Month: Skip EcoTank Hardware",
+      "text": "A one-truck remodeler printing 90 B&W estimates and lien waivers monthly (3,240 pages over 3 years) should NOT buy an $849 Epson EcoTank Pro ET-5850. Under 120 pages/month, periodic ink-tank head cleanings burn $2.40/month ($86.40 over 3 years), lifting the ET-5850 to **$961.23** versus just **$297.90 all-in** on a $159 Brother HL-L2460DW mono laser—while outsourcing occasional 11x17 blueprint sets to a local print shop."
+    },
+    {
+      "type": "h2",
+      "text": "Ledger 11x17 Paper Stock, Job-Site Durability & Annual Print Budget"
+    },
+    {
+      "type": "p",
+      "text": "Paper format and weight control both plan legibility in bright sun and annual office supply spend:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hammermill 11 x 17 Ledger Paper (20 lb / 24 lb, 92–98 Bright):** Keeps dual-tray printers like the Brother MFC-J6955DW or Epson ET-16600 loaded with 11x17 tabloid stock in Tray 2 and 8.5 x 11 Letter in Tray 1—ending manual tray swaps before field meetings.",
+        "**24 lb Letter Duplex ($0.0120/page) vs. 20 lb Bulk Copy ($0.0071/page):** Duplexing 8.5 x 11 subcontracts and AIA draw packets on 24 lb 98-bright stock adds only `$5.88 per 1,000 pages` while preventing show-through when field supers clip packets together.",
+        "**Annual Print Budget Benchmark:** A 5-to-15 staff contractor printing 1,200 pages/month budgets **`$480 to $756/year` (`$40–$63/month`)** on a Brother MFC-J6955DW or Epson EcoTank Pro ET-5850/ET-16600, versus **`$1,538/year`** on an HP 9730e or **`$2,790/year`** on an OEM color laser."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Procurement Blueprint for General Contractors"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Decide Between In-House 11x17 vs. Letter/Legal + Plot Shop",
+          "text": "If you print 150+ check sets monthly in 11x17, choose the dual-tray Brother MFC-J6955DW (or Epson ET-16600 for 20% heavy color); if you only print Letter/Legal bids in-house, pick the 25 ppm Epson EcoTank Pro ET-5850."
+        },
+        {
+          "name": "Insist on All-Pigment Ink for Highlighter & Weather Resistance",
+          "text": "Verify Brother LC406XL or Epson 542 pigment supplies so yellow highlighters and damp job-site tables never smudge dimensions or electrical callouts."
+        },
+        {
+          "name": "Lock Dual Trays to Letter (Tray 1) and 11x17 Ledger (Tray 2)",
+          "text": "Dedicated paper trays prevent 8.5x11 subcontracts from printing onto costly 11x17 tabloid sheets."
+        },
+        {
+          "name": "Keep Monthly Volume Above 120 Pages on Any Tank Machine",
+          "text": "For low-volume job trailers or solo subcontractors under 120 pages/month, deploy a $159 Brother HL-L2460DW mono laser instead of an ink tank."
+        },
+        {
+          "name": "Verify Coverage Break-Even Before Spending $999 Upfront",
+          "text": "At 10% line-drawing coverage, the Brother MFC-J6955DW beats the ET-16600 for the first 26.6 months; only step up to the $999 ET-16600 when heavy 20% color renderings push break-even down to 14.2 months."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Input your remodeling office's monthly 11x17 plan counts, Letter AIA packet volume, and 10%-20% coverage mix into our 3-Year TCO Calculator and Break-Even Volume Solver."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does the Epson EcoTank Pro ET-16600 beat the Brother MFC-J6955DW for 11x17 contractor plans?",
+      "a": "Because the ET-16600 costs $550 more upfront ($999 vs. $449), at 10% dense CAD line coverage it takes 31,952 pages (26.6 months at 1,200 pages/month) to break even against OEM LC406XL supplies. On 20% heavy-coverage color elevations, break-even drops to 16,976 pages (14.2 months), saving $577.07 by Month 36."
+    },
+    {
+      "q": "Why should general contractors avoid the HP OfficeJet Pro 9730e or color lasers for blueprints?",
+      "a": "At 700 B&W and 500 color pages monthly (10% coverage), the HP 9730e burns $3,729.61 in OEM 936e cartridges ($4,615.28 3-year TCO)—losing to the Brother MFC-J6955DW in Month 1 (1,101 pages). A Letter-only Brother MFC-L3780CDW color laser hits $8,368.95 over 36 months and cannot print 11x17 sheets."
+    },
+    {
+      "q": "Do Brother LC406XL and Epson 542 inks smear when marked with yellow highlighters on site?",
+      "a": "No. Both Brother LC406XL (MFC-J6955DW) and Epson 542 (EcoTank Pro ET-5850 / ET-16600) use pigment ink formulations engineered to resist highlighter bleed and light job-site moisture, unlike consumer dye-based inks."
+    },
+    {
+      "q": "Can our remodeling office run compatible LC406XL cartridges without voiding Brother's warranty?",
+      "a": "Yes. Under the US Magnuson-Moss Warranty Act, manufacturers cannot void your printer warranty solely for using third-party cartridges. Compatible LC406XL supplies lower the MFC-J6955DW's 3-year 1,200-page/month TCO from $2,267.52 to $1,440.52."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-j6955dw-11x17",
+    "epson-ecotank-pro-et-5850",
+    "hammermill-ledger-11x17-paper"
+  ],
+  "related": [
+    "/small-office-printing-costs-by-industry/",
+    "/small-office-printing-costs-by-industry/notary-mobile-signing-agent-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/customs-import-broker-printing-costs-and-printer-tco/",
+    "/small-office-printing-costs-by-industry/funeral-home-office-printing-costs-and-printer-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "hp-smart-tank-7602-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/hp-smart-tank-7602-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hp smart tank 7602 cost per page 3 year tco",
+  "title": "HP Smart Tank 7602 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "HP Smart Tank 7602 Cost Per Page & 3-Year TCO (Fax/LAN)",
+  "metaDescription": "HP Smart Tank 7602 3-year TCO audit: $399 upfront, 0.59¢ blended OEM CPP, and ET-4850 vs MAXIFY GX4020 break-even math. Calculate your office spend.",
+  "excerpt": "A 36-month TCO audit of the HP Smart Tank 7602 Business Tank ($399 upfront, touchscreen, hardware fax, HP 32XL / 31 bottles) across 100 to 2,500 monthly pages. Reveals how its $50 premium over the 7301 compares against the Epson EcoTank ET-4850 and Canon MAXIFY GX4020.",
+  "quickAnswer": "At $399 upfront, the HP Smart Tank 7602 delivers identical consumable economics to the Smart Tank 7301: 0.41¢ monochrome and 1.01¢ color OEM including $0.0009/page maintenance overhead—or 0.59¢ blended supply-plus-maintenance CPP at a 70/30 mix (1.29¢ all-in with 20 lb duplex paper). Over 36 months at 1,000 pages/month, 3-year TCO totals $555.35 ex-paper ($809.94 all-in) OEM or $493.35 ex-paper ($747.94 all-in) compatible, beating the $449 Epson EcoTank ET-4850 by $28.01 while trailing the $349 Canon MAXIFY GX4020 ($509.36) on 36-month cash outflow.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angled studio shot of a modern business color ink tank all-in-one printer featuring a tilted color touchscreen display, automatic document feeder, and enclosed front Letter paper drawer on a US medical or legal reception counter next to four refill ink bottles and folders, bright office lighting, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Business color ink tank all-in-one printer with color touchscreen and ADF on a reception counter beside ink bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "HP Smart Tank 7602: What the $50 Touchscreen & Fax Premium Buys"
+    },
+    {
+      "type": "p",
+      "text": "Priced at **$399 upfront**, the **HP Smart Tank 7602** sits at the top of HP's standard **HP 32XL / 31** supertank tier. Underneath its **3-inch color touchscreen** and **RJ-11 analog fax modem**, it runs the exact **15 ppm black / 9 ppm color** engine, **auto-duplexer**, **35-sheet ADF**, **250-sheet front tray**, **1,500-page monthly ceiling**, and **user-swappable thermal printheads** found in the $349 Smart Tank 7301."
+    },
+    {
+      "type": "p",
+      "text": "For medical clinics, escrow desks, and law offices still legally bound to phone-line faxing—or multi-staff corridors that scan directly to network folders from a walk-up touchscreen—that $50 upgrade buys essential workflow hardware. However, because both models share identical **6,000 black / 8,000 color inbox bottles**, that **$50 upfront gap adds $50.00 straight to 36-month TCO** with zero ink payback."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Hardware Cost:** $399 upfront (+$50 over 7301 for touchscreen, hardware fax, and business UI).",
+        "**Inbox Starter Yield:** Full 6,000 black / 8,000 color ISO/IEC 24711 pages.",
+        "**Print & Connectivity:** 15/9 ppm, automatic duplexing on US Letter and Legal (8.5x14), Ethernet, dual-band Wi-Fi, 35-sheet ADF.",
+        "**Supply Economics:** HP 32XL pigment black ($18.99 OEM / $9.99 compatible, 6,000 pages) and HP 31 dye CMY set ($47.99 OEM / $21.99 compatible, 8,000 pages)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "HP 32XL / 31 CPP Breakdown & Paper Options"
+    },
+    {
+      "type": "p",
+      "text": "At 5% ISO coverage, **HP 32XL black** costs **0.32¢/page** OEM (**0.17¢** compatible) and **HP 31 CMY** adds **0.60¢/page** (**0.27¢** compatible), setting raw full-color ink at **0.92¢/page OEM** (**0.44¢ compatible**). Adding our standardized **$0.0009/page** maintenance overhead produces **0.41¢ mono / 1.01¢ color OEM** (**0.26¢ / 0.53¢ compatible**), or **0.59¢ blended OEM CPP** (**0.34¢ compatible**) across a 70% B&W / 30% color mix."
+    },
+    {
+      "type": "p",
+      "text": "With auto-duplexing active (`0.52` paper factor), **20 lb bulk Letter copy paper** (**0.707¢/page duplex**) puts all-in cost at **1.29¢/page OEM** (**1.05¢ compatible**). Clinics or client-facing offices stocking **24 lb 98-bright duplex laser paper** ($11.50/ream, or **1.196¢/page duplex**) pay **$430.56** for paper over 36,000 pages versus **$254.59** on 20 lb cases—a **$175.97** spread."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Volume Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) methodology—discrete whole-bottle restocking after inbox ink finishes and a **$2.40/month ($86.40/36 months)** idle purge penalty below 120 pages/month—here is the Smart Tank 7602's complete 3-year ledger:"
+    },
+    {
+      "type": "table",
+      "caption": "HP Smart Tank 7602: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Mode",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "Year 1 Total (Ex-Paper)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        ["100 / mo (70/30)", "OEM HP 32XL/31", "2.99¢", "3.69¢", "0 BK / 0 CMY ($0.00)", "$428.88", "$488.64", "$514.10"],
+        ["250 / mo (175/75)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "1 BK / 0 CMY ($18.99)", "$401.70", "$426.09", "$489.74"],
+        ["250 / mo (175/75)", "Compatible", "0.34¢", "1.05¢", "1 BK / 0 CMY ($9.99)", "$401.70", "$417.09", "$480.74"],
+        ["1,000 / mo (700/300)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "4 BK / 1 CMY ($123.95)", "$428.79", "$555.35", "$809.94"],
+        ["1,000 / mo (700/300)", "Compatible", "0.34¢", "1.05¢", "4 BK / 1 CMY ($61.95)", "$419.79", "$493.35", "$747.94"],
+        ["2,500 / mo* (1,750/750)", "OEM HP 32XL/31", "0.59¢", "1.29¢", "10 BK / 3 CMY ($333.87)", "$530.96", "$813.87", "$1,450.35"],
+        ["2,500 / mo* (1,750/750)", "Compatible", "0.34¢", "1.05¢", "10 BK / 3 CMY ($165.87)", "$477.96", "$645.87", "$1,282.35"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Running **2,500 pages/month** exceeds the 7602's 1,500-page ceiling and stresses a 9 ppm color engine. At **1,000 pages/month**, total 3-year spend ex-paper is **$555.35 OEM** (**$809.94 all-in**)—just **$22.50/month** including paper—and switching to compatible bottles saves only $62.00 over 36 months."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Stress Test: 5% Memos vs. 10% Intake Forms vs. 20% Graphics"
+    },
+    {
+      "type": "p",
+      "text": "Dense medical records, tax forms, and marketing handouts scale bottle usage proportionally with ISO coverage multipliers (`1.85x` at 10% and `3.40x` at 20%)."
+    },
+    {
+      "type": "table",
+      "caption": "HP Smart Tank 7602 Coverage Sensitivity at 1,000 Pages/Month (700 B&W / 300 Color, OEM)",
+      "headers": [
+        "Coverage Scenario",
+        "Multiplier",
+        "OEM Mono+Maint CPP",
+        "OEM Color+Maint CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        ["5% ISO Standard", "1.00x", "0.41¢", "1.01¢", "0.59¢", "4 BK / 1 CMY ($123.95)", "$555.35 / $809.94"],
+        ["10% Dense Text", "1.85x", "0.68¢", "1.79¢", "1.01¢", "7 BK / 2 CMY ($228.91)", "$660.31 / $914.90"],
+        ["20% Heavy Graphics", "3.40x", "1.17¢", "3.21¢", "1.78¢", "14 BK / 4 CMY ($457.82)", "$889.22 / $1,143.81"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "CFO Check: Smart Tank 7602 ($399) vs. ET-4850 ($449) & MAXIFY GX4020 ($349)",
+      "text": "Against its direct touchscreen-and-fax competitor, the $449 Epson EcoTank ET-4850 (0.57¢ OEM), the Smart Tank 7602 wins by $28.01 ex-paper over 3 years ($555.35 vs. $583.36) because Epson's 0.02¢ CPP edge never catches up to HP's $50 lower sticker price. However, Canon's $349 MAXIFY GX4020 also includes touchscreen + fax + ADF AND ships with 14,000 color inbox pages (0.82¢ OEM CPP): the 7602's 0.23¢ CPP advantage requires 21,783 linear pages to recover $50—and under discrete bottle purchases at 36,000 pages, the GX4020 finishes $45.99 ahead ($509.36 vs. $555.35) with all-pigment color."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Solver: Smart Tank 7602 vs. Color & Mono Laser Fleets"
+    },
+    {
+      "type": "p",
+      "text": "How does the $399 Smart Tank 7602 hold up against lasers and Epson's Pro tier?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother MFC-L3720CDW Color Laser ($399 upfront, 8.83¢ OEM CPP):** Identical $399 hardware price, yet the 7602 slashes 3-year ex-paper spend at 1,000/mo by **$2,816.50 OEM** ($555.35 vs. $3,371.85)—or **$880.50** even against compatible TN229XL toner.",
+        "**vs. [Epson EcoTank Pro ET-5150](/cost-per-page-and-tco-benchmarks/epson-ecotank-pro-et-5150-cost-per-page-and-3-year-tco/) ($549 upfront, 0.86¢ OEM CPP):** Costs $150 less upfront and $266.00 less over 36,000 pages ($555.35 vs. $821.35); step up to the ET-5150 only above 1,500 pages/month or when waterproof pigment CMY is mandatory.",
+        "**vs. Workgroup Mono Lasers ([Brother HL-L5210DW](/cost-per-page-and-tco-benchmarks/brother-hl-l5210dw-cost-per-page-and-3-year-tco/) & [HL-L6300DW](/cost-per-page-and-tco-benchmarks/brother-hl-l6300dw-cost-per-page-and-3-year-tco/)):** Dedicated 50–52 ppm mono lasers run **$1,264.93** (HL-L5210DW) and **$1,028.96** (HL-L6300DW) over 36,000 OEM pages—far costlier per page than the 7602, though far faster for 3,000+/mo text-only print queues; meanwhile legacy desktop lasers like the [Brother HL-L2350DW](/cost-per-page-and-tco-benchmarks/brother-hl-l2350dw-cost-per-page-and-3-year-tco/) ($1,528.85 OEM) cost nearly 3x more per year on OEM toner."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty & Printhead Serviceability",
+      "text": "The Magnuson-Moss Warranty Act prevents HP from voiding your warranty simply for pouring third-party HP 32XL/31 bottles, provided the ink doesn't damage the printer. Even better, because the 7602 uses user-swappable thermal printheads rather than soldered piezo heads, any out-of-warranty nozzle failure is a modest part swap rather than an entire chassis replacement."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Decision Steps for Fax-Dependent Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit fax & touchscreen necessity before paying $399",
+          "text": "If e-fax software handles inbound/outbound faxes, drop down to the $349 Smart Tank 7301 and pocket $50 with zero change in speed or CPP."
+        },
+        {
+          "name": "Compare pigment vs. dye color durability",
+          "text": "If staff highlight color intake sheets or ship prints outdoors, Canon's $349 MAXIFY GX4020 ($509.36 3-yr ex-paper) provides all-pigment CMY alongside fax and touchscreen at $50 less upfront."
+        },
+        {
+          "name": "Keep monthly volume >= 120 pages and enforce 20 lb duplex",
+          "text": "Printing at least 120 pages/month avoids $2.40/month purge waste, while 20 lb duplex defaults hold paper costs to $254.59 per 36,000 pages."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Weighing the HP Smart Tank 7602 against the ET-4850, MAXIFY GX4020, or a Brother laser? Run your exact monthly pages in the 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the HP Smart Tank 7602 cheaper per page than the Smart Tank 7301?",
+      "a": "No. Both models pour identical HP 32XL ($18.99 / 6,000 pages) and HP 31 ($47.99 / 8,000 pages) bottles, producing the exact same 0.59¢/page blended OEM supply-plus-maintenance CPP (70/30 mix). The 7602's $50 higher sticker price ($399 vs. $349) adds $50 straight to 3-year TCO in exchange for a color touchscreen and hardware fax."
+    },
+    {
+      "q": "How does the HP Smart Tank 7602 compare to the $449 Epson EcoTank ET-4850?",
+      "a": "At 1,000 pages/month over 36 months, the Smart Tank 7602 costs $555.35 ex-paper ($809.94 all-in) OEM versus $583.36 ($837.95 all-in) for the ET-4850—a $28.01 win for HP, plus swappable thermal printheads. The ET-4850 only leads on inbox black capacity (7,500 vs. 6,000) and a user-replaceable T04D1 waste ink box."
+    },
+    {
+      "q": "Why does the $349 Canon MAXIFY GX4020 beat the Smart Tank 7602 over 3 years despite higher CPP?",
+      "a": "Even though Canon GI-26 pigment ink runs 0.82¢ blended OEM CPP versus HP's 0.59¢, the GX4020 starts $50 cheaper ($349 vs. $399) and includes 14,000 color inbox pages—meaning at 1,000 pages/month (10,800 color pages over 3 years), Canon buys zero color refills and finishes $45.99 cheaper ($509.36 vs. $555.35 ex-paper)."
+    },
+    {
+      "q": "What happens if our office prints fewer than 120 pages/month on the Smart Tank 7602?",
+      "a": "Infrequent printing triggers automated nozzle maintenance purges modeled at $2.40/month ($86.40 over 3 years), lifting effective 100-page/month supply CPP from 0.59¢ to 2.99¢. Offices printing under 100 pages/month with rare color needs avoid purge losses by choosing a compact monochrome laser."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l2350dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l5210dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l6300dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

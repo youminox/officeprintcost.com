@@ -1,0 +1,196 @@
+{
+  "slug": "brother-dcp-t720dw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-dcp-t720dw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother dcp-t720dw cost per page 3 year tco",
+  "title": "Brother DCP-T720DW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother DCP-T720DW Cost Per Page & 3-Year TCO (BTD60BK)",
+  "metaDescription": "Brother DCP-T720DW 3-year TCO audit: $319 upfront, 0.56¢ blended OEM CPP, 16 ppm color speed, and $483.35 ex-paper cost at 1,000/mo. Run the solver.",
+  "excerpt": "A 36-month CFO audit of the Brother InkBenefit Tank DCP-T720DW ($319 upfront, BTD60BK / BT5001 bottles, 17/16 ppm speed) across 100 to 2,500 pages/month. Compares its internal maintenance pad and rapid 16 ppm color output against the Epson EcoTank ET-3850, HP Smart Tank 7301, and Brother lasers.",
+  "quickAnswer": "At $319 upfront with 7,500 black and 5,000 color inbox pages, the Brother InkBenefit Tank DCP-T720DW runs 0.33¢ monochrome and 1.11¢ color OEM including $0.0009/page modeled maintenance overhead—equal to 0.56¢ blended supply-plus-maintenance CPP at a 70/30 mix (1.27¢ all-in with 20 lb duplex paper). Over 36 months, total ex-paper cost reaches $327.10 ($390.75 all-in) at 250 pages/month with zero refills required, and $483.35 ex-paper ($737.94 all-in) at 1,000 pages/month—beating both the $379 Epson EcoTank ET-3850 ($513.36) and $349 HP Smart Tank 7301 ($505.35) while printing color twice as fast at 16 ppm.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter photograph of a compact matte dark-grey refillable ink tank all-in-one printer with a 20-sheet automatic document feeder and clear front-facing ink tank window on a modern US small-office credenza beside four ink bottles and color US Letter charts, crisp natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact dark-grey refillable ink tank printer with front ink windows and ADF on a small-office credenza beside ink bottles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother DCP-T720DW Overview: Bottle-Fed Speed vs. Maintenance Pad Risk"
+    },
+    {
+      "type": "p",
+      "text": "Unlike Brother's cartridge-fed LC406XL INKvestment printers, the **$319 Brother InkBenefit Tank DCP-T720DW** is a true bottle-fed refillable supertank pouring **BTD60BK black** and **BT5001 CMY** bottles. Its standout engineering advantage over comparably priced $349–$379 EcoTank and Smart Tank peers is **17 ppm monochrome / 16 ppm color** speed—nearly **double the color throughput** of the 8 ppm Epson ET-3850 and 9 ppm HP Smart Tank 7301, paired with automatic two-sided printing, a **20-sheet ADF**, and a **150-sheet front cassette** rated up to **1,500 pages/month**."
+    },
+    {
+      "type": "p",
+      "text": "The main hardware trade-off sits inside the chassis: instead of Epson's user-swappable T04D1 box or HP's snap-in thermal printheads, the DCP-T720DW uses a **non-user-replaceable internal maintenance pad** alongside a fixed piezo printhead. For offices staying under 1,500 pages/month over a 36-month lifecycle (54,000 pages max), that internal absorber rarely saturates prematurely—unless frequent idle cleanings flood it."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Upfront Price:** $319 with **7,500 black / 5,000 color** ISO/IEC 24711 inbox bottles.",
+        "**Print Speed & Paper:** 17 ppm mono / 16 ppm color, auto-duplex print (Letter 8.5x11 & Legal 8.5x14), 150-sheet enclosed tray + single-sheet manual slot, 20-sheet ADF.",
+        "**Duty Ceiling:** 1,500 pages/month recommended monthly maximum (Wi-Fi + USB; no analog fax).",
+        "**Consumables:** **BTD60BK** black ($17.99 OEM / $9.99 compatible, 7,500 pages) and **BT5001** CMY set ($38.99 OEM / $18.99 compatible, 5,000 pages)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BTD60BK & BT5001 Cost Per Page Math (OEM vs. Compatible)"
+    },
+    {
+      "type": "p",
+      "text": "Genuine **BTD60BK black** ($17.99 / 7,500 pages) yields **0.24¢/page** raw ink (**0.13¢** compatible at $9.99), making monochrome ink cheaper than both Epson 502 (0.25¢) and HP 32XL (0.32¢). Adding **BT5001 CMY** ($38.99 / 5,000 pages = **0.78¢/page** color) sets raw full-color ink at **1.02¢/page OEM** (**0.51¢ compatible** at $18.99). Factoring **$0.0009/page** modeled maintenance overhead results in **0.33¢ mono / 1.11¢ color OEM** (**0.22¢ / 0.60¢ compatible**)."
+    },
+    {
+      "type": "p",
+      "text": "Across a standard **70% B&W / 30% color** small-office split, blended supply-plus-maintenance CPP equals **0.56¢/page OEM** (**0.34¢ compatible**). Enabling auto-duplex (`0.52` factor) on **20 lb bulk Letter copy paper** (**0.707¢/page duplex**) brings all-in cost to **1.27¢/page OEM** (**1.04¢ compatible**). Switching to **24 lb 98-bright duplex stock** (**1.196¢/page duplex**) raises 36,000-page paper spend from $254.59 to $430.56 (+$175.97)."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Four Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Using our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) rules—discrete whole-bottle restocking after inbox bottles deplete plus **$2.40/month ($86.40/36 months)** idle cleaning overhead below 120 pages/month—here is the DCP-T720DW's 3-year ledger:"
+    },
+    {
+      "type": "table",
+      "caption": "Brother DCP-T720DW: 36-Month TCO & Supply Replacements (70% B&W / 30% Color, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Mode",
+        "Blended Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refills (BK / CMY)",
+        "Year 1 Total (Ex-Paper)",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        ["100 / mo (70/30)", "OEM BTD60/BT5001", "2.96¢", "3.67¢", "0 BK / 0 CMY ($0.00)", "$348.88", "$408.64", "$434.10"],
+        ["250 / mo (175/75)", "OEM BTD60/BT5001", "0.56¢", "1.27¢", "0 BK / 0 CMY ($0.00)", "$321.70", "$327.10", "$390.75"],
+        ["250 / mo (175/75)", "Compatible", "0.34¢", "1.04¢", "0 BK / 0 CMY ($0.00)", "$321.70", "$327.10", "$390.75"],
+        ["1,000 / mo (700/300)", "OEM BTD60/BT5001", "0.56¢", "1.27¢", "3 BK / 2 CMY ($131.95)", "$347.79", "$483.35", "$737.94"],
+        ["1,000 / mo (700/300)", "Compatible", "0.34¢", "1.04¢", "3 BK / 2 CMY ($67.95)", "$339.79", "$419.35", "$673.94"],
+        ["2,500 / mo* (1,750/750)", "OEM BTD60/BT5001", "0.56¢", "1.27¢", "8 BK / 5 CMY ($338.87)", "$420.97", "$738.87", "$1,375.35"],
+        ["2,500 / mo* (1,750/750)", "Compatible", "0.34¢", "1.04¢", "8 BK / 5 CMY ($174.87)", "$384.97", "$574.87", "$1,211.35"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Because 2,500 pages/month exceeds the DCP-T720DW's 1,500-page recommended ceiling, heavier offices should look at the **Epson EcoTank Pro ET-5850** ($849) or **Brother MFC-J6955DW** ($449). Notice the 250-page/month sweet spot: 6,300 black and 2,700 color pages over three years fit completely inside the **7,500 / 5,000 inbox supply**, leaving 3-year refill spend at **$0.00**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Sub-$350 Supertank Leader: Beats ET-3850 ($513.36) & Smart Tank 7301 ($505.35)",
+      "text": "At 1,000 pages/month OEM, the $319 Brother DCP-T720DW finishes at $483.35 ex-paper—$30.01 ahead of the $379 Epson EcoTank ET-3850 ($513.36), $22.00 ahead of the $349 HP Smart Tank 7301 ($505.35), and $26.01 ahead of the $349 Canon MAXIFY GX4020 ($509.36), while delivering 16 ppm color output."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Sensitivity: 5% Memos vs. 10% Legal Briefs vs. 20% Graphics"
+    },
+    {
+      "type": "p",
+      "text": "Dense **10% contracts (1.85x)** shrink the 5,000-page inbox color yield to **2,703 pages**, while **20% heavy color flyers (3.40x)** compress it to **1,471 pages**. Even at 20% coverage at 1,000 pages/month, OEM refills total only $470.82 across 36 months."
+    },
+    {
+      "type": "table",
+      "caption": "Brother DCP-T720DW Coverage Sensitivity at 1,000 Pages/Month (700 B&W / 300 Color, OEM)",
+      "headers": [
+        "Coverage Scenario",
+        "Multiplier",
+        "OEM Mono+Maint CPP",
+        "OEM Color+Maint CPP",
+        "Blended Supply+Maint CPP",
+        "36-Mo Refills (BK / CMY)",
+        "3-Yr TCO (Ex-Paper / All-In)"
+      ],
+      "rows": [
+        ["5% ISO Standard", "1.00x", "0.33¢", "1.11¢", "0.56¢", "3 BK / 2 CMY ($131.95)", "$483.35 / $737.94"],
+        ["10% Dense Text", "1.85x", "0.53¢", "1.98¢", "0.97¢", "6 BK / 3 CMY ($224.91)", "$576.31 / $830.90"],
+        ["20% Heavy Graphics", "3.40x", "0.91¢", "3.56¢", "1.70¢", "11 BK / 7 CMY ($470.82)", "$822.22 / $1,076.81"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Analysis vs. Brother Lasers & Competing Supertanks"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother MFC-L3720CDW Color Laser ($399 upfront, 8.83¢ OEM CPP):** The DCP-T720DW saves $80 upfront and **$2,888.50** over three years OEM at 1,000/mo ($483.35 vs. $3,371.85 ex-paper)—or **$954.50** even when the laser uses compatible TN229XL toner.",
+        "**vs. [Epson EcoTank ET-3850](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-3850-cost-per-page-and-3-year-tco/) ($379) & Smart Tank 7301 ($349):** Because the DCP-T720DW starts $30–$60 cheaper AND runs a lower 0.56¢ blended OEM CPP, neither rival ever crosses over within 36 months. Trade-offs are purely physical: the DCP-T720DW lacks Ethernet, holds 150 sheets (vs. 250), and uses an internal waste pad.",
+        "**vs. Monochrome Office Lasers ([Brother HL-L5210DW](/cost-per-page-and-tco-benchmarks/brother-hl-l5210dw-cost-per-page-and-3-year-tco/), [MFC-L5915DW](/cost-per-page-and-tco-benchmarks/brother-mfc-l5915dw-cost-per-page-and-3-year-tco/), [HP LaserJet M234dw](/cost-per-page-and-tco-benchmarks/hp-laserjet-m234dw-cost-per-page-and-3-year-tco/)):** Even on 100% black-and-white jobs at 1,000/mo OEM, these lasers cost **$1,264.93**, **$1,194.96**, and **$1,463.85** ex-paper—roughly 2.5x–3x the DCP-T720DW's 3-year cash burn, justified only for 40–50 ppm multi-user queues or strict laser-text crispness."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Internal Maintenance Pad & Magnuson-Moss Guidance",
+      "text": "Because the DCP-T720DW routes cleaning purges into an internal absorber pad rather than a snap-in maintenance cartridge, avoid letting monthly volume fall below 120 pages/month (which triggers $2.40/month purge waste and accelerates pad saturation). Under the Magnuson-Moss Warranty Act, third-party BTD60BK/BT5001 bottles cannot void warranty coverage automatically, though OEM bottles cost just $131.95 total over 36,000 pages."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Steps Before Selecting the DCP-T720DW"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check tray capacity and Ethernet requirements",
+          "text": "With a 150-sheet tray and Wi-Fi/USB connectivity (no Ethernet), the DCP-T720DW fits 1–5 person pods best; larger wired workgroups should step up to the Ethernet-equipped Smart Tank 7301 or Epson ET-3850."
+        },
+        {
+          "name": "Keep weekly print activity steady",
+          "text": "Printing at least a few pages weekly keeps piezo nozzles clear without automated purge cycles eating into the internal maintenance pad."
+        },
+        {
+          "name": "Run 20 lb duplex defaults for internal batches",
+          "text": "Auto-duplexing on 20 lb bulk cases holds paper cost to $254.59 over 36,000 pages, leaving 24 lb laser paper strictly for client packets."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Evaluating the Brother DCP-T720DW against an Epson EcoTank or Brother laser? Test your exact monthly B&W and color split in the 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is the Brother DCP-T720DW different from Brother's MFC-J4335DW INKvestment printers?",
+      "a": "The DCP-T720DW is a bottle-fed supertank (BTD60BK / BT5001) delivering 0.56¢ blended OEM CPP and 7,500/5,000 inbox pages. The MFC-J4335DW–J6955DW series uses front-loading LC406XL cartridges (1.60¢ blended OEM CPP, 2,500–3,000/1,500 inbox pages) with zero bottle pouring."
+    },
+    {
+      "q": "Do I need to buy replacement ink over 3 years at 250 pages/month on the DCP-T720DW?",
+      "a": "No. At 250 pages/month (6,300 black and 2,700 color pages over 36 months at 5% ISO), the DCP-T720DW's 7,500 black / 5,000 color inbox bottles cover all three years with $0.00 in refill purchases—holding 3-year ex-paper cost to $327.10."
+    },
+    {
+      "q": "What is the drawback of the DCP-T720DW's internal maintenance pad?",
+      "a": "Unlike the Epson ET-3850's $12.99 user-replaceable T04D1 box, Brother's absorber pad is internal and requires service if saturated. Keeping volume above 120 pages/month prevents excessive automated head-cleaning purges from filling the pad early."
+    },
+    {
+      "q": "How fast does the DCP-T720DW print color compared to EcoTank and Smart Tank models?",
+      "a": "Rated at 17 ppm monochrome and 16 ppm color, the DCP-T720DW prints color roughly twice as fast as the 8 ppm Epson ET-3850/ET-4850 and 9 ppm HP Smart Tank 7301/7602, making multi-page color charts noticeably quicker."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l5210dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-l5915dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-laserjet-m234dw-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

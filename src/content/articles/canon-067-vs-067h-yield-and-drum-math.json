@@ -1,0 +1,233 @@
+{
+  "slug": "canon-067-vs-067h-yield-and-drum-math",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/canon-067-vs-067h-yield-and-drum-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "canon 067 vs 067h cost per page",
+  "title": "Canon 067 vs. 067H High-Yield: Real Office CPP & Integrated Drum Math",
+  "seoTitle": "Canon 067 vs 067H Cost Per Page, Drum Math & 3-Year MF656 TCO",
+  "metaDescription": "Canon 067 (11.31¢ blended) vs 067H (8.65¢ blended) with built-in drums saves $639.86 over 3 years on MF656Cdw at 1,000 pages/mo. Model your mix online.",
+  "excerpt": "Canon 067 and 067H cartridges integrate imaging drums inside every toner shell, changing how yield upgrades affect 3-year office TCO. Compare real CPP, Month-36 stranded-toner step effects, and MAXIFY GI-26 pigment break-even.",
+  "quickAnswer": "With built-in imaging drums inside every cartridge ($0 separate drum fees), genuine Canon 067 toner costs 5.55¢ B&W and 24.75¢ color (11.31¢ blended at 70/30), while high-yield Canon 067H drops OEM cost to 3.67¢ B&W and 20.27¢ color (8.65¢ blended)—a 23.5% CPP reduction. At 1,000 pages/month on an imageCLASS MF656Cdw, 067H saves $639.86 OEM over 36 months ($3,553.46 vs. $4,193.32) or drops to $1,554.46 with chipped compatibles.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Bright small-office desk view showing a compact color laser all-in-one printer next to an open toner drawer, four cyan magenta yellow black integrated-drum laser cartridges, and a 5-ream case of crisp white US Letter 24 lb paper, soft daylight, photorealistic, zero text, no words, no brand logos, no watermarks.",
+    "alt": "Compact color laser multifunction printer beside four CMYK integrated-drum cartridges and US Letter laser paper"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Canon 067 vs. 067H: Yield Numbers & Built-In Drum Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Canon's 22 ppm compact color laser lineup—the **$279 imageCLASS LBP632Cdw**, **MF653Cdw**, and **$429 imageCLASS MF656Cdw**—runs on either standard **Canon 067** (1,350 black / 1,250 color ISO/IEC 19798 pages) or high-yield **Canon 067H** (3,130 black / 2,350 color pages). Unlike Brother color lasers that charge a separate **$189.99 DR229CL drum kit** every 30,000 pages, Canon embeds the photosensitive drum roller directly inside every 067 and 067H cartridge."
+    },
+    {
+      "type": "p",
+      "text": "That integrated-drum design explains why standard **Canon 067** is so punishing per page: you discard four fresh drum mechanisms every 1,250 to 1,350 pages. At modeled US OEM pricing, **Canon 067 Black** ($74.99 / 1,350) runs **5.55¢/page**, and a 3-color **067 CMY set** ($239.99 / 1,250) adds **19.20¢/page** for **24.75¢/page** full CMYK. Upgrading to **Canon 067H Black** ($114.99 / 3,130 = **3.67¢/page**) and **067H CMY** ($389.99 / 2,350 = **16.60¢ CMY**) lowers full color output to **20.27¢/page**, dropping a 70/30 blended budget from **11.31¢ to 8.65¢ per page**."
+    },
+    {
+      "type": "table",
+      "caption": "Canon 067 vs. 067H Effective Yield Under 5% / 10% / 20% Coverage & True CPP (Integrated Drums Included)",
+      "headers": [
+        "Supply Tier & SKU",
+        "ISO 19798 Yield (BK / CMY)",
+        "Modeled Cost (BK / CMY)",
+        "10% Dense Yield (1.85x)",
+        "20% Heavy Yield (3.40x)",
+        "B&W / Color CPP",
+        "70/30 Blended CPP"
+      ],
+      "rows": [
+        [
+          "**Genuine Canon 067 (Standard)**",
+          "1,350 / 1,250",
+          "$74.99 / $239.99",
+          "730 / 676",
+          "397 / 368",
+          "5.55¢ / 24.75¢",
+          "**11.31¢/pg**"
+        ],
+        [
+          "**Genuine Canon 067H (High-Yield)**",
+          "3,130 / 2,350",
+          "$114.99 / $389.99",
+          "1,692 / 1,270",
+          "921 / 691",
+          "3.67¢ / 20.27¢",
+          "**8.65¢/pg**"
+        ],
+        [
+          "**Compatible 067H + Chip (4-Pack)**",
+          "3,130 / 2,350",
+          "$36.99 / $114.99",
+          "1,692 / 1,270",
+          "921 / 691",
+          "1.18¢ / 6.07¢",
+          "**2.65¢/pg**"
+        ],
+        [
+          "**Canon GI-26 Pigment (MAXIFY GX6021)**",
+          "6,000 / 14,000",
+          "$31.99 / $89.99",
+          "3,243 / 7,568",
+          "1,765 / 4,118",
+          "0.58¢ / 1.22¢*",
+          "**0.77¢/pg***"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Canon GI-26 includes `$0.0005/page` for the MC-G01 maintenance cartridge (30,000 pages at $14.99). On the MF656Cdw itself, notice how integrated drums make Canon 067H OEM (**8.65¢ blended**) edge out the Brother MFC-L3780CDW (**8.83¢ blended** including DR229CL drum) by **$67.99 over 36 months** at 1,000 pages/month."
+    },
+    {
+      "type": "h2",
+      "text": "Starter Cartridges & The Surprising Month-36 Step-Cost Trap"
+    },
+    {
+      "type": "p",
+      "text": "The **$429 Canon imageCLASS MF656Cdw** ships with a **1,350-page black** inbox cartridge (full 067 yield) but only **680-page cyan, magenta, and yellow** starters (`LBP632Cdw` ships with 1,200 BK / 680 CMY). At 10% dense coverage (`1.85x`), those 680-page starter color toners drop to **368 real pages**, triggering a full CMY replacement early in Quarter 1."
+    },
+    {
+      "type": "p",
+      "text": "On a pure cash-crossover basis, **067H Black** ($114.99 vs. two 067s at $149.98) wins immediately at **black page 1,351**, and **067H CMY** ($389.99 vs. two 067 CMY sets at $479.98) wins at **color page 1,251**. However, procurement CFOs modeling strict 36-month cutoffs should watch for the **step-inventory edge case** at exactly 500 pages/month (150 color/month = 5,400 color pages over 3 years):"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 500 Pages/Month Shows Only a $4.94 Cash Gap at Month 36",
+      "text": "After subtracting the 680-page starter, 5,400 color pages require 4,720 replacement pages—just **20 pages past two 2,350-page 067H CMY sets** (4,700 pages). That triggers a third $389.99 067H purchase in Month 36, leaving 2,330 unused color pages stranded at cutoff (`$2,186.23` vs. `$2,191.17` on 067). Beyond Month 36—or at any higher print volume—067H wins decisively."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month MF656Cdw TCO: Canon 067 vs. 067H OEM vs. Compatible"
+    },
+    {
+      "type": "p",
+      "text": "Below is the modeled 3-year TCO on the **$429 Canon imageCLASS MF656Cdw** (1,350 BK / 680 CMY inbox, 70% B&W / 30% color mix, 5% ISO coverage, 20 lb duplex Letter stock at **$0.0071/impression**)."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month Canon MF656Cdw ($429) TCO by Monthly Volume (70/30 Mix, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Mix (36-Mo Total)",
+        "Canon 067 OEM 3-Yr TCO",
+        "Canon 067H OEM 3-Yr TCO",
+        "Canon 067H Compat 3-Yr TCO",
+        "3-Yr Savings: 067H OEM vs 067",
+        "3-Yr Savings: Compat 067H vs 067"
+      ],
+      "rows": [
+        [
+          "**500/mo** (350 BK / 150 Col)",
+          "$2,191.17 (9 BK / 4 CMY)",
+          "$2,186.23 (4 BK / 3 CMY)",
+          "**$1,049.23**",
+          "**$4.94** (step effect)",
+          "**$1,141.94**"
+        ],
+        [
+          "**1,000/mo** (700 BK / 300 Col)",
+          "$4,193.32 (18 BK / 9 CMY)",
+          "$3,553.46 (8 BK / 5 CMY)",
+          "**$1,554.46**",
+          "**$639.86**",
+          "**$2,638.86**"
+        ],
+        [
+          "**1,500/mo** (1,050 BK / 450 Col)",
+          "$5,955.49 (27 BK / 13 CMY)",
+          "$4,920.70 (12 BK / 7 CMY)",
+          "**$2,059.70**",
+          "**$1,034.79**",
+          "**$3,895.79**"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month**, standardizing on **Canon 067H OEM** saves **$639.86** over 36 months (`$3,553.46` vs. `$4,193.32`) and drops replacement swaps from 27 down to 13. Moving to **chipped compatible 067H 4-packs** ($36.99 BK / $114.99 CMY modeled) collapses 3-year TCO to **$1,554.46**—a **$1,999.00 reduction** below 067H OEM and **$2,638.86 below 067 OEM**."
+    },
+    {
+      "type": "h2",
+      "text": "Canon 067H Laser vs. Canon GI-26 Pigment MegaTank Economics"
+    },
+    {
+      "type": "p",
+      "text": "Procurement buyers comparing Canon's own catalog should weigh the **$429 MF656Cdw (067H)** directly against the **$449 Canon MAXIFY GX6021** using **Canon GI-26 pigment ink bottles** (6,000 black / 14,000 color pages included in the box). Even against high-yield 067H OEM toner (`8.65¢ blended`), GI-26 pigment ink (`0.77¢ blended`) is over **11 times cheaper per page**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**254-Page Break-Even:** With only a $20 hardware premium ($449 vs. $429), the MAXIFY GX6021 overtakes an MF656Cdw on OEM 067H in just **254 pages**—before Month 1 ends.",
+        "**When Laser Still Wins:** Keep the MF656Cdw when your office prints infrequently (<120 pages/month, avoiding ink-tank purge waste of $2.40/month), demands instant-dry toner gloss on flyers, or runs **chipped compatible 067H sets (2.65¢ blended)** at 22 ppm duplex speed.",
+        "**24 lb Duplex Paper Discipline:** Pairing 067H or GI-26 color charts with **24 lb 98-bright duplex laser paper** ($0.0120/page duplexed) eliminates color bleed-through on double-sided legal and financial packets.",
+        "**Do Not Cross-Buy 067H for MF753Cdw:** Canon 067/067H fits 22 ppm MF653Cdw/MF656Cdw/LBP632Cdw printers only; 35 ppm MF753Cdw fleets require larger **Canon 069/069H** cartridges."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Cost-Control Routine for Canon 067-Series Offices"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Replace 680-page starter colors with 067H immediately",
+          "text": "Never reorder standard 067 cartridges once your 680-page inbox CMY toners deplete; lock SKU templates to 067H (3,130 BK / 2,350 CMY)."
+        },
+        {
+          "name": "Select pre-chipped 067H sets if using compatibles",
+          "text": "Older chip-less compatible shells forced manual OEM chip swapping; modern pre-chipped 067H 4-packs install plug-and-play under Magnuson-Moss protections."
+        },
+        {
+          "name": "Enforce monochrome queue defaults on workstations",
+          "text": "Prevent subtle off-black grays and PDF watermarks from cycling all three CMY drums and burning 20.27¢/page OEM color supplies."
+        },
+        {
+          "name": "Evaluate stepping up to MF753Cdw (069H) or GX6021 above 1,000/mo",
+          "text": "Model whether Canon 069H (5.98¢ OEM blended) or MAXIFY GX6021 (0.77¢ OEM blended) lowers your 3-year spend in our [Cost Per Page Calculator](/printer-cost-per-page-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Canon 067H OEM, chipped compatible 067H, and MAXIFY GX6021 GI-26 pigment bottles using your exact monthly page volume and 5%–20% coverage tier in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Canon 067 and 067H cartridges include the imaging drum inside?",
+      "a": "Yes. Canon integrates the photosensitive drum unit directly inside every 067 and 067H toner cartridge. That eliminates separate $189.99 drum replacements over 36 months, but it also makes standard 067 cartridges costly per page because you discard four drums every 1,250 to 1,350 pages."
+    },
+    {
+      "q": "Why do compatible Canon 067H listings often mention 'With Chip'?",
+      "a": "Canon 067 and 067H cartridges use an onboard microchip to communicate page yield and toner remaining levels. Earlier third-party cartridges required transplanting the OEM chip manually; 'With Chip' compatible 067H 4-packs include factory-installed chips for instant plug-and-print operation."
+    },
+    {
+      "q": "How does Canon MF656Cdw (067H) compare to Canon MF753Cdw (069H) on cost per page?",
+      "a": "Although the MF753Cdw costs $140 more upfront ($569 vs. $429), Canon 069H toner cuts OEM blended CPP from 8.65¢ to 5.98¢ (70/30 mix) and boosts speed from 22 ppm to 35 ppm—breaking even in 5,238 pages and saving $689.93 over three years at 1,000 pages/month."
+    },
+    {
+      "q": "Can Canon 067H toner dry out if our office prints fewer than 150 pages per month?",
+      "a": "No. Laser toner is a dry polymer powder that does not evaporate or clog printheads during idle weeks, unlike inkjet nozzles. Just avoid buying extra spare 067H sets years ahead so you do not strand unused cartridges when upgrading hardware."
+    }
+  ],
+  "amazonProductIds": [
+    "canon-gi26-oem-pigment",
+    "canon-067h-4pack-compat",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/ocr-scan-to-pdf-vs-photocopy-cost/",
+    "/page-yield-iso-standards-and-coverage-math/print-resolution-600dpi-vs-1200dpi-speed-cost/",
+    "/page-yield-iso-standards-and-coverage-math/measuring-exact-annual-office-page-count/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

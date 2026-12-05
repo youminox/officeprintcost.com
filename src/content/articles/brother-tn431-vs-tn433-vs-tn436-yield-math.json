@@ -1,0 +1,230 @@
+{
+  "slug": "brother-tn431-vs-tn433-vs-tn436-yield-math",
+  "pillar": "page-yield-iso-standards-and-coverage-math",
+  "path": "/page-yield-iso-standards-and-coverage-math/brother-tn431-vs-tn433-vs-tn436-yield-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother tn431 vs tn433 vs tn436 cost per page",
+  "title": "Brother TN431 vs. TN433 vs. TN436: Scaling Color CPP & 3-Year TCO",
+  "seoTitle": "Brother TN431 vs. TN433 vs. TN436: Color CPP & 3-Yr TCO",
+  "metaDescription": "Brother TN431 (17.52¢ color), TN433 (14.05¢), and TN436 (10.48¢ OEM, 3.10¢ compat) with DR431CL drum math. Test your fleet in our TCO Calculator.",
+  "excerpt": "Compare Brother TN431 (3k/1.8k), TN433 (4.5k/4k), and TN436 (6.5k/6.5k) color laser toners on HL-L8360CDW and MFC-L8905CDW fleets. Analyze DR431CL drum amortization, step-function break-even, and EcoTank Pro crossovers.",
+  "quickAnswer": "Including the 30,000-page DR431CL drum unit ($189.99 = 0.63¢/page), genuine Brother TN436 (6,500 black / 6,500 color pages) lowers full-color CPP by 40.2%—down to 10.48¢/page (5.09¢ blended 70/30) vs. 14.05¢ on TN433 (4,500/4,000) and 17.52¢ on TN431 (3,000/1,800). TN436 permanently beats TN431 at 12,100 cumulative pages (336/month) and beats TN433 permanently past 32,700 pages (908/month), saving $399.92 OEM at 1,000 pages/month—or dropping 3-year TCO to $1,411.50 on compatible TN436 (3.09¢–3.10¢ color).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Three-quarter angle photorealistic photograph of a heavy-duty white-and-gray departmental color laser printer on an office supply credenza beside four super-high-yield CMYK toner cartridges, double-sided US Letter real estate flyers, and a 5-ream 24 lb laser paper case, natural daylight, zero text, no words, no brand logos, no watermarks.",
+    "alt": "Departmental color laser printer beside four high-capacity CMYK toner boxes and double-sided US Letter flyers"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother TN431 vs. TN433 vs. TN436: DR431CL Drum & Capacity Math"
+    },
+    {
+      "type": "p",
+      "text": "Growing 5–20 person offices running the 33 ppm **Brother HL-L8360CDW** ($449 hardware) or **MFC-L8905CDW** ($649 MFP) start with generous **3,000-page black / 1,800-page color** inbox cartridges—equal to a full **TN431** standard set. Once those starter cartridges empty, procurement teams face three OEM tiers—**TN431** (3,000 BK / 1,800 CMY), **TN433** (4,500 BK / 4,000 CMY), and **TN436** (6,500 BK / 6,500 CMY)—all running on a shared **DR431CL 4-color drum unit** (`$189.99 / 30,000 pages = 0.63¢/page`)."
+    },
+    {
+      "type": "p",
+      "text": "Notice how aggressively color yield scales across tiers while drum cost stays constant: CMY capacity jumps **3.61x** from TN431 (1,800 pages at $249.99 = `13.89¢/page` CMY) to TN436 (6,500 pages at $499.99 = `7.69¢/page` CMY) for only 2.0x the price. Including black toner (`2.15¢`) and DR431CL drum (`0.63¢`), TN436 drops OEM full-color cost from **17.52¢ to 10.48¢/page**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why TN433 Traps Mid-Volume Offices Between TN431 and TN436",
+      "text": "Because **TN433** ($119.99 BK / $429.99 CMY for 4,500/4,000 pages) costs 86% as much as **TN436** ($139.99 BK / $499.99 CMY for 6,500/6,500 pages) while delivering 38% fewer color pages, TN436 first beats TN433 at **7,600 cumulative pages** (`211/month`) and permanently pulls ahead past **32,700 pages** (`908/month`)."
+    },
+    {
+      "type": "h2",
+      "text": "5% vs. 10% vs. 20% Coverage Yield Compression on Color Flyers"
+    },
+    {
+      "type": "p",
+      "text": "Under [20% heavy-graphic flyer coverage](/page-yield-iso-standards-and-coverage-math/20-percent-graphic-coverage-flyer-toner-math/) (`3.40x` draw vs. 5% ISO/IEC 19798), standard TN431 CMY cartridges collapse to **529 real color pages** (**58.05¢/page** with DR431CL drum). Even at 10% dense reports (`1.85x`), TN431 yields **973 color pages** (`31.88¢/page`), whereas TN436 holds **3,514 color pages** OEM (`18.85¢/page`) or **5.19¢/page** compatible."
+    },
+    {
+      "type": "table",
+      "caption": "Brother TN431 vs. TN433 vs. TN436 Effective Yields & Supply CPP (Includes 0.63¢ DR431CL Drum)",
+      "headers": [
+        "Supply Tier (BK / CMY ISO)",
+        "Modeled BK / CMY Cost",
+        "10% Dense Yield (BK / CMY)",
+        "5% Mono / Color CPP",
+        "5% Blended (70/30)",
+        "10% Color CPP",
+        "20% Color CPP"
+      ],
+      "rows": [
+        [
+          "**TN431 OEM** (3,000 / 1,800)",
+          "$89.99 / $249.99",
+          "1,622 / 973 pgs",
+          "3.63¢ / **17.52¢**",
+          "**7.80¢/pg**",
+          "**31.88¢/pg**",
+          "**58.05¢/pg**"
+        ],
+        [
+          "**TN433 OEM** (4,500 / 4,000)",
+          "$119.99 / $429.99",
+          "2,432 / 2,162 pgs",
+          "3.30¢ / **14.05¢**",
+          "**6.52¢/pg**",
+          "**25.45¢/pg**",
+          "**46.25¢/pg**"
+        ],
+        [
+          "**TN436 OEM** (6,500 / 6,500)",
+          "$139.99 / $499.99",
+          "3,514 / 3,514 pgs",
+          "2.79¢ / **10.48¢**",
+          "**5.09¢/pg**",
+          "**18.85¢/pg**",
+          "**34.11¢/pg**"
+        ],
+        [
+          "**TN436 Compat** (6,500 / 6,500)",
+          "$39.99 / $119.99",
+          "3,514 / 3,514 pgs",
+          "1.25¢ / **3.09¢**",
+          "**1.80¢/pg**",
+          "**5.19¢/pg**",
+          "**9.00¢/pg**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership on Brother HL-L8360CDW ($449)"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating the **$449 HL-L8360CDW** (3,000 BK / 1,800 CMY inbox, DR431CL drum, 70% B&W / 30% color, 20 lb duplex paper at `$0.00707/page`) highlights step-function math at 500 pages/month: TN433 edges TN436 OEM by $10.01 at 18,000 pages because one 6,500-page TN436 CMY set leaves 2,900 color pages stranded at Month 36. Above **12,100 pages vs. TN431 (`336/month`)** and **32,700 pages vs. TN433 (`908/month`)**, TN436 wins permanently—saving **$2,149.75** over TN431 at 2,500 pages/month."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month All-In TCO on HL-L8360CDW ($449 Hardware, 3k/1.8k Inbox, DR431CL Drum, 20 lb Duplex)",
+      "headers": [
+        "Monthly Mix (3-Yr Pages)",
+        "Coverage",
+        "TN431 OEM",
+        "TN433 OEM",
+        "TN436 OEM",
+        "TN436 Compat"
+      ],
+      "rows": [
+        [
+          "**500/mo** (350/150, 18k)",
+          "5% ISO",
+          "$1,640.22",
+          "**$1,600.24**",
+          "$1,610.25",
+          "**$930.25**"
+        ],
+        [
+          "**1,000/mo** (700/300, 36k)",
+          "5% ISO",
+          "$3,171.42",
+          "$3,181.47",
+          "**$2,771.50**",
+          "**$1,411.50**"
+        ],
+        [
+          "**2,500/mo** (1,750/750, 90k)",
+          "5% ISO",
+          "$7,765.02",
+          "$7,065.18",
+          "**$5,615.27**",
+          "**$2,695.27**"
+        ],
+        [
+          "**1,000/mo** (700/300, 36k)",
+          "10% Dense",
+          "$5,661.25",
+          "$4,881.38",
+          "**$3,831.45**",
+          "**$1,691.45**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Compatible TN436, Duplex Paper & EcoTank Pro ET-5850 Crossover"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Pre-Chipped TN436 4-Packs ($39.99 BK / $119.99 CMY):** Drop blended 5% supply cost from 5.09¢ to **1.80¢/page** (including DR431CL drum), cutting 1,000-page/month 36-month TCO from **$2,771.50 down to $1,411.50** ($1,360.00 saved)—and saving **$2,920.00** at 2,500 pages/month.",
+        "**TN436 vs. Epson EcoTank Pro ET-5850 ($849):** Against OEM TN436 (`$2,771.50` at 1,000/mo), the $849 ET-5850 (`1.69¢` color OEM) wins after **~12,000–14,000 pages**. However, on **compatible TN436** (`$1,411.50`), the HL-L8360CDW stays remarkably competitive up to **~41,122 cumulative pages** (`1,142/month`) while printing 33 ppm vs. 25 ppm and avoiding `$2.40/month` idle purges.",
+        "**Duplex Savings vs. Drum Wear:** As covered in our [duplex paper analysis](/page-yield-iso-standards-and-coverage-math/duplex-double-sided-printing-paper-savings/), 2-sided printing cuts 20 lb paper cost by 48% (`$0.00707/page` vs. `$0.0136/sheet`), though DR431CL drum wear (`0.63¢/page`) still counts every printed side—and client brochures belong on 24 lb 98-bright stock (`$0.01196/page` duplex)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty & Separate DR431CL Care",
+      "text": "Under the US Magnuson-Moss Warranty Act, running compatible TN436 cartridges cannot void your HL-L8360CDW or MFC-L8905CDW warranty unless Brother proves cartridge damage. Keep firmware auto-updates off, replace the DR431CL drum every 30,000 impressions, and stock a spare WT320CL waste toner box before quarter-end print rushes."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Departmental Color Laser Audit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Bypass TN431 on every printer above 336 pages/month",
+          "text": "After finishing the 3,000/1,800 inbox starter, immediately standardize on **TN436** (or TN433 only if total 3-year volume sits near 18,000 pages)."
+        },
+        {
+          "name": "Verify real coverage on marketing handouts",
+          "text": "A 20% heavy flyer (`3.40x` draw) shrinks TN436 from 6,500 down to 1,912 real color pages—plan restocks accordingly."
+        },
+        {
+          "name": "Enforce monochrome defaults on general office PCs",
+          "text": "Route internal invoices through black-only queues (`2.79¢` OEM / `1.25¢` compat) so color cartridges last full cycles."
+        },
+        {
+          "name": "Verify HL-L8360CDW vs. ET-5850 break-even in our calculator",
+          "text": "Model exact 36-month cash flow for your B&W/color ratio in the [Cost Per Page Calculator](/printer-cost-per-page-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Brother TN431, TN433, TN436, and Epson EcoTank Pro ET-5850 3-year costs for your exact monthly page mix in our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Brother TN431, TN433, and TN436 all be used in the HL-L8360CDW and MFC-L8905CDW?",
+      "a": "Yes. Both the Brother HL-L8360CDW and MFC-L8905CDW accept TN431 (3k/1.8k), TN433 (4.5k/4k), and TN436 (6.5k/6.5k) cartridges interchangeably, alongside the 30,000-page DR431CL color drum assembly."
+    },
+    {
+      "q": "When does Brother TN436 beat TN431 and TN433?",
+      "a": "On a 70/30 B&W/color mix, TN436 permanently beats TN431 at 12,100 cumulative pages (336 pages/month) and permanently beats TN433 past 32,700 cumulative pages (908 pages/month over 36 months, with a first crossover at 7,600 pages)."
+    },
+    {
+      "q": "Does switching to TN436 reduce DR431CL drum replacement expenses?",
+      "a": "No. The DR431CL drum unit ($189.99 / 30,000 pages) adds 0.63 cents per printed side regardless of whether you install TN431, TN433, TN436, OEM, or compatible toner—roughly 4.6 TN436 cycles per drum."
+    },
+    {
+      "q": "How do compatible TN436 cartridges compare to an Epson EcoTank Pro ET-5850?",
+      "a": "Pre-chipped TN436 compatibles ($39.99 BK / $119.99 CMY) lower blended 70/30 CPP to 1.80¢/page including DR431CL drum wear, keeping the $449 HL-L8360CDW cheaper than an $849 ET-5850 up to roughly 41,122 cumulative pages (1,142 pages/month)."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-tn830xl-oem",
+    "epson-542-oem-pigment",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/page-yield-iso-standards-and-coverage-math/",
+    "/page-yield-iso-standards-and-coverage-math/20-percent-graphic-coverage-flyer-toner-math/",
+    "/page-yield-iso-standards-and-coverage-math/starter-inbox-cartridge-yield-trap-math/",
+    "/page-yield-iso-standards-and-coverage-math/duplex-double-sided-printing-paper-savings/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

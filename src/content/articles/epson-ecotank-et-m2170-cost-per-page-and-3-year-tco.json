@@ -1,0 +1,269 @@
+{
+  "slug": "epson-ecotank-et-m2170-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/epson-ecotank-et-m2170-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-m2170 cost per page 3 year tco",
+  "title": "Epson EcoTank ET-M2170 Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Epson EcoTank ET-M2170 Cost Per Page & 3-Year TCO (Mono MFP)",
+  "metaDescription": "Epson EcoTank ET-M2170 mono MFP 3-year TCO: $349 upfront, 11,000 inbox pages, 0.47¢ supply CPP, and 3,007-page laser break-even. Model your office TCO.",
+  "excerpt": "A 36-month Total Cost of Ownership audit of the monochrome Epson EcoTank ET-M2170 All-in-One ($349 upfront, 11,000 inbox pages, Epson 532 pigment ink). Compare its $750.94 all-in 3-year cost at 1,000 pages/month against Brother and HP monochrome laser MFPs.",
+  "quickAnswer": "At a modeled $349 upfront price, the monochrome MFP Epson EcoTank ET-M2170 runs at 0.43¢ per page on OEM Epson 532 pigment black ink including its T04D1 maintenance box (0.47¢/page in our 3-Year TCO Calculator, or 1.18¢/page all-in with 20 lb duplex paper). Thanks to its 11,000-page inbox ink bottle allocation, a 250-page/month invoice desk buys zero replacement ink for 36 months ($357.10 ex-paper / $420.75 all-in), while a 1,000-page/month station finishes at $496.35 ex-paper ($750.94 all-in)—breaking even against the $249 Brother MFC-L2820DW mono laser MFP at 3,007 pages and saving $1,120.51 over three years.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic eye-level photograph of a monochrome all-in-one ink tank printer with flatbed scanner lid slightly raised on a clean medical intake or invoice station desk, next to a black pigment ink bottle and neatly stacked US Letter patient forms, soft office lighting, clean frame with no text, words, brand logos, or watermarks.",
+    "alt": "Monochrome all-in-one ink tank printer with flatbed scanner next to a black pigment ink bottle and US Letter forms"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ET-M2170 Hardware & Consumable Profile: Ultra-Low B&W MFP Cost"
+    },
+    {
+      "type": "p",
+      "text": "The **Epson EcoTank ET-M2170** ($349 modeled upfront cost) adds flatbed scanning and copying to the ET-M1170's low-wattage monochrome tank engine, making it a popular choice for reception counters, pharmacy intake desks, and accounts-payable stations that need B&W print/copy/scan without color ink waste. It prints at **20 ppm** with automatic duplexing, Ethernet/Wi-Fi, a **2,000-page recommended monthly maximum**, and a **T04D1 user-replaceable maintenance box** ($12.99 / 30,000 pages)."
+    },
+    {
+      "type": "p",
+      "text": "Just like the ET-M1170, the ET-M2170 ships with **11,000 ISO pages of Epson 532 pigment black ink** in the box—enough to postpone your first ink purchase for over 3.5 years at 250 pages/month. Replacement **Epson 532 OEM bottles** run **$22.99** ($11.99 compatible) for **6,000 ISO pages**, delivering **0.38¢ raw ink CPP** (**0.20¢ compatible**) and **0.43¢ hardware-specific CPP** including the T04D1 box (**0.24¢ compatible**). In the site's 3-Year TCO Calculator (which standardizes maintenance at $0.0009/page across ink tanks), blended supply+maintenance CPP equals **0.473¢ OEM** (**0.290¢ compatible**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Modeled Upfront Price:** $349 ($70 above the single-function ET-M1170 for integrated flatbed copy/scan).",
+        "**Inbox Starter Ink:** 11,000 ISO/IEC 19752 black pigment pages included.",
+        "**Print & Duty Specs:** 20 ppm mono, auto-duplex, Ethernet + Wi-Fi, 2,000-page recommended monthly maximum.",
+        "**Epson 532 Pigment Ink:** Water- and highlighter-resistant black text that matches laser permanence on plain 20 lb copy paper.",
+        "**Maintenance Box:** Chipped Epson T04D1 ($12.99 / 30,000 pages; $0.0009/page modeled in our 3-Year TCO Calculator)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Volume Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Under our [3-Year TCO Calculator](/printer-cost-per-page-calculator/) baseline (**100% monochrome**, **5% ISO coverage**, **20 lb bulk paper** at **0.707¢/page duplex**, discrete bottle refills after the 11,000-page inbox tank runs dry, and **$2.40/month** idle purge overhead below 120 pages/month), the ET-M2170 holds 3-year cash outflow extraordinarily low from 250 to 2,000+ pages/month."
+    },
+    {
+      "type": "table",
+      "caption": "Epson EcoTank ET-M2170: 36-Month TCO & Bottle Schedule (100% B&W, 5% ISO, 20 lb Duplex)",
+      "headers": [
+        "Monthly Volume",
+        "Supply Tier",
+        "Supply+Maint CPP",
+        "All-In CPP (w/ Paper)",
+        "36-Mo Refill Bottles",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "100 pages/mo",
+          "OEM Epson 532",
+          "2.87¢",
+          "3.58¢",
+          "0 bottles ($0.00)",
+          "$438.64",
+          "$464.10"
+        ],
+        [
+          "250 pages/mo",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "0 bottles ($0.00)",
+          "$357.10",
+          "$420.75"
+        ],
+        [
+          "250 pages/mo",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "0 bottles ($0.00)",
+          "$357.10",
+          "$420.75"
+        ],
+        [
+          "1,000 pages/mo",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "5 bottles ($114.95)",
+          "$496.35",
+          "$750.94"
+        ],
+        [
+          "1,000 pages/mo",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "5 bottles ($59.95)",
+          "$441.35",
+          "$695.94"
+        ],
+        [
+          "2,500 pages/mo*",
+          "OEM Epson 532",
+          "0.47¢",
+          "1.18¢",
+          "14 bottles ($321.86)",
+          "$751.86",
+          "$1,388.34"
+        ],
+        [
+          "2,500 pages/mo*",
+          "Compatible 532",
+          "0.29¢",
+          "1.00¢",
+          "14 bottles ($167.86)",
+          "$597.86",
+          "$1,234.34"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the cash-flow stability: at **250 pages/month**, you spend **$0 on replacement ink** across all 36 months (**$357.10 ex-paper / $420.75 all-in**). At **1,000 pages/month**, you buy just **five OEM 532 bottles ($114.95)**, keeping total hardware, ink, maintenance, and paper spend at **$750.94** ($20.86/month). Even at **2,500 pages/month** (slightly over its 2,000-page recommended limit), OEM ink totals **$321.86** over three years—far less than a single set of high-yield laser toner plus drums."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Operational Check: Flatbed Scan Workflow vs. Laser Speed & ADF",
+      "text": "On pure print-cost math, the ET-M2170 beats monochrome laser MFPs decisively. Operationally, however, it prints at 20 ppm rather than the 30–36 ppm of competing mono lasers and suits single-sheet flatbed scanning (IDs, signed receipts, packing slips). If reception staff routinely scan 20-page multi-sheet intake packets into PDF, weigh that labor time against an ADF-equipped laser MFP like the Brother MFC-L2820DW."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multiplier Stress Test: Dense Contracts & Barcode Forms"
+    },
+    {
+      "type": "p",
+      "text": "When offices print **10% dense text** (1.85x) or **20% heavy forms** (3.40x) at 1,000 pages/month, the 11,000-page inbox bottle scales down to ~5,946 or ~3,235 effective pages, pulling forward bottle restocking—yet 3-year ex-paper spend still caps at $818.21 OEM."
+    },
+    {
+      "type": "table",
+      "caption": "ET-M2170 Coverage Sensitivity at 1,000 Pages/Month (100% B&W, OEM Epson 532)",
+      "headers": [
+        "Coverage Tier",
+        "Factor",
+        "Effective Ink CPP",
+        "Supply+Maint CPP",
+        "36-Mo Refill Bottles",
+        "3-Yr TCO (Ex-Paper)",
+        "3-Yr TCO (All-In)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard",
+          "1.00x",
+          "0.38¢",
+          "0.47¢",
+          "5 bottles ($114.95)",
+          "$496.35",
+          "$750.94"
+        ],
+        [
+          "10% Dense Contracts",
+          "1.85x",
+          "0.71¢",
+          "0.80¢",
+          "10 bottles ($229.90)",
+          "$611.30",
+          "$865.89"
+        ],
+        [
+          "20% Heavy Forms",
+          "3.40x",
+          "1.30¢",
+          "1.39¢",
+          "19 bottles ($436.81)",
+          "$818.21",
+          "$1,072.80"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Volume vs. Brother MFC-L2820DW & HP LaserJet MFP M234dw"
+    },
+    {
+      "type": "p",
+      "text": "Using the site's [Break-Even Volume Calculator](/printer-break-even-volume-calculator/), the $349 ET-M2170 pays off its higher upfront hardware cost within one quarter at typical small-office print volumes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. Brother MFC-L2820DW ($249 upfront, 36 ppm, TN830XL + DR830 drum):** The ET-M2170 costs **$100 more upfront** ($349 vs. $249) but saves **3.33¢/page OEM** (0.473¢ vs. 3.800¢), reaching **break-even at 3,007 pages** (3.0 months at 1,000/mo) on OEM supplies, or **7,266 pages** on third-party compatibles. Over 36 months at 1,000/mo OEM, the ET-M2170 saves **$1,120.51** ($750.94 vs. $1,871.45 all-in).",
+        "**vs. HP LaserJet MFP M234dw ($219 upfront, 30 ppm, HP 134X):** Against HP's $130 lower upfront price and 3.46¢/page OEM CPP, the ET-M2170 hits **break-even at 4,356 pages** on OEM supplies (4.4 months at 1,000/mo) or **11,130 pages** on compatibles.",
+        "**vs. ET-M1170 ($279 upfront, single-function):** Spending $70 extra for the ET-M2170 adds flatbed copy/scan with zero ongoing CPP penalty; only pick the ET-M1170 if you already have a dedicated scanner."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty Rules & 20 lb vs. 24 lb Paper Economics",
+      "text": "Under the Magnuson-Moss Warranty Act, third-party Epson 532 pigment ink cannot automatically void your warranty unless Epson proves the refill caused the defect—though OEM 532 bottles save enough already ($114.95 over 3 years at 1,000/mo) that compatible ink only trims $55 more. Meanwhile, paper dominates total spend: 20 lb bulk copy paper costs 0.707¢/page duplex ($254.59 over 36 months at 1,000/mo), whereas 24 lb 98-bright duplex laser paper costs 1.196¢/page duplex ($430.63)."
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Checklist for Invoice & Intake Counters"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify monthly volume sits between 150 and 2,000 B&W pages",
+          "text": "Staying above 120 pages/month avoids the $2.40/month idle purge penalty, while staying under 2,000 pages/month keeps the 20 ppm printhead comfortably within its duty ceiling."
+        },
+        {
+          "name": "Separate flatbed ID/invoice copying from high-speed ADF needs",
+          "text": "For front desks copying single driver's licenses, checks, or one-page bills, the ET-M2170 saves $1,120+ vs. laser MFPs; for 30-page batch scanning, evaluate the Brother MFC-L2820DW."
+        },
+        {
+          "name": "Keep a $12.99 T04D1 maintenance box ready near 25,000 pages",
+          "text": "At 1,000 pages/month, you will replace one T04D1 waste ink box around Month 28–30—swapping it takes under two minutes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Comparing the ET-M2170 against the Brother MFC-L2820DW or HP LaserJet MFP M234dw? Enter your exact monthly monochrome volume in the 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does the Epson EcoTank ET-M2170 run before needing its first ink bottle?",
+      "a": "The ET-M2170 includes 11,000 ISO pages of Epson 532 pigment black ink in the box. At 250 pages/month (9,000 pages over 36 months), it completes the entire 3-year period without buying a single refill bottle; at 1,000 pages/month, the inbox ink lasts roughly 11 months."
+    },
+    {
+      "q": "At what page count does the ET-M2170 beat the Brother MFC-L2820DW mono laser MFP?",
+      "a": "Even though the Brother MFC-L2820DW costs $100 less upfront ($249 vs. $349), the ET-M2170 saves 3.33¢/page on OEM consumables (0.47¢ vs. 3.80¢ including the DR830 drum), breaking even at 3,007 OEM pages—or 7,266 pages if both run third-party compatible supplies."
+    },
+    {
+      "q": "Is the ET-M2170's black pigment ink as waterproof and sharp as laser toner?",
+      "a": "Epson 532 uses high-density pigment black ink rather than dye ink, so printed invoices and contracts resist water droplets and highlighter smudging immediately upon exiting the tray—making it practical for clinic intake, shipping manifests, and accounting files."
+    },
+    {
+      "q": "What happens if our desk prints under 120 pages per month on the ET-M2170?",
+      "a": "Low-frequency printing below 120 pages/month triggers periodic nozzle-cleaning purges modeled at $2.40/month ($86.40 over 3 years), lifting effective supply+maintenance CPP from 0.47¢ to 2.87¢ at 100 pages/month. Very light desks (<100/mo) are often better served by a monochrome laser that never purges."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-532-mono-bottle",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/brother-mfc-j6555dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/hp-officejet-pro-9125e-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/brother-hl-l2405w-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "slug": "epson-ecotank-et-m2170-vs-hp-laserjet-m234dw-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/epson-ecotank-et-m2170-vs-hp-laserjet-m234dw-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "epson ecotank et-m2170 vs hp laserjet mfp m234dw cost per page",
+  "title": "Epson EcoTank ET-M2170 vs. HP LaserJet MFP M234dw: 3-Year Cost & Mono TCO",
+  "seoTitle": "Epson ET-M2170 vs. HP LaserJet M234dw: Mono 3-Year TCO",
+  "metaDescription": "Epson ET-M2170 vs. HP LaserJet M234dw 3-year cost: 1.18¢ vs. 4.17¢ all-in CPP, 4,356-page break-even, and 11k inbox tank math. Test your volume now.",
+  "excerpt": "A 36-month monochrome print-cost audit pitting the $349 Epson EcoTank ET-M2170 pigment mono tank against the $219 HP LaserJet MFP M234dw compact laser. Compare 11,000-page inbox ink vs. a 700-page starter toner cartridge, break-even months, and HP+ lock risks.",
+  "quickAnswer": "Despite costing $130 more upfront ($349 vs. $219), the Epson EcoTank ET-M2170 crushes the HP LaserJet MFP M234dw past 250 pages/month—breaking even at 4,356 marginal pages (Month 13 at 250/mo, Month 4 at 1,000/mo) and saving $967.50 over 3 years at 1,000 B&W pages/month ($750.94 vs. $1,718.44 OEM all-in, or 1.18¢ vs. 4.17¢ CPP). Only intermittent offices printing under 120 pages/month—or buyers wanting 30 ppm speed with compatible HP 134X toner—come out ahead on the HP laser.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter office desk photograph of a white monochrome refillable ink tank all-in-one printer next to a compact gray monochrome laser multifunction printer in a US small-business invoicing and bookkeeping office, stacks of printed US Letter invoices and two black ink refill bottles beside a toner box, clean daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Monochrome EcoTank ink printer beside a compact monochrome laser MFP on a small-office invoicing desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Monochrome Tank vs. Entry Laser: The 11,000-Page vs. 700-Page Starter Trap"
+    },
+    {
+      "type": "p",
+      "text": "Most US offices assume monochrome laser printers always win on black-and-white cost per page, yet pairing the **Epson EcoTank ET-M2170** (**$349** modeled retail, **20 ppm**) against the **HP LaserJet MFP M234dw** (**$219** modeled retail, **30 ppm**) flips that assumption upside down. Both share a **2,000-page/month** recommended ceiling, automatic duplexing, and flatbed/copy multifunction hardware, but their Day-1 consumable economics could not be farther apart."
+    },
+    {
+      "type": "p",
+      "text": "Out of the box, Epson bundles **11,000 ISO pages** of **Epson 532** pigment black ink—enough to run a 250-page/month invoice desk for **44 consecutive months** without buying a single refill bottle. By contrast, HP ships the M234dw with a **700-page starter cartridge**, forcing an office printing 1,000 pages/month to buy its first **$82.99** OEM **HP 134X** cartridge (`2,400` pages, **3.46¢/page**) before Month 1 finishes."
+    },
+    {
+      "type": "table",
+      "caption": "Hardware, Inbox Toner/Ink & Monochrome CPP Benchmark (ET-M2170 vs. LaserJet M234dw)",
+      "headers": [
+        "Specification / Cost Metric",
+        "Epson EcoTank ET-M2170",
+        "HP LaserJet MFP M234dw"
+      ],
+      "rows": [
+        [
+          "Modeled Hardware Upfront",
+          "$349.00 (+$130.00)",
+          "$219.00"
+        ],
+        [
+          "Print Speed / Monthly Max",
+          "20 ppm Mono / 2,000 pgs/mo",
+          "30 ppm Mono / 2,000 pgs/mo"
+        ],
+        [
+          "Inbox Starter Yield (5% ISO)",
+          "11,000 pages (Epson 532 bottles)",
+          "700 pages (Starter toner)"
+        ],
+        [
+          "Primary Consumable SKU",
+          "Epson 532 (120 ml Pigment Black)",
+          "HP 134X (W1340X High-Yield)"
+        ],
+        [
+          "OEM Supply Cost & ISO Yield",
+          "$22.99 / 6,000 pages",
+          "$82.99 / 2,400 pages"
+        ],
+        [
+          "Compatible Supply Cost & Yield",
+          "$11.99 / 6,000 pages",
+          "$34.99 / 2,400 pages (w/ Chip, Non-HP+)"
+        ],
+        [
+          "Drum / Maintenance Component",
+          "T04D1 Box ($12.99 / 30k; 0.09¢ TCO engine)",
+          "Integrated in Cartridge ($0.00)"
+        ],
+        [
+          "Model Mono CPP (OEM / Compat)",
+          "0.43¢ / 0.24¢ (0.47¢ / 0.29¢ TCO engine)",
+          "3.46¢ / 1.46¢"
+        ],
+        [
+          "All-In CPP w/ 20 lb Duplex (OEM / Compat)",
+          "1.18¢ / 1.00¢",
+          "4.17¢ / 2.17¢"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership: 100 to 2,000 B&W Pages Per Month"
+    },
+    {
+      "type": "p",
+      "text": "Modeling 100% monochrome US Letter output at **5% ISO/IEC 19752 coverage** on **20 lb duplex paper** (`0.707¢/page` after the `0.52` duplex factor) reveals the exact volume thresholds in our [3-Year TCO Calculator](/printer-cost-per-page-calculator/). Notice how the ET-M2170's **$86.40** idle purge penalty affects the 100-page/month tier while high-volume tiers reward its **0.47¢/page** TCO supply-plus-maintenance rate."
+    },
+    {
+      "type": "table",
+      "caption": "36-Month TCO & Cash-Flow Crossover (100% B&W, 5% ISO, 20 lb Duplex Paper)",
+      "headers": [
+        "Monthly Volume (36-Mo Total)",
+        "Supply Tier",
+        "ET-M2170 3-Yr TCO (Refills)",
+        "M234dw 3-Yr TCO (Carts)",
+        "Cash-Flow Crossover",
+        "3-Year Net Winner"
+      ],
+      "rows": [
+        [
+          "100 / mo (3,600 pgs)",
+          "OEM Genuine",
+          "$464.10 (0 bottles + $86.40 purge)",
+          "$410.44 (2 carts = $165.98)",
+          "Never",
+          "HP M234dw by $53.66"
+        ],
+        [
+          "250 / mo (9,000 pgs)",
+          "OEM Genuine",
+          "$420.75 (0 bottles)",
+          "$614.61 (4 carts = $331.96)",
+          "Month 13 (4,356 pg marg.)",
+          "Epson by $193.86"
+        ],
+        [
+          "500 / mo (18,000 pgs)",
+          "OEM Genuine",
+          "$538.48 (2 bottles = $45.98)",
+          "$1,010.22 (8 carts = $663.92)",
+          "Month 7 (4,356 pg marg.)",
+          "Epson by $471.74"
+        ],
+        [
+          "1,000 / mo (36,000 pgs)",
+          "OEM Genuine",
+          "$750.94 (5 bottles = $114.95)",
+          "$1,718.44 (15 carts = $1,244.85)",
+          "Month 4 (4,356 pg marg.)",
+          "Epson by $967.50"
+        ],
+        [
+          "2,000 / mo (72,000 pgs)",
+          "OEM Genuine",
+          "$1,175.87 (11 bottles = $252.89)",
+          "$3,217.88 (30 carts = $2,489.70)",
+          "Month 2 (4,356 pg marg.)",
+          "Epson by $2,042.01"
+        ],
+        [
+          "250 / mo (9,000 pgs)",
+          "Compatible",
+          "$420.75 (0 bottles)",
+          "$422.61 (4 carts = $139.96)",
+          "Month 32 (11,130 pg marg.)",
+          "Virtual Tie ($1.86 Epson)"
+        ],
+        [
+          "500 / mo (18,000 pgs)",
+          "Compatible",
+          "$516.48 (2 bottles)",
+          "$626.22 (8 carts = $279.92)",
+          "Month 16 (11,130 pg marg.)",
+          "Epson by $109.74"
+        ],
+        [
+          "1,000 / mo (36,000 pgs)",
+          "Compatible",
+          "$695.94 (5 bottles)",
+          "$998.44 (15 carts = $524.85)",
+          "Month 8 (11,130 pg marg.)",
+          "Epson by $302.50"
+        ],
+        [
+          "2,000 / mo (72,000 pgs)",
+          "Compatible",
+          "$1,054.87 (11 bottles)",
+          "$1,777.88 (30 carts = $1,049.70)",
+          "Month 4 (11,130 pg marg.)",
+          "Epson by $723.01"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month** (`36,000` pages over 3 years), the **HP M234dw** burns through **15 genuine HP 134X cartridges** totaling **$1,244.85** in toner alone—nearly six times the printer's purchase price—pushing all-in 3-year TCO to **$1,718.44** (**$1,463.85** ex-paper). Over the exact same 36,000 invoices, the **ET-M2170** requires just **five Epson 532 bottles** (**$114.95**) plus **$32.40** in amortized maintenance allowance, totaling **$750.94** all-in (**$496.35** ex-paper) and saving **$967.50**."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Math: Month 4 Cash Crossover vs. Compatible 134X"
+    },
+    {
+      "type": "p",
+      "text": "Dividing the **$130.00** upfront hardware spread by the **2.984¢/page** OEM supply advantage (`4.17¢` vs. `1.18¢` all-in) yields a steady-state marginal break-even of **4,356 pages** (**4.4 months** at 1,000/mo, **8.7 months** at 500/mo). Because Epson's 11,000-page inbox bottle eliminates Year 1 purchases while HP's 700-page starter cartridge forces an immediate $82.99 outlay, actual cumulative cash-flow crossover lands even earlier: **Month 4** at 1,000 pages/month and **Month 2** at 2,000 pages/month."
+    },
+    {
+      "type": "p",
+      "text": "Even if your procurement team installs **$34.99** chipped compatible **HP 134X** cartridges (`1.46¢` mono CPP), the ET-M2170 still pays back its $130 premium in **11,130 marginal pages** (**Month 16** at 500/mo, **Month 8** at 1,000/mo), saving **$302.50** at 1,000/mo and **$723.01** at 2,000/mo."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Critical Check: Non-HP+ M234dw vs. HP+ M234dwe Firmware Lock",
+      "text": "If you buy the HP laser for low-volume use or 30 ppm speed, inspect the exact SKU suffix before checkout. Standard **M234dw** units accept third-party chipped **HP 134X** cartridges (`$34.99` / 2,400 pages), whereas HP+ **`M234dwe`** models activate permanent Dynamic Security firmware and cloud enrollment—locking your desk into **$82.99** genuine HP cartridges (`3.46¢/page`) for life."
+    },
+    {
+      "type": "h2",
+      "text": "Dense Legal Contracts (10%) & Heavy Graphics (20%) Stress Test"
+    },
+    {
+      "type": "p",
+      "text": "Monochrome billing forms, tax schedules, and PDF scans routinely hit **10% coverage** (`1.85x`) or **20% coverage** (`3.40x` for dark shaded tables and barcodes). When yield contracts proportionally, HP's small **2,400-page** cartridge ceiling accelerates dramatically."
+    },
+    {
+      "type": "table",
+      "caption": "Coverage Density Impact at 1,000 B&W Pages/Month (OEM Supplies, 20 lb Duplex)",
+      "headers": [
+        "Coverage Tier (Multiplier)",
+        "ET-M2170 Supply+Maint CPP / 3-Yr TCO",
+        "M234dw Supply CPP / 3-Yr TCO",
+        "3-Year OEM Savings (Epson)"
+      ],
+      "rows": [
+        [
+          "5% ISO Standard (1.00x)",
+          "0.47¢ / $750.94 (5 bottles)",
+          "3.46¢ / $1,718.44 (15 carts)",
+          "$967.50"
+        ],
+        [
+          "10% Dense Text (1.85x)",
+          "0.80¢ / $865.89 (10 bottles)",
+          "6.40¢ / $2,797.31 (28 carts)",
+          "$1,931.42"
+        ],
+        [
+          "20% Heavy Graphics (3.40x)",
+          "1.39¢ / $1,072.80 (19 bottles)",
+          "11.76¢ / $4,706.08 (51 carts)",
+          "$3,633.28"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **20% coverage** (`1,000/mo`), the M234dw burns through **51 OEM HP 134X cartridges** over three years—pushing total spending to **$4,706.08** versus **$1,072.80** on the ET-M2170, a staggering **$3,633.28** procurement gap."
+    },
+    {
+      "type": "h2",
+      "text": "Idle-Purge Thresholds, Printhead Reliability & Paper Speed"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Magnuson-Moss Warranty & T04D1 Maintenance Box Reality",
+      "text": "Under the **Magnuson-Moss Warranty Act**, using third-party **Epson 532** ink or third-party **134X** toner does not automatically void hardware coverage unless the vendor proves supply-induced damage. On the ET-M2170, keep a spare **$12.99 T04D1** maintenance box in stock around 25,000–30,000 pages so a full absorber counter never halts payroll or billing runs."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Where the HP M234dw Still Wins:** Below **120 pages/month** (`$410.44` vs. `$464.10` OEM at 100/mo), dry toner never clogs during multi-week office closures, eliminating Epson's **$2.40/month** idle purge penalty. It also prints **50% faster** (`30 ppm` vs. `20 ppm`) for impatient reception bursts.",
+        "**Where the Epson ET-M2170 Dominates:** Above **250 pages/month** on OEM supplies (or **400+ pages/month** on compatibles), the ET-M2170 slashes ongoing toner cash outflow by **74% to 86%**, produces waterproof pigment black text comparable to laser contrast, and eliminates frequent 2,400-page cartridge swaps."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Procurement Checklist Before Ordering"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Weekly Page Cadence First",
+          "text": "If your desk prints continuously every week (**250 to 2,000 pages/month**), choose the **ET-M2170** and recoup the $130 difference in **4 to 13 months**."
+        },
+        {
+          "name": "Default to Dry Laser Below 120 Pages/Month",
+          "text": "If the printer sits idle for weeks at a remote warehouse or seasonal tax office, buy the **M234dw** (non-`e` SKU) to avoid nozzle drying and purge waste."
+        },
+        {
+          "name": "Compare Against 36–42 ppm Workgroup Lasers at 1,500+ Pages/Mo",
+          "text": "If 20 ppm feels slow for 2,000-page monthly peaks, benchmark the ET-M2170 against faster **36–42 ppm** lasers like Brother's TN830XL lineup or Canon's MF465dw before locking your budget."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact monthly monochrome pages, 10% contract coverage, and OEM vs. compatible rules into our 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take for the Epson EcoTank ET-M2170 to pay back its $130 higher upfront price vs. the HP M234dw?",
+      "a": "On OEM supplies at 5% ISO coverage, the marginal break-even is 4,356 pages—17.4 months at 250 pages/month, 8.7 months at 500/month, or 4.4 months at 1,000/month. Because Epson ships an 11,000-page inbox bottle vs. HP's 700-page starter cartridge, actual cumulative cash crossover happens even faster: Month 13 at 250/mo and Month 4 at 1,000/mo."
+    },
+    {
+      "q": "Why does the HP LaserJet M234dw win at 100 pages per month?",
+      "a": "At 100 pages/month (3,600 pages over 3 years), the ET-M2170 falls below the 120-page/month activity floor and wastes roughly $2.40/month ($86.40 total) in automatic nozzle-cleaning purges. Dry toner in the HP M234dw never dries out, keeping 3-year OEM TCO at $410.44 versus $464.10 on the Epson."
+    },
+    {
+      "q": "Can I use compatible HP 134X toner in the HP LaserJet MFP M234dw?",
+      "a": "Only on the standard non-HP+ M234dw model using pre-chipped compatible 134X cartridges ($34.99 for 2,400 pages, or 1.46¢/page). Avoid the HP+ M234dwe variant, whose Dynamic Security firmware blocks third-party chips and locks you into $82.99 OEM cartridges."
+    },
+    {
+      "q": "Is Epson 532 black ink waterproof like HP laser toner?",
+      "a": "Yes, Epson 532 is an all-pigment black ink formulation rather than dye ink, meaning invoices and contracts resist smearing from damp hands or highlighters—though laser toner still retains slightly crisper micro-font edges on cheap uncoated 20 lb bond."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-532-mono-bottle",
+    "epson-ecotank-pro-et-5850",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment",
+    "epson-t04d1-maintenance-box",
+    "hp-134x-compatible-chip"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-canon-maxify-gx4020-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l2820dw-vs-hp-laserjet-pro-4101fdw-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/brother-mfc-l3780cdw-vs-epson-ecotank-et-4850-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

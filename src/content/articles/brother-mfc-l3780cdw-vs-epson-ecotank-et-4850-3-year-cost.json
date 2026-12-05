@@ -1,0 +1,162 @@
+{
+  "slug": "brother-mfc-l3780cdw-vs-epson-ecotank-et-4850-3-year-cost",
+  "pillar": "laser-vs-ink-tank-comparisons",
+  "path": "/laser-vs-ink-tank-comparisons/brother-mfc-l3780cdw-vs-epson-ecotank-et-4850-3-year-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l3780cdw vs epson ecotank et-4850 cost per page",
+  "title": "Brother MFC-L3780CDW vs. Epson EcoTank ET-4850: 3-Year Cost",
+  "seoTitle": "Brother MFC-L3780CDW vs. Epson EcoTank ET-4850: 3-Year Cost",
+  "metaDescription": "Brother MFC-L3780CDW vs. Epson EcoTank ET-4850 3-year cost: 8.75c vs. 1.24c OEM CPP, $2,529 gap at 1k/mo, and dye vs. toner. Open our TCO Calculator.",
+  "excerpt": "A 36-month Total Cost of Ownership comparison between the $499 Brother MFC-L3780CDW 31 ppm color laser MFP and the $449 Epson EcoTank ET-4850 office supertank. Evaluates why Epson leads in cash cost from Month 1 while Brother holds critical advantages in 31 ppm speed, single-pass duplex ADF, dye-vs-toner permanence, and 3,000-page monthly capacity.",
+  "quickAnswer": "Priced $50 lower upfront ($449 vs. $499) and running at 1.24c all-in OEM CPP (vs. 8.75c), the Epson EcoTank ET-4850 leads the Brother MFC-L3780CDW from Month 1—saving $2,528.50 OEM ($837.95 vs. $3,366.45) and $852.50 compatible ($785.95 vs. $1,638.45) at 1,000 mixed pages/month. However, Brother prints color nearly 4x faster (31 ppm vs. 8 ppm), includes single-pass duplex scanning, doubles Epson's 1,500-page monthly duty cap, and uses highlighter-proof dry toner instead of dye color ink.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small-office print corner showing a compact business color laser all-in-one printer next to a touchscreen supertank ink bottle printer with four color ink windows, stacks of 20 lb Letter paper and colorful client flyers beside sealed ink bottles, soft natural daylight, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Color laser all-in-one printer next to a touchscreen supertank office printer with ink windows"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Price Inversion: When the Ink Tank Costs Less Upfront Than the Laser"
+    },
+    {
+      "type": "p",
+      "text": "Most laser-versus-tank comparisons require offices to pay more hardware cash upfront to earn cheaper ink later. The matchup between the **$499 Brother MFC-L3780CDW** and the **$449 Epson EcoTank ET-4850** reverses that rule: Epson starts **$50 cheaper** on day one while bundling **7,500 black and 6,000 color pages** of `Epson 502` ink bottles inside the box. See our standalone [Brother MFC-L3780CDW TCO audit](/cost-per-page-and-tco-benchmarks/brother-mfc-l3780cdw-cost-per-page-and-3-year-tco/) and [Epson EcoTank ET-4850 TCO audit](/cost-per-page-and-tco-benchmarks/epson-ecotank-et-4850-cost-per-page-and-3-year-tco/) for model deep dives."
+    },
+    {
+      "type": "p",
+      "text": "Why wouldn't every small office automatically buy the ET-4850? Because speed, scanning mechanics, duty ceiling, and ink chemistry separate these two machines sharply. Brother prints **31 ppm in both B&W and color**, includes a **single-pass duplex ADF**, handles up to **3,000 pages/month**, and fuses smudge-proof dry toner. The ET-4850 slows to **15 ppm black / 8 ppm color**, uses a **simplex 30-sheet ADF**, caps recommended duty at **1,500 pages/month**, and relies on **dye cyan, magenta, and yellow** inks."
+    },
+    {
+      "type": "h2",
+      "text": "Consumables Breakdown: TN229XL + DR229CL vs. Epson 502 + T04D1"
+    },
+    {
+      "type": "p",
+      "text": "Brother's **TN229XL** cartridges ($104.99 black / 3,000 pages; $359.99 CMY set / 2,300 pages OEM, or $32.99 / $89.99 compatible) combined with the **$189.99 DR229CL 4-color drum** (30,000 pages = **0.633¢/page**) establish a **75% B&W / 25% color** blended supply CPP of **8.05¢ OEM** (**8.75¢** with 20 lb duplex paper) or **2.71¢ compatible** (**3.42¢** all-in)."
+    },
+    {
+      "type": "p",
+      "text": "Epson prices Genuine **Epson 502** refills at **$18.99 black** (7,500 pages) and **$44.99 C/M/Y trio** (6,000 pages)—or **$9.99 / $19.99** compatible—plus a **$12.99 T04D1 maintenance box** amortized at **0.09¢/page**. That drops Epson's 75/25 blended supply CPP to **0.53¢ OEM** (**1.24¢ all-in**) or **0.31¢ compatible** (**1.01¢ all-in**)."
+    },
+    {
+      "type": "table",
+      "caption": "Specs & CPP Audit: Brother MFC-L3780CDW vs. Epson EcoTank ET-4850",
+      "headers": [
+        "Metric",
+        "Brother MFC-L3780CDW (Color Laser)",
+        "Epson EcoTank ET-4850 (Supertank)",
+        "Practical Tradeoff"
+      ],
+      "rows": [
+        ["Modeled Hardware Price", "$499.00", "$449.00", "Epson saves $50 upfront"],
+        ["ISO Speed (B&W / Color)", "31 ppm / 31 ppm", "15 ppm / 8 ppm", "Brother is 3.9x faster in color"],
+        ["ADF Scanner", "Single-pass duplex ADF", "30-sheet simplex ADF", "Epson lacks 2-sided auto scan"],
+        ["Recommended Monthly Max", "3,000 pages/mo", "1,500 pages/mo", "Brother built for busier teams"],
+        ["Inbox Starter Yield", "1,500 BK / 1,000 CMY", "7,500 BK / 6,000 CMY", "Epson runs 250/mo for 3 yrs w/ $0 ink"],
+        ["Ink / Toner Chemistry", "Dry CMYK Laser Toner", "Pigment BK + Dye CMY (502)", "Dye CMY can bleed under highlighters"],
+        ["75/25 Blended CPP (OEM / Compat)", "8.05¢ / 2.71¢", "0.53¢ / 0.31¢", "Epson is 93% lower OEM supply cost"],
+        ["75/25 All-In CPP (20 lb Duplex)", "8.75¢ / 3.42¢", "1.24¢ / 1.01¢", "Includes 0.71¢/pg paper"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Five Office Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Because the ET-4850 costs less upfront and less per page, there is no positive break-even hurdle: Epson wins on 3-year cash TCO across every volume modeled below (**75% B&W / 25% color**, **5% ISO coverage**, **20 lb duplex paper**), though **2,000 pages/month** pushes past Epson's 1,500-page monthly duty ceiling."
+    },
+    {
+      "type": "table",
+      "caption": "3-Year (36-Month) TCO Comparison: 75% B&W / 25% Color, 5% ISO, 20 lb Duplex Paper",
+      "headers": [
+        "Monthly Volume (B&W / Color)",
+        "Supply Mode",
+        "MFC-L3780CDW 3-Yr TCO",
+        "EcoTank ET-4850 3-Yr TCO",
+        "3-Yr Cash Winner & Savings",
+        "Supplies Purchased (36 Mos)"
+      ],
+      "rows": [
+        ["100 / mo (75 BK + 25 CMY)", "OEM", "$652.25 ($626.79 no paper)", "$564.10 ($538.64 no paper)", "Epson saves $88.15", "0 refills on Epson (Idle +$86.40)"],
+        ["100 / mo (75 BK + 25 CMY)", "Compatible", "$580.25 ($554.79 no paper)", "$564.10 ($538.64 no paper)", "Epson saves $16.15", "Virtual tie w/ idle penalty"],
+        ["250 / mo (188 BK + 62 CMY)", "OEM", "$1,189.62 ($1,125.97 no paper)", "$520.75 ($457.10 no paper)", "Epson saves $668.87", "0 refills on Epson vs. 2 BK + 1 CMY"],
+        ["250 / mo (188 BK + 62 CMY)", "Compatible", "$775.62 ($711.97 no paper)", "$520.75 ($457.10 no paper)", "Epson saves $254.87", "Inbox ink covers all 9,000 pgs"],
+        ["500 / mo (375 BK + 125 CMY)", "OEM", "$1,880.23 ($1,752.93 no paper)", "$611.49 ($484.19 no paper)", "Epson saves $1,268.74", "1 BK bottle vs. 4 BK + 2 CMY sets"],
+        ["500 / mo (375 BK + 125 CMY)", "Compatible", "$1,052.23 ($924.93 no paper)", "$602.49 ($475.19 no paper)", "Epson saves $449.74", "Epson leads from Month 1"],
+        ["1,000 / mo (750 BK + 250 CMY)", "OEM", "$3,366.45 ($3,111.86 no paper)", "$837.95 ($583.36 no paper)", "Epson saves $2,528.50", "3 BK + 1 CMY vs. 9 BK + 4 CMY"],
+        ["1,000 / mo (750 BK + 250 CMY)", "Compatible", "$1,638.45 ($1,383.86 no paper)", "$785.95 ($531.36 no paper)", "Epson saves $852.50", "Epson saves $23.68/month"],
+        ["2,000 / mo (1,500 BK + 500 CMY)*", "OEM", "$6,233.90 ($5,724.72 no paper)", "$1,245.89 ($736.71 no paper)", "Epson saves $4,988.01", "*Exceeds ET-4850 1,500/mo max"],
+        ["2,000 / mo (1,500 BK + 500 CMY)*", "Compatible", "$2,777.90 ($2,268.72 no paper)", "$1,132.89 ($623.71 no paper)", "Epson saves $1,645.01", "*Exceeds ET-4850 1,500/mo max"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **250 pages/month** (9,000 pages over 36 months), the ET-4850 spends **$0 on replacement ink**—its inbox bottles carry the office through all three years for **$520.75** total including paper and maintenance amortization. At **1,000 pages/month**, Epson buys just 3 black bottles and 1 color set for **$837.95 OEM** (**$785.95 compatible**), slashing Brother's **$3,366.45 OEM** bill by **$2,528.50**."
+    },
+    {
+      "type": "h2",
+      "text": "20% Heavy Color Flyers vs. Real-World Workflow Bottlenecks"
+    },
+    {
+      "type": "p",
+      "text": "Under a **20% heavy graphics** stress test (**600 pages/month**: 200 B&W + 400 color on **28 lb presentation paper** simplex), the ET-4850 drops Brother's **$9,813.10 OEM** (**$3,567.10 compatible**) cost down to **$1,662.93 OEM (6.25¢ all-in)** or **$1,435.93 compatible (4.90¢)**—a **$8,150.17 OEM** savings. Under **10% dense text** (750 B&W + 250 color/mo on 24 lb duplex paper), Epson finishes at **$1,115.88 OEM** versus **$5,462.31** on Brother."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Slow 8 ppm Color & Fixed Printheads Matter in Busy Teams",
+      "text": "Cash CPP ignores two real office hazards on the ET-4850: **8 ppm color speed** turns a 40-page color handout into a **5-minute wait** (vs. **77 seconds** on Brother's 31 ppm engine), and Epson's **non-user-replaceable piezo printhead** can clog if neglected under 120 pages/month ($2.40/month purge waste). Offices needing tank savings above 1,000 pages/month with pigment durability should compare the 24–25 ppm **Canon MAXIFY GX7021** or **Epson ET-5850**."
+    },
+    {
+      "type": "h2",
+      "text": "Which Printer Fits Your US Small Office?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Buy Epson EcoTank ET-4850 ($449)** for 1-to-4 person offices printing **250 to 1,200 pages/month** with steady weekly color output, glossy/presentation flyer runs, and minimal multi-page two-sided scanning.",
+        "**Buy Brother MFC-L3780CDW ($499)** for 5-to-15 person teams printing **under 120 intermittent pages/month**, demanding **31 ppm** reception speed, scanning double-sided contracts daily via **single-pass duplex ADF**, or requiring waterproof, highlighter-proof toner on plain 20 lb paper."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your own monthly B&W, color, and coverage inputs in our Laser vs. Ink Tank 3-Year TCO Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the Epson EcoTank ET-4850 beat the Brother MFC-L3780CDW from Month 1?",
+      "a": "Unlike higher-priced Pro ink tanks, the ET-4850 retails $50 cheaper upfront ($449 vs. $499) and bundles 7,500 B&W / 6,000 color starter pages—meaning there is zero upfront premium to pay back and Epson leads in cumulative cash spend every month."
+    },
+    {
+      "q": "Is Epson 502 color ink waterproof and highlighter-proof like laser toner?",
+      "a": "Only the black Epson 502 bottle is pigment-based; the cyan, magenta, and yellow 502 inks are dye-based. Dye colors look vibrant on brochures and photo paper, but they can smear if highlighted or exposed to moisture on plain 20 lb copy paper."
+    },
+    {
+      "q": "Can compatible TN229XL toner make the Brother MFC-L3780CDW cheaper than the ET-4850?",
+      "a": "Compatible TN229XL sets cut Brother's 1,000/month 3-year cost by over 51% (from $3,366.45 down to $1,638.45), but the ET-4850 still costs $852.50 less over three years ($785.95 compatible / $837.95 OEM)."
+    },
+    {
+      "q": "When is the Brother MFC-L3780CDW worth paying more to operate than the ET-4850?",
+      "a": "Pay for the Brother if you print fewer than 120 pages/month sporadically (avoiding Epson idle head-cleaning purges), need single-pass duplex ADF scanning for client intake packets, or push 1,500–3,000 pages/month where 31 ppm laser speed eliminates print queues."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-mfc-l3780cdw-color-laser",
+    "epson-ecotank-et-4850",
+    "brother-tn229xl-4pack-compat",
+    "epson-502-oem-bottles"
+  ],
+  "related": [
+    "/laser-vs-ink-tank-comparisons/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-canon-maxify-gx6021-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-imageclass-mf656cdw-vs-hp-smart-tank-7602-3-year-cost/",
+    "/laser-vs-ink-tank-comparisons/canon-maxify-gx6021-vs-epson-ecotank-pro-et-5150-3-year-cost/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

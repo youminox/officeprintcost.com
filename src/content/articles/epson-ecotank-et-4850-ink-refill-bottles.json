@@ -1,0 +1,178 @@
+{
+  "slug": "epson-ecotank-et-4850-ink-refill-bottles",
+  "pillar": "ink-tank-bottles-and-high-yield-ink",
+  "path": "/ink-tank-bottles-and-high-yield-ink/epson-ecotank-et-4850-ink-refill-bottles/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "epson ecotank et 4850 ink refill bottles",
+  "title": "Epson EcoTank ET-4850 Ink Bottle Replacement Guide: 502 OEM vs. Compatible Refills",
+  "seoTitle": "Epson EcoTank ET-4850 Ink Refill Bottles: 502 OEM vs. Compatible",
+  "metaDescription": "Epson EcoTank ET-4850 ink refill bottles: compare 502 OEM (7,500 BK / 6,000 CMY) vs. compatible CPP, maintenance box math, and run our 3-Year TCO Calculator.",
+  "excerpt": "A procurement-grade breakdown of Epson 502 ink refill bottles for the EcoTank ET-4850, comparing genuine pigment-black/dye-color packs against keyed compatible 5-packs. Learn how coverage density, maintenance box amortization, and idle purge cycles affect your real 3-year small-office cost per page.",
+  "quickAnswer": "The Epson EcoTank ET-4850 uses keyed Epson 502 ink bottles rated at 7,500 black pages and 6,000 composite color pages under ISO/IEC 24711 standards. Genuine 502 refills deliver roughly 0.3 to 0.4 cents per black page and 0.9 to 1.1 cents per color page at 5% coverage, plus $0.0009 per page for maintenance box amortization. Offices printing under 120 pages monthly must also factor in $2.40 per month in idle head-cleaning ink purge overhead.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US small office desk scene with a compact white supertank all-in-one printer next to four uncapped keyed ink refill bottles and a neat stack of crisp white US Letter 8.5x11 copy paper, soft natural window lighting from the left, 35mm lens eye-level angle, clean minimalist workspace, zero text or logos or watermarks",
+    "alt": "Supertank office printer beside four keyed ink refill bottles and US Letter paper stack on a clean desk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Epson 502 Bottle Specifications and ET-4850 Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "The Epson EcoTank ET-4850 relies exclusively on the Epson 502 bottle family, which features mechanically keyed nozzles so cyan, magenta, yellow, and black bottles only fit their matching tank ports. Unlike EcoTank Pro models that use all-pigment T542 ink, the ET-4850 uses a hybrid formulation: pigment black for crisp, water-resistant text on US Letter 8.5x11 and Legal 8.5x14 documents, paired with dye-based cyan, magenta, and yellow inks for vibrant charts and client handouts. Understanding this chemistry split is essential before ordering refills on Amazon US, because pouring incompatible dye black into the ET-4850 black tank degrades text sharpness on plain 20 lb copy paper."
+    },
+    {
+      "type": "p",
+      "text": "When evaluating Amazon US listings, procurement managers should distinguish between standard 4-bottle OEM sets and 5-bottle third-party compatible packs that bundle an extra black bottle. The genuine Epson 502 combo pack yields 7,500 black pages and 6,000 color pages, whereas a compatible 5-pack containing two black bottles and three color bottles doubles black capacity to 15,000 pages while keeping color at 6,000 pages. Both options use auto-stop gravity-fed valves that halt flow once the tank reaches the fill line, eliminating syringe mess."
+    },
+    {
+      "type": "table",
+      "caption": "Epson ET-4850 Compatible & Alternative Ink Bottle Comparison (Verified ISO Specs)",
+      "headers": [
+        "Product Option",
+        "Brand / Type",
+        "ISO Yield (BK / CMY)",
+        "Ink Chemistry",
+        "Supported Printers"
+      ],
+      "rows": [
+        [
+          "Epson 502 EcoTank Ink Bottle Combo Pack",
+          "Epson Genuine",
+          "7,500 BK / 6,000 CMY",
+          "Pigment BK / Dye CMY",
+          "ET-2850, ET-3850, ET-4850"
+        ],
+        [
+          "502 Compatible EcoTank Ink Bottle 5-Pack (2 BK + CMY)",
+          "Aomya / Spaceink",
+          "15,000 BK / 6,000 CMY",
+          "Auto-Stop Nozzle",
+          "ET-3850, ET-4850, ET-15000"
+        ],
+        [
+          "Epson 542 Pigment Ink Bottle 4-Pack (T542)",
+          "Epson Genuine (Pro Line)",
+          "7,500 BK / 6,000 CMY",
+          "All-Pigment",
+          "ET-5150, ET-5850, ET-16600 (Not ET-4850)"
+        ],
+        [
+          "Canon GI-26 Pigment Ink Bottle 4-Pack",
+          "Canon Genuine (Alternative)",
+          "6,000 BK / 14,000 CMY",
+          "All-Pigment",
+          "MAXIFY GX4020, GX6021, GX7021"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real-World Cost Per Page Math: 5%, 10%, and 20% Coverage"
+    },
+    {
+      "type": "p",
+      "text": "ISO/IEC 24711 page yields assume a sparse 5% page coverage—roughly equivalent to a short memo or basic invoice. In actual US small-office workflows, dense 10% legal contracts, tax forms, and multi-column spreadsheets consume 1.85x more ink per sheet, while 20% heavy-graphics flyers or full-color proposals consume 3.4x more ink. That means a 7,500-page black bottle drops to roughly 4,054 pages on dense 10% contracts and 2,205 pages on 20% graphics-heavy layouts."
+    },
+    {
+      "type": "p",
+      "text": "Paper and hardware wear also belong in your per-page ledger. Standard 20 lb bulk copy paper from a 5,000-sheet case adds $0.0136 per sheet ($6.80 per ream). Upgrading to 24 lb 98-bright duplex laser paper adds $0.0230 per sheet ($11.50 per ream), though enabling automatic two-sided printing on the ET-4850 applies a 0.52 paper savings factor that cuts sheet consumption nearly in half. Every printed page also consumes a fraction of the replaceable ink maintenance box, adding $0.0009 per page in amortized waste-ink pad overhead."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Idle Head-Cleaning Purge Threshold (120 Pages/Month)",
+      "text": "Supertank printers like the ET-4850 run periodic nozzle maintenance cycles to prevent dried ink clogs. If your office prints fewer than 120 pages per month, expect roughly $2.40 per month in wasted ink from idle cleaning purges—turning a 0.3-cent ink tank into an effective 2.3-cent-per-page machine at 100 pages/month."
+    },
+    {
+      "type": "h2",
+      "text": "Genuine Epson 502 vs. Compatible 502 Bottles: Procurement Rules"
+    },
+    {
+      "type": "p",
+      "text": "Choosing between genuine Epson 502 bottles and third-party 502 compatibles comes down to color accuracy requirements and monthly print volume. Genuine Epson 502 bottles guarantee exact viscosity, fade resistance on dye colors, and consistent pigment black density for client-facing proposals. Third-party compatible 5-packs cut raw ink spend by roughly 50% to 65% and include a second black bottle for text-heavy accounting or logistics desks."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Buy Genuine Epson 502 when printing client-facing marketing sheets, color charts, or archival financial records where dye stability and exact ICC color profiles matter.",
+        "Buy Compatible 502 5-packs for internal shipping labels, packing slips, draft contracts, and high-volume monochrome workflows exceeding 800 pages per month.",
+        "Verify bottle nozzle keying before opening: authentic 502-compatible bottles must feature mechanical auto-stop tips rather than generic screw-on spouts.",
+        "Never mix T542 all-pigment bottles into an ET-4850; Epson 542 bottles are keyed for EcoTank Pro printheads and have different pigment particle sizing."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step ET-4850 Refill and Maintenance Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Physical Tank Windows Before 20% Depletion",
+          "text": "Inspect the front-facing transparent tanks weekly. Refill before the ink drops below the lower minimum line to avoid drawing air bubbles into the ET-4850 printhead tubing."
+        },
+        {
+          "name": "Match Keyed Color Ports Without Squeezing",
+          "text": "Lift the scanner unit, open the tank cover, and align the keyed 502 bottle directly into its matching color port. Allow gravity to drain the bottle—do not squeeze the bottle body."
+        },
+        {
+          "name": "Reset Ink Levels in the ET-4850 Control Panel",
+          "text": "Confirm the refill on the printer touchscreen so firmware tracking resets accurately and prevents premature low-ink warnings."
+        },
+        {
+          "name": "Stock a Spare Maintenance Box at 15,000 Pages",
+          "text": "At $0.0009 per page amortized overhead, a small office printing 500 pages monthly will trigger a maintenance box replacement roughly every 24 to 30 months."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Upgrade from ET-4850 to All-Pigment MegaTank or EcoTank Pro"
+    },
+    {
+      "type": "p",
+      "text": "If your office frequently highlights printed color charts or mails postcards exposed to humidity, dye-based cyan, magenta, and yellow inks in the ET-4850 can smear when wet. In that scenario, stepping up to an all-pigment platform—such as the Epson EcoTank Pro ET-5850 using T542 bottles or the Canon MAXIFY GX7021 using GI-26 pigment bottles—protects document durability while delivering up to 14,000 color pages per set on Canon MAXIFY."
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly black-and-white and color page counts through our 3-Year TCO Calculator or Break-Even Solver to compare the ET-4850 against color laser and all-pigment MegaTank hardware."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does using third-party 502 compatible ink bottles void my Epson ET-4850 warranty?",
+      "a": "Under the US Magnuson-Moss Warranty Act, a printer manufacturer cannot void your hardware warranty simply because you used third-party ink bottles. However, if a compatible ink formulation directly causes a clogged printhead or pump failure, the manufacturer can deny warranty coverage for that specific repair."
+    },
+    {
+      "q": "How many pages do the starter 502 bottles included with a new ET-4850 actually print?",
+      "a": "Unlike laser printers that ship with 700-page starter toner cartridges, the ET-4850 ships with full-capacity or near-full 502 bottles rated for thousands of pages. Keep in mind that initial ink charging fills the internal tubes, consuming roughly 10% to 15% of the first fill before normal page counting begins."
+    },
+    {
+      "q": "Should our office use 20 lb or 24 lb paper for double-sided ET-4850 printing?",
+      "a": "For internal drafts, 20 lb copy paper ($0.0136/sheet) keeps costs lowest, especially with the 0.52 duplex savings factor. For client-facing double-sided color reports, 24 lb 98-bright paper ($0.0230/sheet) prevents show-through and ink cockling from dye-based color fills."
+    },
+    {
+      "q": "Why does my ET-4850 consume ink even when our office barely prints?",
+      "a": "If monthly volume drops below 120 pages, the printer's automated head-cleaning routines consume roughly $2.40 per month in purge ink to keep nozzles from drying out. Low-volume offices printing under 100 pages per month often achieve lower 3-year TCO with a monochrome laser printer."
+    }
+  ],
+  "amazonProductIds": [
+    "epson-502-oem-bottles",
+    "epson-502-compatible-bottles",
+    "epson-542-oem-pigment",
+    "canon-gi26-oem-pigment"
+  ],
+  "related": [
+    "/ink-tank-bottles-and-high-yield-ink/",
+    "/ink-tank-bottles-and-high-yield-ink/brother-lc406xl-high-yield-ink-4-pack/",
+    "/ink-tank-bottles-and-high-yield-ink/brother-mfc-j4335dw-lc406xl-ink-guide/",
+    "/ink-tank-bottles-and-high-yield-ink/brother-lc401xl-compact-office-ink-pack/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}

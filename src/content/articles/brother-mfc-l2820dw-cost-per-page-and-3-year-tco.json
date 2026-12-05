@@ -1,0 +1,169 @@
+{
+  "slug": "brother-mfc-l2820dw-cost-per-page-and-3-year-tco",
+  "pillar": "cost-per-page-and-tco-benchmarks",
+  "path": "/cost-per-page-and-tco-benchmarks/brother-mfc-l2820dw-cost-per-page-and-3-year-tco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brother mfc-l2820dw cost per page 3 year tco",
+  "title": "Brother MFC-L2820DW Cost Per Page & 3-Year TCO Audit",
+  "seoTitle": "Brother MFC-L2820DW Cost Per Page & 3-Yr TCO Audit (Fax/ADF)",
+  "metaDescription": "Brother MFC-L2820DW All-in-One 3-year TCO audit: 3.80c OEM vs 1.67c compatible CPP, 50-sheet ADF value, and 36-month totals. Open the TCO calculator.",
+  "excerpt": "A 36-month TCO and cost-per-page audit for the Brother MFC-L2820DW All-in-One Mono Laser serving 2–5 person medical, legal, and insurance offices. Evaluates TN830XL OEM vs. compatible toner, DR830 drum wear, 50-sheet ADF productivity, and break-even thresholds against Epson ink tanks and Canon/Lexmark lasers.",
+  "quickAnswer": "At our $249 hardware benchmark, the Brother MFC-L2820DW prints at 3.80 cents per page OEM ($88.99 TN830XL 3,000-page toner plus $0.00833/page DR830 drum) or 1.67 cents per page using $24.99 compatible TN830XL cartridges. Over 36 months at 1,000 pages/month, hardware-plus-supplies TCO totals $1,616.86 OEM ($1,871.45 with 20 lb duplex paper) versus $848.86 compatible ($1,103.45 with paper).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic three-quarter photograph of an all-in-one black monochrome laser printer with a 50-sheet automatic document feeder and touchscreen panel on a clean US small medical or insurance office workstation, US Letter forms stacked neatly in the 250-sheet paper tray and output bin, natural daylight, sharp focus, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "All-in-one monochrome laser printer with 50-sheet ADF in a US small office workstation"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brother MFC-L2820DW Workgroup Fit & Hardware Economics"
+    },
+    {
+      "type": "p",
+      "text": "The **Brother MFC-L2820DW** is the flagship full-featured workhorse for **2–5 person US offices**—especially medical billing clinics, insurance agencies, and real-estate brokerages that still transmit signed forms over analog fax alongside **36 ppm auto-duplex** printing and **50-sheet ADF** scanning. Benchmarked at **$249.00** upfront with a **250-sheet Letter/Legal tray** and a **2,500-page** recommended monthly ceiling, it bridges solo desktop units and bulky departmental copiers."
+    },
+    {
+      "type": "p",
+      "text": "From a CFO perspective, the MFC-L2820DW's $90 upfront premium over the print-only HL-L2460DW ($159) buys a 50-sheet feeder, color touchscreen shortcuts, and fax hardware for **$2.50 per month** across a 36-month lifecycle. More importantly, it runs the exact **TN830XL** toner and **DR830** separate drum system, meaning full MFP capabilities incur zero per-page supply penalty."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why 50-Sheet ADF + 36 ppm Speed Matters in TCO",
+      "text": "Hardware TCO misses staff labor if an office compares a 36 ppm laser MFP against slower 15–20 ppm ink-tank units. Batch-scanning 40-page intake packets through a 50-sheet ADF and printing 36-page client disclosures in 60 seconds keeps front-desk bottlenecks off the payroll."
+    },
+    {
+      "type": "h2",
+      "text": "Supply Math: TN830XL OEM vs. Compatible & Separate DR830 Drum"
+    },
+    {
+      "type": "p",
+      "text": "Every MFC-L2820DW includes a **700-page starter black toner cartridge**. Once depleted, Genuine **TN830XL** cartridges (**$88.99** for **3,000 ISO pages**) cost **$0.02966 per page** in toner. Pairing that with the separate **$124.99 DR830 imaging drum** (rated for **15,000 pages**, or **$0.00833/page**) creates an OEM supply CPP of **$0.0380 per page**."
+    },
+    {
+      "type": "p",
+      "text": "Deploying chipped compatible **TN830XL** cartridges (**$24.99** for **3,000 pages**) lowers toner to **$0.00833 per page**, bringing blended supply-plus-drum CPP to **$0.0167 per page**. With default auto-duplexing (`0.52` paper savings factor), **20 lb bulk Letter copy paper** ($0.0136/sheet) adds **$0.00707 per page**, producing all-in costs of **$0.0451/page OEM** or **$0.0237/page compatible**. Using **24 lb 98-bright laser paper** ($0.0230/sheet) adds **$0.01196 per page** duplexed for double-sided client packets."
+    },
+    {
+      "type": "h2",
+      "text": "36-Month Total Cost of Ownership Across Three Monthly Volumes"
+    },
+    {
+      "type": "p",
+      "text": "The audit table below calculates cumulative Year 1 and Year 3 spend for **250**, **1,000**, and **2,500 pages/month** (9,000 to 90,000 total pages over 36 months), factoring in the 700-page inbox yield, whole-cartridge replacement rounding, DR830 drum wear, and optional duplexed 20 lb Letter paper."
+    },
+    {
+      "type": "table",
+      "caption": "Brother MFC-L2820DW 3-Year TCO Audit (5% ISO Coverage, $249 Hardware, 700-Page Inbox)",
+      "headers": [
+        "Monthly Volume (36-Mo Pages)",
+        "Supply Mode",
+        "TN830XL Carts Needed",
+        "Blended Supply CPP",
+        "Year 1 Total (No Paper)",
+        "3-Year Drum Cost",
+        "3-Year TCO (No Paper)",
+        "3-Year TCO (+20 lb Duplex Paper)"
+      ],
+      "rows": [
+        ["250 / mo (9,000)", "Genuine OEM", "3", "$0.0380", "$362.99", "$74.99", "$590.96", "$654.61"],
+        ["250 / mo (9,000)", "Compatible", "3", "$0.0167", "$298.99", "$74.99", "$398.96", "$462.61"],
+        ["1,000 / mo (36,000)", "Genuine OEM", "12", "$0.0380", "$704.95", "$299.98", "$1,616.86", "$1,871.45"],
+        ["1,000 / mo (36,000)", "Compatible", "12", "$0.0167", "$448.95", "$299.98", "$848.86", "$1,103.45"],
+        ["2,500 / mo (90,000)", "Genuine OEM", "30", "$0.0380", "$1,388.88", "$749.94", "$3,668.64", "$4,305.12"],
+        ["2,500 / mo (90,000)", "Compatible", "30", "$0.0167", "$748.88", "$749.94", "$1,748.64", "$2,385.12"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 pages/month**, compatible TN830XL toner trims 36-month expenditure from **$1,616.86** down to **$848.86** before paper—a **$768.00** net savings. At the **2,500 pages/month** duty limit (90,000 pages), compatible supplies save **$1,920.00** over three years, keeping total all-in spend including 20 lb Letter paper at **$2,385.12** ($66.25/month)."
+    },
+    {
+      "type": "h2",
+      "text": "Coverage Multipliers & Rival Break-Even Crossovers"
+    },
+    {
+      "type": "p",
+      "text": "Insurance claims, medical EOBs, and legal discovery exhibits frequently hit 10% to 20% toner coverage. Higher coverage shrinks effective TN830XL yield proportionally while leaving DR830 drum life unchanged at 15,000 physical pages."
+    },
+    {
+      "type": "table",
+      "caption": "Coverage Sensitivity at 1,000 Pages/Month (36,000 Pages Over 36 Months, No Paper)",
+      "headers": [
+        "Coverage Scenario",
+        "Effective TN830XL Yield",
+        "3-Yr Carts Needed",
+        "OEM CPP (Incl. Drum)",
+        "OEM 3-Yr TCO",
+        "Compat CPP (Incl. Drum)",
+        "Compat 3-Yr TCO"
+      ],
+      "rows": [
+        ["5% ISO Standard (1.0x)", "3,000.0 pages", "12", "$0.0380", "$1,616.86", "$0.0167", "$848.86"],
+        ["10% Dense Contracts (1.85x)", "1,621.6 pages", "22", "$0.0632", "$2,506.76", "$0.0237", "$1,098.76"],
+        ["20% Heavy Forms (3.4x)", "882.4 pages", "41", "$0.1092", "$4,197.57", "$0.0367", "$1,573.57"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "When benchmarking the MFC-L2820DW against alternatives, three crossover points define smart buying decisions:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Vs. Epson EcoTank ET-M2170 ($349, $0.0047/page OEM, 20 ppm, no ADF/fax)**: Epson recovers its **$100** upfront premium in **3,007 pages** (Month 2–4 at 1,000/month), finishing 36,000 pages at **$496.35** vs. **$1,616.86** OEM. However, Epson lacks a 50-sheet ADF and fax, runs at 20 ppm instead of 36 ppm, and incurs **$2.40/month** in head-cleaning ink purges if monthly volume dips under 120 pages.",
+        "**Vs. Lexmark MS431dn ($299, $0.0176/page OEM, 42 ppm, print-only)**: The [Lexmark MS431dn benchmark](/cost-per-page-and-tco-benchmarks/lexmark-ms431dn-cost-per-page-and-3-year-tco/) pays back its **$50** hardware gap in **2,451 pages**, but offers no scanner, copier, or fax.",
+        "**Vs. Canon imageCLASS LBP122dw ($149) & LBP246dw ($279)**: If you separate scanning onto a dedicated desktop feeder, the [Canon imageCLASS LBP246dw](/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp246dw-cost-per-page-and-3-year-tco/) drops OEM print CPP to **$0.0225/page** at 42 ppm, whereas the [Canon imageCLASS LBP122dw](/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp122dw-cost-per-page-and-3-year-tco/) offers **$0.0360/page** OEM without MFP features."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Optimize MFC-L2820DW Fleet Costs"
+    },
+    {
+      "type": "p",
+      "text": "Start by setting **duplex printing** and **Toner Save Mode** (for internal drafts) in your shared office print queue. Replace the **700-page starter toner** with a 2-pack of chipped **TN830XL** cartridges before launch day, and check the **DR830 drum counter** at 15,000 pages rather than swapping the drum prematurely whenever a toner alert appears. If your team scans two-sided documents through the ADF more than twice a day, note that the MFC-L2820DW uses a single-sided ADF—consider stepping up $50 to the MFC-L2900DW for single-pass duplex scanning."
+    },
+    {
+      "type": "cta",
+      "text": "Run your 2–5 person office's monthly print, fax, and scan-copy totals through our 3-Year TCO Calculator to pinpoint exact OEM vs. compatible savings on the MFC-L2820DW."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Brother MFC-L2820DW print and scan double-sided automatically?",
+      "a": "The MFC-L2820DW automatically prints double-sided (auto-duplex), cutting 20 lb Letter paper spend by 48% ($0.00707 effective per page). Its 50-sheet ADF scans single-sided by default; offices needing automatic single-pass duplex scanning should look at the $299 MFC-L2900DW."
+    },
+    {
+      "q": "How does the MFC-L2820DW compare against a mono EcoTank like the Epson ET-M2170?",
+      "a": "On pure OEM print math, a $349 mono EcoTank breaks even against the $249 MFC-L2820DW at 3,007 pages and saves over $1,100 across 36,000 pages. Choose the MFC-L2820DW when you need 36 ppm burst speed, a 50-sheet ADF, analog fax, zero nozzle-clog risk during quiet months, or 1.67 cents/page compatible toner."
+    },
+    {
+      "q": "Do we have to replace the DR830 drum every time we change TN830XL toner?",
+      "a": "No. The DR830 drum is rated for 15,000 pages—five full 3,000-page TN830XL toner cycles. Only replace the drum when the printer reports Drum End Soon or print quality shows repeating vertical marks."
+    },
+    {
+      "q": "What happens if we run 10% dense legal or medical forms instead of 5% ISO pages?",
+      "a": "At 10% coverage (1.85x ISO density), effective TN830XL yield drops from 3,000 pages to 1,621.6 pages, requiring 22 cartridges over 36,000 pages instead of 12. That pushes OEM supply CPP from 3.80 cents to 6.32 cents, while compatible CPP stays at 2.37 cents."
+    }
+  ],
+  "amazonProductIds": [
+    "brother-hl-l2460dw-mono-laser",
+    "brother-mfc-l2820dw-mono-mfp",
+    "brother-tn830xl-compatible-2pk",
+    "brother-tn830xl-oem",
+    "brother-dr830-drum-unit",
+    "hammermill-24lb-laser-case"
+  ],
+  "related": [
+    "/cost-per-page-and-tco-benchmarks/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp122dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/canon-imageclass-lbp246dw-cost-per-page-and-3-year-tco/",
+    "/cost-per-page-and-tco-benchmarks/lexmark-ms431dn-cost-per-page-and-3-year-tco/",
+    "/printer-cost-per-page-calculator/"
+  ]
+}
