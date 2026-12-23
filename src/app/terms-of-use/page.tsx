@@ -5,7 +5,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 export const metadata: Metadata = {
   title: "Terms of Use | OfficePrintCost.com",
   description:
-    "Terms of Use for OfficePrintCost.com, owned by CARLOS LINGAN BORJA (Lima, Peru).",
+    "Terms of Use for OfficePrintCost.com, owned by CARLOS EDEN LINGAN BORJA (Lima, Peru).",
   alternates: { canonical: `${SITE_URL}/terms-of-use/` },
 };
 

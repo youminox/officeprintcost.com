@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/laser-vs-ink-tank-tco-calculator/`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${SITE_URL}/printer-break-even-volume-calculator/`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${SITE_URL}/about/`, priority: 0.5, changeFrequency: "monthly" as const },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, priority: 0.6, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/contact/`, priority: 0.5, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/editorial-policy/`, priority: 0.4, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/affiliate-disclosure/`, priority: 0.4, changeFrequency: "monthly" as const },

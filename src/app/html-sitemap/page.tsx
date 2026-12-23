@@ -24,6 +24,7 @@ export default function HtmlSitemapPage() {
         <li><Link href="/printer-cost-per-page-calculator/">Printer Cost-Per-Page &amp; 3-Year TCO Calculator</Link></li>
         <li><Link href="/laser-vs-ink-tank-tco-calculator/">Laser vs. Ink Tank TCO Calculator</Link></li>
         <li><Link href="/printer-break-even-volume-calculator/">Printer Break-Even Volume Solver</Link></li>
+        <li><Link href="/carlos-eden-lingan-borja/">Website Owner &amp; Editorial Director (Carlos Eden Lingan Borja)</Link></li>
       </ul>
 
       {cats.map((c) => {

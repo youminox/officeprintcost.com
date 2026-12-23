@@ -6,11 +6,11 @@ import printers from "@/data/printers.json";
 
 export const SITE_URL = "https://officeprintcost.com";
 export const SITE_NAME = "OfficePrintCost.com";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Peru";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Owned and operated by CARLOS LINGAN BORJA, domiciled in Lima, Peru · Email: info@charlielingan.com";
+  "Owned and operated by CARLOS EDEN LINGAN BORJA, domiciled in Lima, Peru · Email: info@charlielingan.com";
 export const AFFILIATE_DISCLOSURE =
   "OfficePrintCost.com is a participant in the Amazon Services LLC Associates Program (officeprintcost.com-20) and Amazon EU Associates Programme (officeprintcost.com-21). As an Amazon Associate we earn from qualifying purchases.";
 export const PUBLISHED = "2026-12-02";
@@ -228,8 +228,11 @@ export const organizationLd = {
 export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
-  name: LEGAL_OWNER,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
+  url: "https://charlielingan.com",
+  sameAs: ["https://charlielingan.com"],
   homeLocation: {
     "@type": "Place",
     name: LEGAL_LOCATION,

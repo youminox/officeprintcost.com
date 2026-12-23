@@ -3,7 +3,6 @@ import {
   AFFILIATE_DISCLOSURE,
   LEGAL_EMAIL,
   LEGAL_LOCATION,
-  LEGAL_OWNER,
   getCategories,
 } from "@/lib/content";
 
@@ -25,7 +24,6 @@ export default function Footer() {
             Independent US small-office printing cost guide: cost per page, 3-year laser vs. ink tank TCO, break-even volume math, and verified Amazon US supplies.
           </p>
           <div className="mt-4 rounded-xl border border-white/10 bg-white/5 p-3.5 text-xs text-white/75 space-y-1">
-            <p className="font-bold text-white">{LEGAL_OWNER}</p>
             <p>Domiciled in {LEGAL_LOCATION}</p>
             <p>
               Email:{" "}
@@ -98,7 +96,14 @@ export default function Footer() {
       <div className="wrap mt-10 border-t border-white/10 pt-6 text-xs text-white/55 space-y-2">
         <p>{AFFILIATE_DISCLOSURE}</p>
         <p>
-          © {new Date().getFullYear()} OfficePrintCost.com — Owned and operated by {LEGAL_OWNER}, domiciled in {LEGAL_LOCATION} ({LEGAL_EMAIL}). All cost-per-page and 3-year TCO models are informational benchmarks.
+          © {new Date().getFullYear()} OfficePrintCost.com. This website is owned by{" "}
+          <Link
+            href="/carlos-eden-lingan-borja/"
+            className="font-semibold text-[#34d399] underline decoration-[#34d399]/50 underline-offset-4 hover:text-white transition"
+          >
+            CARLOS EDEN LINGAN BORJA
+          </Link>
+          . All cost-per-page and 3-year TCO models are informational benchmarks.
         </p>
       </div>
     </footer>

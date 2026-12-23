@@ -5,7 +5,7 @@ import { AFFILIATE_DISCLOSURE, LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_UR
 export const metadata: Metadata = {
   title: "Affiliate Disclosure | OfficePrintCost.com",
   description:
-    "Amazon Associates Program disclosure for OfficePrintCost.com (officeprintcost.com-20), operated by CARLOS LINGAN BORJA.",
+    "Amazon Associates Program disclosure for OfficePrintCost.com (officeprintcost.com-20), operated by CARLOS EDEN LINGAN BORJA.",
   alternates: { canonical: `${SITE_URL}/affiliate-disclosure/` },
 };
 

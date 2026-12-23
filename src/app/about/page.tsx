@@ -5,7 +5,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 export const metadata: Metadata = {
   title: "About OfficePrintCost.com | Independent US Print TCO Research",
   description:
-    "About OfficePrintCost.com, owned and operated by CARLOS LINGAN BORJA (Lima, Peru) for US small offices comparing laser and ink tank print costs.",
+    "About OfficePrintCost.com, owned and operated by CARLOS EDEN LINGAN BORJA (Lima, Peru) for US small offices comparing laser and ink tank print costs.",
   alternates: { canonical: `${SITE_URL}/about/` },
 };
 
